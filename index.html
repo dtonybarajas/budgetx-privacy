@@ -70,8 +70,8 @@
 
 <div id="content">
 <h1>Privacy Policy — BudgetX</h1>
-<p class="date">Effective date: November 17, 2026 · Last updated: November 17, 2026</p>
-<span class="badge">Version 2.4 · Global Distribution</span>
+<p class="date">Effective date: November 17, 2026 · Last updated: November 29, 2026</p>
+<span class="badge">Version 2.5 · Global Distribution</span>
 <p>This Privacy Policy describes how the <strong>BudgetX</strong> app (<code>com.dtonybarajas.budgetx</code>, hereinafter "BudgetX", "the app", "we") collects, uses, stores, and shares your information when you use it anywhere in the world. We recommend reading this Policy before using the app. BudgetX is available for Android only.</p>
 <div class="box-blue"><strong>The essentials in brief:</strong> Your financial data is yours. We do not sell it or share it with third parties for marketing purposes. We only use it to operate the app. You can delete all your information at any time from <em>Settings → Data → Delete account</em>.</div>
 <div class="toc"><h3>Contents</h3><ol start="0"><li><a href="#s0">Controller and contact</a></li><li><a href="#s1">Information we collect</a></li><li><a href="#s2">How we use your information</a></li><li><a href="#s3">Data storage</a></li><li><a href="#s4">Sharing data with third parties</a></li><li><a href="#s5">AI-powered insights (Google Gemini)</a></li><li><a href="#s6">Advertising (Google AdMob)</a></li><li><a href="#s7">In-app purchases</a></li><li><a href="#s8">App permissions</a></li><li><a href="#s9">Your rights by region</a></li><li><a href="#s10">Children's privacy</a></li><li><a href="#s11">Data retention</a></li><li><a href="#s12">International data transfers</a></li><li><a href="#s13">Data security</a></li><li><a href="#s14">Changes to this policy</a></li><li><a href="#s15">Third-party services</a></li><li><a href="#s16">Contact and DPO</a></li><li><a href="#delete-account">How to delete your account</a></li></ol></div>
@@ -100,8 +100,14 @@
 <h2 id="s3">3. Data storage</h2><ul><li><strong>On your device:</strong> the app works fully offline and without an account.</li>
 <li><strong>In the cloud</strong> (Google Cloud Firestore): only if you create an account and sign in, in a private space linked to your account.</li></ul>
 <p>Only you can read and change your cloud data. Security rules block everyone else, and Google's security checks block fake or modified versions of the app.</p>
-<h2 id="s4">4. Sharing data with third parties</h2><p><strong>We do not sell your financial data or share it with third parties for marketing purposes.</strong></p><table><tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr><tr><td>Firebase Authentication</td><td>Secure sign-in</td><td>Email, name, account ID</td></tr><tr><td>Cloud Firestore</td><td>Sync and backup</td><td>Financial data (if you have an account)</td></tr><tr><td>Firebase Analytics</td><td>Aggregated usage stats</td><td>Usage events, no titles/amounts</td></tr><tr><td>Firebase Crashlytics</td><td>Error reporting</td><td>Crash diagnostics</td></tr><tr><td>Firebase AI / Google Gemini</td><td>AI insights</td><td>Aggregated data + currency + language</td></tr><tr><td>Google AdMob</td><td>Advertising (free version)</td><td>Advertising ID, device data, app interactions, approximate location (from IP address)</td></tr><tr><td>Google Play Billing</td><td>In-app purchases</td><td>Managed entirely by Google Play</td></tr><tr><td>RestCountries API</td><td>Country/currency reference</td><td>No personal data</td></tr></table>
-<h2 id="s5">5. AI-powered insights</h2><div class="box-green"><strong>⚠️ Important:</strong> AI insights from BudgetX are <strong>for informational purposes only</strong> and <strong>do not constitute financial, tax, or investment advice</strong>. Consult a qualified financial professional for important decisions.</div><p>BudgetX uses Firebase AI (Google Gemini API) to generate budget insights. We only send aggregated financial data (category summaries, totals, and date ranges) — never the free-text titles of your transactions. Responses are saved in your private cloud space and are subject to a daily request cap.</p>
+<h2 id="s4">4. Sharing data with third parties</h2><p><strong>We do not sell your financial data or share it with third parties for marketing purposes.</strong></p><table><tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr><tr><td>Firebase Authentication</td><td>Secure sign-in</td><td>Email, name, account ID</td></tr><tr><td>Cloud Firestore</td><td>Sync and backup</td><td>Financial data (if you have an account)</td></tr><tr><td>Firebase Analytics</td><td>Aggregated usage stats</td><td>Usage events, no titles/amounts</td></tr><tr><td>Firebase Crashlytics</td><td>Error reporting</td><td>Crash diagnostics</td></tr><tr><td>Firebase AI / Google Gemini</td><td>AI insights</td><td>Aggregated data + currency + language</td></tr><tr><td>WhatsApp Business Platform (Meta)</td><td>BudgetX on WhatsApp (optional)</td><td>Your WhatsApp number and the messages, voice notes and photos you send to BudgetX</td></tr><tr><td>Google Vertex AI (Gemini)</td><td>Reading messages sent on WhatsApp</td><td>The message, voice note or photo; your currency, language, time zone, account names and category names</td></tr><tr><td>Google AdMob</td><td>Advertising (free version)</td><td>Advertising ID, device data, app interactions, approximate location (from IP address)</td></tr><tr><td>Google Play Billing</td><td>In-app purchases</td><td>Managed entirely by Google Play</td></tr><tr><td>RestCountries API</td><td>Country/currency reference</td><td>No personal data</td></tr></table>
+<h2 id="s5">5. AI-powered insights</h2><div class="box-green"><strong>⚠️ Important:</strong> AI insights from BudgetX are <strong>for informational purposes only</strong> and <strong>do not constitute financial, tax, or investment advice</strong>. Consult a qualified financial professional for important decisions.</div><p>BudgetX uses Firebase AI (Google Gemini API) to generate budget insights. We only send aggregated financial data (category summaries, totals, and date ranges) — never the free-text titles of your transactions. Responses are saved in your private cloud space and are subject to a daily request cap.</p><h3>BudgetX on WhatsApp (optional)</h3>
+<p>If you connect WhatsApp in <em>Settings → WhatsApp</em> (an account is required), you can add transactions by writing, recording a voice note or sending a photo of a receipt to BudgetX's WhatsApp number.</p>
+<ul><li><strong>What is processed:</strong> each message, voice note or photo you send is read once by Google Vertex AI (Gemini) to find the amount, category and date, together with your currency, language, time zone, account names and category names. The transactions it creates are saved in your account like any other.</li>
+<li><strong>What we do not keep:</strong> BudgetX does not store your messages, voice notes or photos; they are discarded once read. We do not store your phone number either: only a one-way code derived from it, which cannot be turned back into the number, and its last four digits, shown in Settings.</li>
+<li><strong>WhatsApp:</strong> the chat itself goes through WhatsApp (Meta Platforms) under <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp's privacy policy</a>. BudgetX cannot delete it from your phone or from WhatsApp.</li>
+<li><strong>Limits:</strong> there is a daily message limit. For the higher limit, we check your "Remove Ads" purchase with Google Play and keep only a one-way code of it.</li>
+<li><strong>Stopping:</strong> tap <em>Disconnect</em> in Settings → WhatsApp or send STOP in the chat. Deleting your account also removes the connection.</li></ul>
 <h2 id="s6">6. Advertising (Google AdMob)</h2><p>The free version of BudgetX shows banner and opt-in rewarded ads via Google AdMob. The app is configured as <strong>not directed at children</strong>.</p>
 <h3>Consent for EEA / UK / Switzerland</h3>
 <p>In those regions, we request <strong>explicit consent</strong> before showing personalised ads, using Google's consent form, in accordance with GDPR / UK GDPR / Swiss nFADP. Without consent, only non-personalised ads are shown; app access is not affected.</p>
@@ -170,7 +176,8 @@
 <h2 id="s10">10. Children's privacy</h2><p>BudgetX is not directed at children under 13 (or the applicable minimum age in your country; e.g. 16 in some EU countries). If we detect use by an underage user, we will deactivate the account and delete their data. Parents or guardians may contact us to manage a minor's account. Write to <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a> if you believe a child has provided us personal data.</p>
 <h2 id="s11">11. Data retention</h2><ul><li><strong>Local data:</strong> Deleted when you uninstall the app.</li>
 <li><strong>Cloud data:</strong> Not deleted automatically on uninstall. Use <em>Settings → Data → Delete account</em> before uninstalling.</li>
-<li><strong>Analytics / Crashlytics:</strong> Subject to Firebase/Google default retention (~2 months for Analytics; ~90 days for Crashlytics).</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> Subject to Firebase/Google default retention (~2 months for Analytics; ~90 days for Crashlytics).</li>
+<li><strong>BudgetX on WhatsApp:</strong> messages, voice notes and photos are not stored. The connection (a one-way code of your number) is kept until you disconnect or delete your account; daily message counters are deleted after two days.</li></ul>
 <div class="box-amber"><strong>Important:</strong> If you uninstall the app without deleting your account first, your financial data remains in the cloud. Request deletion at <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>
 <h2 id="s12">12. International data transfers</h2><ul><li><span class="rtag">EU/EEA</span> Transfers to Google (USA) are made under Standard Contractual Clauses (SCCs, Art. 46 GDPR).</li>
 <li><span class="rtag">UK</span> UK Addendum to the SCCs.</li>
@@ -192,7 +199,9 @@
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>
 <h2 id="s16">16. Contact and DPO</h2><ul><li><strong>Email:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>Response time:</strong> Maximum 30 calendar days (region-specific timeframes may apply).</li>
 <li><strong>Languages:</strong> Spanish, English.</li></ul>
@@ -213,7 +222,7 @@
 <li>Your "Remove Ads" purchase, which belongs to your Google Play account.</li>
 <li>Basic app preferences (such as theme and your privacy consent choice), which stay on the device until you uninstall the app.</li>
 <li>Analytics data and crash reports, which are not linked to your account and are kept according to Google's retention periods (section 11). Information previously sent to Google's AI service is handled under Google's terms.</li></ul>
-<footer>BudgetX · com.dtonybarajas.budgetx · Privacy Policy v2.4 · Global Distribution · November 2026 · Developed by Antonio Barajas (dtonybarajas)</footer>
+<footer>BudgetX · com.dtonybarajas.budgetx · Privacy Policy v2.5 · Global Distribution · November 2026 · Developed by Antonio Barajas (dtonybarajas)</footer>
 </div>
 
 <script>
@@ -221,8 +230,8 @@ const T = {
 es: {
 dir:'ltr', lang:'es',
 title:'Política de Privacidad — BudgetX',
-date:'Fecha de entrada en vigor: 17 de noviembre de 2026 · Última actualización: 17 de noviembre de 2026',
-badge:'Versión 2.4 · Distribución Global',
+date:'Fecha de entrada en vigor: 17 de noviembre de 2026 · Última actualización: 29 de noviembre de 2026',
+badge:'Versión 2.5 · Distribución Global',
 intro:`<p>Esta Política de Privacidad describe cómo la aplicación <strong>BudgetX</strong> (<code>com.dtonybarajas.budgetx</code>, en adelante "BudgetX", "la app", "nosotros") recopila, usa, almacena y comparte tu información cuando la usas en cualquier país del mundo. Te recomendamos leer esta Política antes de usar la app. BudgetX está disponible únicamente para Android.</p>`,
 summary_title:'Lo esencial en pocas palabras',
 summary:'Tus datos financieros son tuyos. No los vendemos ni los compartimos con terceros con fines de marketing. Solo los usamos para hacer funcionar la app. Puedes eliminar toda tu información en cualquier momento desde <em>Ajustes → Datos → Eliminar cuenta</em>.',
@@ -283,13 +292,22 @@ s4_table:[
 ['Firebase Analytics','Estadísticas (agregadas)','Eventos de uso, sin títulos/montos'],
 ['Firebase Crashlytics','Errores','Datos diagnósticos'],
 ['Firebase AI / Google Gemini','Perspectivas IA','Datos agregados + moneda + idioma'],
+['WhatsApp Business Platform (Meta)','BudgetX en WhatsApp (opcional)','Tu número de WhatsApp y los mensajes, notas de voz y fotos que envías a BudgetX'],
+['Google Vertex AI (Gemini)','Leer los mensajes enviados por WhatsApp','El mensaje, la nota de voz o la foto; tu moneda, idioma, zona horaria y los nombres de tus cuentas y categorías'],
 ['Google AdMob','Publicidad (versión gratuita)','ID de publicidad, datos del dispositivo, interacciones con la app, ubicación aproximada (a partir de la dirección IP)'],
 ['Google Play Billing','Compras','Gestionado por Google Play'],
 ['RestCountries API','Referencia de países/monedas','Ningún dato personal'],
 ],
 s5_title:'5. Perspectivas con Inteligencia Artificial',
 s5_disclaimer:'<strong>⚠️ Aviso:</strong> Las perspectivas de IA son <strong>solo informativas</strong> y <strong>no constituyen asesoramiento financiero</strong>. Consulta a un profesional para decisiones importantes.',
-s5:`<p>BudgetX usa Firebase AI (Google Gemini) para generar perspectivas de presupuesto. Solo enviamos datos financieros agregados (resúmenes por categoría, montos y fechas). No se envían los títulos de tus transacciones. Las respuestas se guardan en tu espacio privado en la nube y están limitadas a un número máximo de solicitudes diarias.</p>`,
+s5:`<p>BudgetX usa Firebase AI (Google Gemini) para generar perspectivas de presupuesto. Solo enviamos datos financieros agregados (resúmenes por categoría, montos y fechas). No se envían los títulos de tus transacciones. Las respuestas se guardan en tu espacio privado en la nube y están limitadas a un número máximo de solicitudes diarias.</p>
+<h3>BudgetX en WhatsApp (opcional)</h3>
+<p>Si conectas WhatsApp en <em>Ajustes → WhatsApp</em> (se necesita una cuenta), puedes añadir transacciones escribiendo, grabando una nota de voz o enviando la foto de un ticket al número de WhatsApp de BudgetX.</p>
+<ul><li><strong>Qué se procesa:</strong> cada mensaje, nota de voz o foto que envías lo lee una vez Google Vertex AI (Gemini) para encontrar el importe, la categoría y la fecha, junto con tu moneda, idioma, zona horaria y los nombres de tus cuentas y categorías. Las transacciones que crea se guardan en tu cuenta como cualquier otra.</li>
+<li><strong>Qué no guardamos:</strong> BudgetX no guarda tus mensajes, notas de voz ni fotos; se descartan una vez leídos. Tampoco guardamos tu número de teléfono: solo un código de un solo sentido derivado de él, que no permite recuperar el número, y sus cuatro últimos dígitos, que se muestran en Ajustes.</li>
+<li><strong>WhatsApp:</strong> el chat en sí pasa por WhatsApp (Meta Platforms) según la <a href="https://www.whatsapp.com/legal/privacy-policy">política de privacidad de WhatsApp</a>. BudgetX no puede borrarlo de tu teléfono ni de WhatsApp.</li>
+<li><strong>Límites:</strong> hay un límite diario de mensajes. Para el límite más alto comprobamos tu compra "Quitar anuncios" con Google Play y solo guardamos un código de un solo sentido de ella.</li>
+<li><strong>Cómo dejar de usarlo:</strong> toca <em>Desconectar</em> en Ajustes → WhatsApp o envía STOP en el chat. Eliminar tu cuenta también quita la conexión.</li></ul>`,
 s6_title:'6. Publicidad (Google AdMob)',
 s6:`<p>La versión gratuita muestra anuncios banner y recompensados (opt-in) mediante AdMob. La app está configurada como <strong>no dirigida a menores</strong>.</p>
 <h3>Consentimiento EEE / UK / Suiza</h3>
@@ -365,7 +383,8 @@ s10:`<p>BudgetX no está dirigida a menores de 13 años (o la edad mínima aplic
 s11_title:'11. Conservación de datos',
 s11:`<ul><li><strong>Datos locales:</strong> Se eliminan al desinstalar la app.</li>
 <li><strong>Datos en la nube:</strong> No se eliminan automáticamente al desinstalar. Usa <em>Ajustes → Datos → Eliminar cuenta</em> antes de desinstalar.</li>
-<li><strong>Analytics / Crashlytics:</strong> Sujetos a plazos de Firebase/Google (~2 meses Analytics; ~90 días Crashlytics).</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> Sujetos a plazos de Firebase/Google (~2 meses Analytics; ~90 días Crashlytics).</li>
+<li><strong>BudgetX en WhatsApp:</strong> los mensajes, notas de voz y fotos no se guardan. La conexión (un código de un solo sentido de tu número) se conserva hasta que desconectas o eliminas tu cuenta; los contadores diarios de mensajes se borran a los dos días.</li></ul>
 <div class="box-amber"><strong>Importante:</strong> Si desinstalar la app sin eliminar tu cuenta, tus datos financieros permanecen en la nube. Solicita su eliminación a <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>`,
 s12_title:'12. Transferencias internacionales de datos',
 s12:`<ul><li><span class="rtag">UE/EEE</span> Transferencias a Google (EE.UU.) bajo Cláusulas Contractuales Tipo (SCCs, Art. 46 RGPD).</li>
@@ -391,19 +410,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. Contacto y DPO',
 s16:`<ul><li><strong>Correo electrónico:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>Tiempo de respuesta:</strong> máximo 30 días naturales (pueden aplicar plazos específicos por región).</li>
 <li><strong>Idiomas:</strong> Español, Inglés.</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · Política de Privacidad v2.4 · Distribución Global · Noviembre 2026 · Desarrollado por Antonio Barajas (dtonybarajas)',
+footer:'BudgetX · com.dtonybarajas.budgetx · Política de Privacidad v2.5 · Distribución Global · Noviembre 2026 · Desarrollado por Antonio Barajas (dtonybarajas)',
 },
 
 en: {
 dir:'ltr', lang:'en',
 title:'Privacy Policy — BudgetX',
-date:'Effective date: November 17, 2026 · Last updated: November 17, 2026',
-badge:'Version 2.4 · Global Distribution',
+date:'Effective date: November 17, 2026 · Last updated: November 29, 2026',
+badge:'Version 2.5 · Global Distribution',
 intro:`<p>This Privacy Policy describes how the <strong>BudgetX</strong> app (<code>com.dtonybarajas.budgetx</code>, hereinafter "BudgetX", "the app", "we") collects, uses, stores, and shares your information when you use it anywhere in the world. We recommend reading this Policy before using the app. BudgetX is available for Android only.</p>`,
 summary_title:'The essentials in brief',
 summary:'Your financial data is yours. We do not sell it or share it with third parties for marketing purposes. We only use it to operate the app. You can delete all your information at any time from <em>Settings → Data → Delete account</em>.',
@@ -464,13 +485,22 @@ s4_table:[
 ['Firebase Analytics','Aggregated usage stats','Usage events, no titles/amounts'],
 ['Firebase Crashlytics','Error reporting','Crash diagnostics'],
 ['Firebase AI / Google Gemini','AI insights','Aggregated data + currency + language'],
+['WhatsApp Business Platform (Meta)','BudgetX on WhatsApp (optional)','Your WhatsApp number and the messages, voice notes and photos you send to BudgetX'],
+['Google Vertex AI (Gemini)','Reading messages sent on WhatsApp','The message, voice note or photo; your currency, language, time zone, account names and category names'],
 ['Google AdMob','Advertising (free version)','Advertising ID, device data, app interactions, approximate location (from IP address)'],
 ['Google Play Billing','In-app purchases','Managed entirely by Google Play'],
 ['RestCountries API','Country/currency reference','No personal data'],
 ],
 s5_title:'5. AI-powered insights',
 s5_disclaimer:'<strong>⚠️ Important:</strong> AI insights from BudgetX are <strong>for informational purposes only</strong> and <strong>do not constitute financial, tax, or investment advice</strong>. Consult a qualified financial professional for important decisions.',
-s5:`<p>BudgetX uses Firebase AI (Google Gemini API) to generate budget insights. We only send aggregated financial data (category summaries, totals, and date ranges) — never the free-text titles of your transactions. Responses are saved in your private cloud space and are subject to a daily request cap.</p>`,
+s5:`<p>BudgetX uses Firebase AI (Google Gemini API) to generate budget insights. We only send aggregated financial data (category summaries, totals, and date ranges) — never the free-text titles of your transactions. Responses are saved in your private cloud space and are subject to a daily request cap.</p>
+<h3>BudgetX on WhatsApp (optional)</h3>
+<p>If you connect WhatsApp in <em>Settings → WhatsApp</em> (an account is required), you can add transactions by writing, recording a voice note or sending a photo of a receipt to BudgetX's WhatsApp number.</p>
+<ul><li><strong>What is processed:</strong> each message, voice note or photo you send is read once by Google Vertex AI (Gemini) to find the amount, category and date, together with your currency, language, time zone, account names and category names. The transactions it creates are saved in your account like any other.</li>
+<li><strong>What we do not keep:</strong> BudgetX does not store your messages, voice notes or photos; they are discarded once read. We do not store your phone number either: only a one-way code derived from it, which cannot be turned back into the number, and its last four digits, shown in Settings.</li>
+<li><strong>WhatsApp:</strong> the chat itself goes through WhatsApp (Meta Platforms) under <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp's privacy policy</a>. BudgetX cannot delete it from your phone or from WhatsApp.</li>
+<li><strong>Limits:</strong> there is a daily message limit. For the higher limit, we check your "Remove Ads" purchase with Google Play and keep only a one-way code of it.</li>
+<li><strong>Stopping:</strong> tap <em>Disconnect</em> in Settings → WhatsApp or send STOP in the chat. Deleting your account also removes the connection.</li></ul>`,
 s6_title:'6. Advertising (Google AdMob)',
 s6:`<p>The free version of BudgetX shows banner and opt-in rewarded ads via Google AdMob. The app is configured as <strong>not directed at children</strong>.</p>
 <h3>Consent for EEA / UK / Switzerland</h3>
@@ -546,7 +576,8 @@ s10:`<p>BudgetX is not directed at children under 13 (or the applicable minimum 
 s11_title:'11. Data retention',
 s11:`<ul><li><strong>Local data:</strong> Deleted when you uninstall the app.</li>
 <li><strong>Cloud data:</strong> Not deleted automatically on uninstall. Use <em>Settings → Data → Delete account</em> before uninstalling.</li>
-<li><strong>Analytics / Crashlytics:</strong> Subject to Firebase/Google default retention (~2 months for Analytics; ~90 days for Crashlytics).</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> Subject to Firebase/Google default retention (~2 months for Analytics; ~90 days for Crashlytics).</li>
+<li><strong>BudgetX on WhatsApp:</strong> messages, voice notes and photos are not stored. The connection (a one-way code of your number) is kept until you disconnect or delete your account; daily message counters are deleted after two days.</li></ul>
 <div class="box-amber"><strong>Important:</strong> If you uninstall the app without deleting your account first, your financial data remains in the cloud. Request deletion at <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>`,
 s12_title:'12. International data transfers',
 s12:`<ul><li><span class="rtag">EU/EEA</span> Transfers to Google (USA) are made under Standard Contractual Clauses (SCCs, Art. 46 GDPR).</li>
@@ -572,19 +603,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. Contact and DPO',
 s16:`<ul><li><strong>Email:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>Response time:</strong> Maximum 30 calendar days (region-specific timeframes may apply).</li>
 <li><strong>Languages:</strong> Spanish, English.</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · Privacy Policy v2.4 · Global Distribution · November 2026 · Developed by Antonio Barajas (dtonybarajas)',
+footer:'BudgetX · com.dtonybarajas.budgetx · Privacy Policy v2.5 · Global Distribution · November 2026 · Developed by Antonio Barajas (dtonybarajas)',
 },
 
 fr: {
 dir:'ltr', lang:'fr',
 title:'Politique de confidentialité — BudgetX',
-date:'Date d\'entrée en vigueur : 17 novembre 2026 · Dernière mise à jour : 17 novembre 2026',
-badge:'Version 2.4 · Distribution mondiale',
+date:'Date d\'entrée en vigueur : 17 novembre 2026 · Dernière mise à jour : 29 novembre 2026',
+badge:'Version 2.5 · Distribution mondiale',
 intro:`<p>Cette Politique de confidentialité décrit comment l'application <strong>BudgetX</strong> (<code>com.dtonybarajas.budgetx</code>, ci-après « BudgetX », « l'application », « nous ») collecte, utilise, stocke et partage vos informations lorsque vous l'utilisez dans le monde entier. BudgetX est disponible uniquement sur Android.</p>`,
 summary_title:'L\'essentiel en bref',
 summary:'Vos données financières vous appartiennent. Nous ne les vendons pas et ne les partageons pas à des fins marketing. Vous pouvez tout supprimer depuis <em>Paramètres → Données → Supprimer le compte</em>.',
@@ -627,13 +660,22 @@ s4_table:[
 ['Firebase Analytics','Statistiques agrégées','Événements sans titres/montants'],
 ['Firebase Crashlytics','Rapports d\'erreurs','Diagnostics de plantages'],
 ['Firebase AI / Google Gemini','Perspectives IA','Données agrégées + devise + langue'],
+['WhatsApp Business Platform (Meta)','BudgetX sur WhatsApp (facultatif)','Votre numéro WhatsApp et les messages, messages vocaux et photos que vous envoyez à BudgetX'],
+['Google Vertex AI (Gemini)','Lecture des messages envoyés sur WhatsApp','Le message, le message vocal ou la photo ; votre devise, votre langue, votre fuseau horaire et les noms de vos comptes et catégories'],
 ['Google AdMob','Publicité (version gratuite)','Identifiant publicitaire, données sur l’appareil, interactions avec l’application, localisation approximative (à partir de l’adresse IP)'],
 ['Google Play Billing','Achats intégrés','Géré par Google Play'],
 ['RestCountries API','Référence pays/devises','Aucune donnée personnelle'],
 ],
 s5_title:'5. Perspectives avec intelligence artificielle',
 s5_disclaimer:'<strong>⚠️ Avis important :</strong> Les perspectives générées par l\'IA sont <strong>à titre informatif uniquement</strong> et <strong>ne constituent pas un conseil financier</strong>. Consultez un professionnel pour toute décision importante.',
-s5:`<p>BudgetX utilise Firebase AI (API Google Gemini) pour générer des analyses de budget. Nous n'envoyons que des données financières agrégées (résumés par catégorie, totaux et périodes), jamais les titres libres de vos transactions. Les réponses sont enregistrées dans votre espace privé dans le cloud et sont soumises à une limite quotidienne de requêtes.</p>`,
+s5:`<p>BudgetX utilise Firebase AI (API Google Gemini) pour générer des analyses de budget. Nous n'envoyons que des données financières agrégées (résumés par catégorie, totaux et périodes), jamais les titres libres de vos transactions. Les réponses sont enregistrées dans votre espace privé dans le cloud et sont soumises à une limite quotidienne de requêtes.</p>
+<h3>BudgetX sur WhatsApp (facultatif)</h3>
+<p>Si vous connectez WhatsApp dans <em>Paramètres → WhatsApp</em> (un compte est nécessaire), vous pouvez ajouter des transactions en écrivant, en enregistrant un message vocal ou en envoyant la photo d'un ticket au numéro WhatsApp de BudgetX.</p>
+<ul><li><strong>Ce qui est traité :</strong> chaque message, message vocal ou photo que vous envoyez est lu une fois par Google Vertex AI (Gemini) pour trouver le montant, la catégorie et la date, avec votre devise, votre langue, votre fuseau horaire et les noms de vos comptes et catégories. Les transactions créées sont enregistrées dans votre compte comme les autres.</li>
+<li><strong>Ce que nous ne conservons pas :</strong> BudgetX ne conserve pas vos messages, messages vocaux ni photos ; ils sont supprimés une fois lus. Nous ne conservons pas non plus votre numéro de téléphone : seulement un code à sens unique dérivé de celui-ci, qui ne permet pas de retrouver le numéro, et ses quatre derniers chiffres, affichés dans les Paramètres.</li>
+<li><strong>WhatsApp :</strong> la conversation elle-même passe par WhatsApp (Meta Platforms) selon la <a href="https://www.whatsapp.com/legal/privacy-policy">politique de confidentialité de WhatsApp</a>. BudgetX ne peut pas la supprimer de votre téléphone ni de WhatsApp.</li>
+<li><strong>Limites :</strong> le nombre de messages par jour est limité. Pour la limite supérieure, nous vérifions votre achat « Supprimer les publicités » auprès de Google Play et n'en conservons qu'un code à sens unique.</li>
+<li><strong>Arrêter :</strong> touchez <em>Déconnecter</em> dans Paramètres → WhatsApp ou envoyez STOP dans la conversation. La suppression de votre compte supprime aussi la connexion.</li></ul>`,
 s6_title:'6. Publicité (Google AdMob)',
 s6:`<p>La version gratuite de BudgetX affiche des bannières et des annonces avec récompense facultatives via Google AdMob. L'application est configurée comme <strong>non destinée aux enfants</strong>.</p>
 <h3>Consentement dans l'EEE, au Royaume-Uni et en Suisse</h3>
@@ -709,7 +751,8 @@ s10:`<p>BudgetX ne s'adresse pas aux enfants de moins de 13 ans (ou de l'âge mi
 s11_title:'11. Conservation des données',
 s11:`<ul><li><strong>Données locales :</strong> supprimées lorsque vous désinstallez l'application.</li>
 <li><strong>Données cloud :</strong> non supprimées automatiquement lors de la désinstallation. Utilisez <em>Paramètres → Données → Supprimer le compte</em> avant de désinstaller.</li>
-<li><strong>Analytics / Crashlytics :</strong> soumis aux durées de conservation par défaut de Firebase/Google (environ 2 mois pour Analytics ; environ 90 jours pour Crashlytics).</li></ul>
+<li><strong>Analytics / Crashlytics :</strong> soumis aux durées de conservation par défaut de Firebase/Google (environ 2 mois pour Analytics ; environ 90 jours pour Crashlytics).</li>
+<li><strong>BudgetX sur WhatsApp :</strong> les messages, messages vocaux et photos ne sont pas conservés. La connexion (un code à sens unique de votre numéro) est conservée jusqu'à ce que vous vous déconnectiez ou supprimiez votre compte ; les compteurs quotidiens de messages sont supprimés au bout de deux jours.</li></ul>
 <div class="box-amber"><strong>Important :</strong> si vous désinstallez l'application sans supprimer d'abord votre compte, vos données financières restent dans le cloud. Demandez leur suppression à <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>`,
 s12_title:'12. Transferts internationaux de données',
 s12:`<ul><li><span class="rtag">UE/EEE</span> Les transferts vers Google (États-Unis) reposent sur les clauses contractuelles types (CCT, art. 46 RGPD).</li>
@@ -735,19 +778,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. Contact et DPO',
 s16:`<ul><li><strong>E-mail :</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>Délai de réponse :</strong> 30 jours calendaires maximum (des délais spécifiques peuvent s'appliquer selon la région).</li>
 <li><strong>Langues d'assistance :</strong> espagnol, anglais.</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · Politique de confidentialité v2.4 · Distribution mondiale · Novembre 2026 · Développé par Antonio Barajas (dtonybarajas)',
+footer:'BudgetX · com.dtonybarajas.budgetx · Politique de confidentialité v2.5 · Distribution mondiale · Novembre 2026 · Développé par Antonio Barajas (dtonybarajas)',
 },
 
 de: {
 dir:'ltr', lang:'de',
 title:'Datenschutzrichtlinie — BudgetX',
-date:'Inkrafttreten: 17. November 2026 · Letzte Aktualisierung: 17. November 2026',
-badge:'Version 2.4 · Weltweite Verbreitung',
+date:'Inkrafttreten: 17. November 2026 · Letzte Aktualisierung: 29. November 2026',
+badge:'Version 2.5 · Weltweite Verbreitung',
 intro:`<p>Diese Datenschutzrichtlinie beschreibt, wie die App <strong>BudgetX</strong> (<code>com.dtonybarajas.budgetx</code>) Ihre Daten erhebt, verwendet, speichert und weitergibt. BudgetX ist nur für Android verfügbar.</p>`,
 summary_title:'Das Wichtigste in Kürze',
 summary:'Ihre Finanzdaten gehören Ihnen. Wir verkaufen oder teilen sie nicht für Marketingzwecke. Sie können alle Daten jederzeit unter <em>Einstellungen → Daten → Konto löschen</em> entfernen.',
@@ -790,13 +835,22 @@ s4_table:[
 ['Firebase Analytics','Aggregierte Statistiken','Nutzungsereignisse, keine Titel/Beträge'],
 ['Firebase Crashlytics','Fehlerberichte','Absturzdiagnosen'],
 ['Firebase AI / Google Gemini','KI-Einblicke','Aggregierte Daten + Währung + Sprache'],
+['WhatsApp Business Platform (Meta)','BudgetX auf WhatsApp (optional)','Ihre WhatsApp-Nummer und die Nachrichten, Sprachnachrichten und Fotos, die Sie an BudgetX senden'],
+['Google Vertex AI (Gemini)','Lesen der über WhatsApp gesendeten Nachrichten','Die Nachricht, Sprachnachricht oder das Foto; Ihre Währung, Sprache, Zeitzone sowie die Namen Ihrer Konten und Kategorien'],
 ['Google AdMob','Werbung (kostenlose Version)','Werbe-ID, Gerätedaten, App-Interaktionen, ungefährer Standort (aus der IP-Adresse)'],
 ['Google Play Billing','In-App-Käufe','Von Google Play verwaltet'],
 ['RestCountries API','Länder-/Währungsreferenz','Keine persönlichen Daten'],
 ],
 s5_title:'5. KI-gestützte Einblicke',
 s5_disclaimer:'<strong>⚠️ Hinweis:</strong> KI-Einblicke sind <strong>nur zur Information</strong> und stellen <strong>keine Finanz- oder Anlageberatung</strong> dar.',
-s5:`<p>BudgetX nutzt Firebase AI (Google-Gemini-API), um Budget-Einblicke zu erstellen. Wir senden nur aggregierte Finanzdaten (Zusammenfassungen nach Kategorie, Summen und Zeiträume), niemals die Freitext-Titel Ihrer Transaktionen. Antworten werden in Ihrem privaten Cloud-Bereich gespeichert und unterliegen einer täglichen Anfragegrenze.</p>`,
+s5:`<p>BudgetX nutzt Firebase AI (Google-Gemini-API), um Budget-Einblicke zu erstellen. Wir senden nur aggregierte Finanzdaten (Zusammenfassungen nach Kategorie, Summen und Zeiträume), niemals die Freitext-Titel Ihrer Transaktionen. Antworten werden in Ihrem privaten Cloud-Bereich gespeichert und unterliegen einer täglichen Anfragegrenze.</p>
+<h3>BudgetX auf WhatsApp (optional)</h3>
+<p>Wenn Sie WhatsApp unter <em>Einstellungen → WhatsApp</em> verbinden (ein Konto ist erforderlich), können Sie Buchungen hinzufügen, indem Sie der WhatsApp-Nummer von BudgetX schreiben, eine Sprachnachricht senden oder ein Foto eines Kassenbons schicken.</p>
+<ul><li><strong>Was verarbeitet wird:</strong> Jede Nachricht, Sprachnachricht oder jedes Foto wird einmal von Google Vertex AI (Gemini) gelesen, um Betrag, Kategorie und Datum zu erkennen, zusammen mit Ihrer Währung, Sprache, Zeitzone und den Namen Ihrer Konten und Kategorien. Die erstellten Buchungen werden wie alle anderen in Ihrem Konto gespeichert.</li>
+<li><strong>Was wir nicht speichern:</strong> BudgetX speichert Ihre Nachrichten, Sprachnachrichten und Fotos nicht; sie werden nach dem Lesen verworfen. Auch Ihre Telefonnummer speichern wir nicht: nur einen daraus abgeleiteten Einweg-Code, aus dem sich die Nummer nicht zurückgewinnen lässt, und ihre letzten vier Ziffern, die in den Einstellungen angezeigt werden.</li>
+<li><strong>WhatsApp:</strong> Der Chat selbst läuft über WhatsApp (Meta Platforms) gemäß der <a href="https://www.whatsapp.com/legal/privacy-policy">Datenschutzrichtlinie von WhatsApp</a>. BudgetX kann ihn weder von Ihrem Telefon noch bei WhatsApp löschen.</li>
+<li><strong>Limits:</strong> Es gibt ein tägliches Nachrichtenlimit. Für das höhere Limit prüfen wir Ihren Kauf „Werbung entfernen“ bei Google Play und speichern davon nur einen Einweg-Code.</li>
+<li><strong>Beenden:</strong> Tippen Sie unter Einstellungen → WhatsApp auf <em>Trennen</em> oder senden Sie STOP im Chat. Das Löschen Ihres Kontos entfernt die Verbindung ebenfalls.</li></ul>`,
 s6_title:'6. Werbung (Google AdMob)',
 s6:`<p>Die kostenlose Version von BudgetX zeigt Banner- und optionale Belohnungsanzeigen über Google AdMob. Die App ist als <strong>nicht an Kinder gerichtet</strong> konfiguriert.</p>
 <h3>Einwilligung im EWR, im Vereinigten Königreich und in der Schweiz</h3>
@@ -872,7 +926,8 @@ s10:`<p>BudgetX richtet sich nicht an Kinder unter 13 Jahren (bzw. unter dem in 
 s11_title:'11. Datenspeicherung',
 s11:`<ul><li><strong>Lokale Daten:</strong> Werden beim Deinstallieren der App gelöscht.</li>
 <li><strong>Cloud-Daten:</strong> Werden beim Deinstallieren nicht automatisch gelöscht. Verwenden Sie vor dem Deinstallieren <em>Einstellungen → Daten → Konto löschen</em>.</li>
-<li><strong>Analytics / Crashlytics:</strong> Unterliegen den Standard-Aufbewahrungsfristen von Firebase/Google (ca. 2 Monate für Analytics; ca. 90 Tage für Crashlytics).</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> Unterliegen den Standard-Aufbewahrungsfristen von Firebase/Google (ca. 2 Monate für Analytics; ca. 90 Tage für Crashlytics).</li>
+<li><strong>BudgetX auf WhatsApp:</strong> Nachrichten, Sprachnachrichten und Fotos werden nicht gespeichert. Die Verbindung (ein Einweg-Code Ihrer Nummer) bleibt bestehen, bis Sie sie trennen oder Ihr Konto löschen; tägliche Nachrichtenzähler werden nach zwei Tagen gelöscht.</li></ul>
 <div class="box-amber"><strong>Wichtig:</strong> Wenn Sie die App deinstallieren, ohne vorher Ihr Konto zu löschen, bleiben Ihre Finanzdaten in der Cloud. Fordern Sie die Löschung unter <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a> an.</div>`,
 s12_title:'12. Internationale Datenübermittlungen',
 s12:`<ul><li><span class="rtag">EU/EWR</span> Übermittlungen an Google (USA) erfolgen auf Grundlage der Standardvertragsklauseln (SCC, Art. 46 DSGVO).</li>
@@ -898,19 +953,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. Kontakt und Datenschutzbeauftragter',
 s16:`<ul><li><strong>E-Mail:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>Antwortzeit:</strong> höchstens 30 Kalendertage (regional können andere Fristen gelten).</li>
 <li><strong>Support-Sprachen:</strong> Spanisch, Englisch.</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · Datenschutzrichtlinie v2.4 · Weltweite Verbreitung · November 2026 · Entwickelt von Antonio Barajas (dtonybarajas)',
+footer:'BudgetX · com.dtonybarajas.budgetx · Datenschutzrichtlinie v2.5 · Weltweite Verbreitung · November 2026 · Entwickelt von Antonio Barajas (dtonybarajas)',
 },
 
 pt: {
 dir:'ltr', lang:'pt',
 title:'Política de Privacidade — BudgetX',
-date:'Data de vigência: 17 de novembro de 2026 · Última atualização: 17 de novembro de 2026',
-badge:'Versão 2.4 · Distribuição Global',
+date:'Data de vigência: 17 de novembro de 2026 · Última atualização: 29 de novembro de 2026',
+badge:'Versão 2.5 · Distribuição Global',
 intro:`<p>Esta Política de Privacidade descreve como o aplicativo <strong>BudgetX</strong> (<code>com.dtonybarajas.budgetx</code>) coleta, usa, armazena e compartilha suas informações. BudgetX está disponível somente para Android.</p>`,
 summary_title:'O essencial em poucas palavras',
 summary:'Seus dados financeiros são seus. Não os vendemos nem os compartilhamos para fins de marketing. Você pode excluir todas as informações em <em>Configurações → Dados → Excluir conta</em>.',
@@ -953,13 +1010,22 @@ s4_table:[
 ['Firebase Analytics','Estatísticas agregadas','Eventos sem títulos/valores'],
 ['Firebase Crashlytics','Relatórios de erros','Diagnósticos de falhas'],
 ['Firebase AI / Google Gemini','Insights com IA','Dados agregados + moeda + idioma'],
+['WhatsApp Business Platform (Meta)','BudgetX no WhatsApp (opcional)','Seu número do WhatsApp e as mensagens, áudios e fotos que você envia ao BudgetX'],
+['Google Vertex AI (Gemini)','Leitura das mensagens enviadas pelo WhatsApp','A mensagem, o áudio ou a foto; sua moeda, idioma, fuso horário e os nomes das suas contas e categorias'],
 ['Google AdMob','Publicidade (versão gratuita)','ID de publicidade, dados do dispositivo, interações com o app, localização aproximada (a partir do endereço IP)'],
 ['Google Play Billing','Compras no app','Gerenciado pelo Google Play'],
 ['RestCountries API','Referência de países/moedas','Nenhum dado pessoal'],
 ],
 s5_title:'5. Insights com Inteligência Artificial',
 s5_disclaimer:'<strong>⚠️ Aviso:</strong> Os insights de IA são <strong>apenas informativos</strong> e <strong>não constituem aconselhamento financeiro</strong>. Consulte um profissional para decisões importantes.',
-s5:`<p>O BudgetX usa o Firebase AI (API Google Gemini) para gerar insights de orçamento. Enviamos apenas dados financeiros agregados (resumos por categoria, totais e períodos), nunca os títulos livres das suas transações. As respostas são salvas no seu espaço privado na nuvem e estão sujeitas a um limite diário de solicitações.</p>`,
+s5:`<p>O BudgetX usa o Firebase AI (API Google Gemini) para gerar insights de orçamento. Enviamos apenas dados financeiros agregados (resumos por categoria, totais e períodos), nunca os títulos livres das suas transações. As respostas são salvas no seu espaço privado na nuvem e estão sujeitas a um limite diário de solicitações.</p>
+<h3>BudgetX no WhatsApp (opcional)</h3>
+<p>Se você conectar o WhatsApp em <em>Configurações → WhatsApp</em> (é preciso ter uma conta), pode adicionar transações escrevendo, gravando um áudio ou enviando a foto de um recibo para o número de WhatsApp do BudgetX.</p>
+<ul><li><strong>O que é processado:</strong> cada mensagem, áudio ou foto que você envia é lido uma vez pelo Google Vertex AI (Gemini) para encontrar o valor, a categoria e a data, junto com sua moeda, idioma, fuso horário e os nomes das suas contas e categorias. As transações criadas são salvas na sua conta como qualquer outra.</li>
+<li><strong>O que não guardamos:</strong> o BudgetX não guarda suas mensagens, áudios nem fotos; eles são descartados depois de lidos. Também não guardamos seu número de telefone: apenas um código de mão única derivado dele, que não permite recuperar o número, e os quatro últimos dígitos, mostrados em Configurações.</li>
+<li><strong>WhatsApp:</strong> a conversa em si passa pelo WhatsApp (Meta Platforms) conforme a <a href="https://www.whatsapp.com/legal/privacy-policy">política de privacidade do WhatsApp</a>. O BudgetX não consegue apagá-la do seu telefone nem do WhatsApp.</li>
+<li><strong>Limites:</strong> há um limite diário de mensagens. Para o limite maior, verificamos sua compra "Remover anúncios" com o Google Play e guardamos apenas um código de mão única dela.</li>
+<li><strong>Como parar:</strong> toque em <em>Desconectar</em> em Configurações → WhatsApp ou envie STOP na conversa. Excluir sua conta também remove a conexão.</li></ul>`,
 s6_title:'6. Publicidade (Google AdMob)',
 s6:`<p>A versão gratuita do BudgetX exibe anúncios de banner e anúncios premiados opcionais via Google AdMob. O app está configurado como <strong>não direcionado a crianças</strong>.</p>
 <h3>Consentimento no EEE, Reino Unido e Suíça</h3>
@@ -1035,7 +1101,8 @@ s10:`<p>O BudgetX não se destina a crianças menores de 13 anos (ou da idade m�
 s11_title:'11. Retenção de dados',
 s11:`<ul><li><strong>Dados locais:</strong> excluídos ao desinstalar o app.</li>
 <li><strong>Dados na nuvem:</strong> não são excluídos automaticamente ao desinstalar. Use <em>Configurações → Dados → Excluir conta</em> antes de desinstalar.</li>
-<li><strong>Analytics / Crashlytics:</strong> sujeitos aos prazos de retenção padrão do Firebase/Google (cerca de 2 meses para o Analytics; cerca de 90 dias para o Crashlytics).</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> sujeitos aos prazos de retenção padrão do Firebase/Google (cerca de 2 meses para o Analytics; cerca de 90 dias para o Crashlytics).</li>
+<li><strong>BudgetX no WhatsApp:</strong> mensagens, áudios e fotos não são guardados. A conexão (um código de mão única do seu número) é mantida até você desconectar ou excluir sua conta; os contadores diários de mensagens são apagados após dois dias.</li></ul>
 <div class="box-amber"><strong>Importante:</strong> se você desinstalar o app sem excluir sua conta antes, seus dados financeiros permanecem na nuvem. Solicite a exclusão em <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>`,
 s12_title:'12. Transferências internacionais de dados',
 s12:`<ul><li><span class="rtag">UE/EEE</span> As transferências para o Google (EUA) são feitas com base em Cláusulas Contratuais Padrão (SCCs, art. 46 do RGPD).</li>
@@ -1061,19 +1128,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. Contato e DPO',
 s16:`<ul><li><strong>E-mail:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>Tempo de resposta:</strong> no máximo 30 dias corridos (prazos específicos por região podem ser aplicáveis).</li>
 <li><strong>Idiomas de atendimento:</strong> espanhol, inglês.</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · Política de Privacidade v2.4 · Distribuição Global · Novembro 2026 · Desenvolvido por Antonio Barajas (dtonybarajas)',
+footer:'BudgetX · com.dtonybarajas.budgetx · Política de Privacidade v2.5 · Distribuição Global · Novembro 2026 · Desenvolvido por Antonio Barajas (dtonybarajas)',
 },
 
 hi: {
 dir:'ltr', lang:'hi',
 title:'गोपनीयता नीति — BudgetX',
-date:'प्रभावी तिथि: 17 नवंबर 2026 · अंतिम अपडेट: 17 नवंबर 2026',
-badge:'संस्करण 2.4 · वैश्विक वितरण',
+date:'प्रभावी तिथि: 17 नवंबर 2026 · अंतिम अपडेट: 29 नवंबर 2026',
+badge:'संस्करण 2.5 · वैश्विक वितरण',
 intro:`<p>यह गोपनीयता नीति बताती है कि <strong>BudgetX</strong> ऐप (<code>com.dtonybarajas.budgetx</code>) आपकी जानकारी को कैसे एकत्र, उपयोग, संग्रहीत और साझा करता है। BudgetX केवल Android के लिए उपलब्ध है।</p>`,
 summary_title:'संक्षेप में मुख्य बातें',
 summary:'आपका वित्तीय डेटा आपका है। हम इसे मार्केटिंग के लिए नहीं बेचते या साझा करते। आप किसी भी समय <em>सेटिंग → डेटा → खाता मिटाएं</em> से सब कुछ मिटा सकते हैं।',
@@ -1116,13 +1185,22 @@ s4_table:[
 ['Firebase Analytics','एकत्रित आंकड़े','बिना शीर्षकों/राशियों के इवेंट'],
 ['Firebase Crashlytics','त्रुटि रिपोर्ट','क्रैश डायग्नोस्टिक्स'],
 ['Firebase AI / Google Gemini','AI इनसाइट्स','एकत्रित डेटा + मुद्रा + भाषा'],
+['WhatsApp Business Platform (Meta)','WhatsApp पर BudgetX (वैकल्पिक)','आपका WhatsApp नंबर और BudgetX को भेजे गए मैसेज, वॉइस नोट और फ़ोटो'],
+['Google Vertex AI (Gemini)','WhatsApp पर भेजे गए मैसेज पढ़ना','मैसेज, वॉइस नोट या फ़ोटो; आपकी मुद्रा, भाषा, टाइम ज़ोन और आपके खातों व कैटगरी के नाम'],
 ['Google AdMob','विज्ञापन (मुफ्त संस्करण)','विज्ञापन ID, डिवाइस डेटा, ऐप इंटरैक्शन, अनुमानित लोकेशन (IP पते से)'],
 ['Google Play Billing','इन-ऐप खरीदारी','Google Play द्वारा प्रबंधित'],
 ['RestCountries API','देश/मुद्रा संदर्भ','कोई व्यक्तिगत डेटा नहीं'],
 ],
 s5_title:'5. AI-संचालित इनसाइट्स',
 s5_disclaimer:'<strong>⚠️ महत्वपूर्ण:</strong> AI इनसाइट्स <strong>केवल सूचनात्मक उद्देश्यों के लिए</strong> हैं और <strong>वित्तीय सलाह नहीं हैं</strong>। महत्वपूर्ण निर्णयों के लिए किसी योग्य वित्तीय पेशेवर से परामर्श करें।',
-s5:`<p>BudgetX बजट इनसाइट्स बनाने के लिए Firebase AI (Google Gemini API) का उपयोग करता है। हम केवल एकत्रित वित्तीय डेटा भेजते हैं (श्रेणी-वार सारांश, कुल राशि और तारीख सीमाएं), कभी भी आपके लेन-देन के मुक्त-पाठ शीर्षक नहीं। जवाब क्लाउड में आपके निजी स्पेस में सहेजे जाते हैं और दैनिक अनुरोध सीमा के अधीन हैं।</p>`,
+s5:`<p>BudgetX बजट इनसाइट्स बनाने के लिए Firebase AI (Google Gemini API) का उपयोग करता है। हम केवल एकत्रित वित्तीय डेटा भेजते हैं (श्रेणी-वार सारांश, कुल राशि और तारीख सीमाएं), कभी भी आपके लेन-देन के मुक्त-पाठ शीर्षक नहीं। जवाब क्लाउड में आपके निजी स्पेस में सहेजे जाते हैं और दैनिक अनुरोध सीमा के अधीन हैं।</p>
+<h3>WhatsApp पर BudgetX (वैकल्पिक)</h3>
+<p>अगर आप <em>सेटिंग → WhatsApp</em> में WhatsApp कनेक्ट करते हैं (इसके लिए खाता ज़रूरी है), तो आप BudgetX के WhatsApp नंबर पर लिखकर, वॉइस नोट भेजकर या रसीद की फ़ोटो भेजकर लेन-देन जोड़ सकते हैं।</p>
+<ul><li><strong>क्या प्रोसेस होता है:</strong> आपका हर मैसेज, वॉइस नोट या फ़ोटो Google Vertex AI (Gemini) एक बार पढ़ता है, ताकि रकम, कैटगरी और तारीख पता चल सके; इसके साथ आपकी मुद्रा, भाषा, टाइम ज़ोन और आपके खातों व कैटगरी के नाम भी भेजे जाते हैं। बनाए गए लेन-देन बाकी लेन-देन की तरह आपके खाते में सेव होते हैं।</li>
+<li><strong>हम क्या नहीं रखते:</strong> BudgetX आपके मैसेज, वॉइस नोट या फ़ोटो सेव नहीं करता; पढ़ने के बाद उन्हें हटा दिया जाता है। हम आपका फ़ोन नंबर भी सेव नहीं करते: सिर्फ़ उससे बना एक-तरफ़ा कोड, जिससे नंबर वापस नहीं निकाला जा सकता, और उसके आखिरी चार अंक, जो सेटिंग में दिखते हैं।</li>
+<li><strong>WhatsApp:</strong> चैट खुद WhatsApp (Meta Platforms) से होकर जाती है, <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp की गोपनीयता नीति</a> के तहत। BudgetX इसे आपके फ़ोन से या WhatsApp से नहीं मिटा सकता।</li>
+<li><strong>सीमाएं:</strong> रोज़ भेजे जा सकने वाले मैसेज की एक सीमा है। ज़्यादा सीमा के लिए हम Google Play से आपकी "विज्ञापन हटाएं" खरीदारी की पुष्टि करते हैं और उसका सिर्फ़ एक-तरफ़ा कोड रखते हैं।</li>
+<li><strong>बंद करना:</strong> सेटिंग → WhatsApp में <em>डिस्कनेक्ट करें</em> पर टैप करें या चैट में STOP भेजें। अपना खाता मिटाने पर भी कनेक्शन हट जाता है।</li></ul>`,
 s6_title:'6. विज्ञापन (Google AdMob)',
 s6:`<p>BudgetX का मुफ्त संस्करण Google AdMob के माध्यम से बैनर और वैकल्पिक रिवॉर्डेड विज्ञापन दिखाता है। ऐप को <strong>बच्चों के लिए नहीं</strong> के रूप में कॉन्फ़िगर किया गया है।</p>
 <h3>EEA, UK और स्विट्ज़रलैंड में सहमति</h3>
@@ -1198,7 +1276,8 @@ s10:`<p>BudgetX 13 वर्ष से कम उम्र के बच्च�
 s11_title:'11. डेटा प्रतिधारण',
 s11:`<ul><li><strong>स्थानीय डेटा:</strong> ऐप अनइंस्टॉल करने पर हट जाता है।</li>
 <li><strong>क्लाउड डेटा:</strong> अनइंस्टॉल करने पर अपने-आप नहीं हटता। अनइंस्टॉल करने से पहले <em>सेटिंग → डेटा → खाता मिटाएं</em> का उपयोग करें।</li>
-<li><strong>Analytics / Crashlytics:</strong> Firebase/Google की डिफ़ॉल्ट प्रतिधारण अवधि के अधीन (Analytics के लिए लगभग 2 महीने; Crashlytics के लिए लगभग 90 दिन)।</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> Firebase/Google की डिफ़ॉल्ट प्रतिधारण अवधि के अधीन (Analytics के लिए लगभग 2 महीने; Crashlytics के लिए लगभग 90 दिन)।</li>
+<li><strong>WhatsApp पर BudgetX:</strong> मैसेज, वॉइस नोट और फ़ोटो सेव नहीं किए जाते। कनेक्शन (आपके नंबर का एक-तरफ़ा कोड) तब तक रहता है, जब तक आप डिस्कनेक्ट न करें या अपना खाता न मिटाएं; रोज़ के मैसेज काउंटर दो दिन बाद मिटा दिए जाते हैं।</li></ul>
 <div class="box-amber"><strong>महत्वपूर्ण:</strong> यदि आप पहले अपना खाता हटाए बिना ऐप अनइंस्टॉल करते हैं, तो आपका वित्तीय डेटा क्लाउड में बना रहता है। <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a> पर हटाने का अनुरोध करें।</div>`,
 s12_title:'12. अंतर्राष्ट्रीय डेटा स्थानांतरण',
 s12:`<ul><li><span class="rtag">EU/EEA</span> Google (USA) को डेटा स्थानांतरण मानक संविदात्मक खंडों (SCCs, GDPR अनुच्छेद 46) के तहत होता है।</li>
@@ -1224,19 +1303,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. संपर्क और DPO',
 s16:`<ul><li><strong>ईमेल:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>जवाब का समय:</strong> अधिकतम 30 कैलेंडर दिन (क्षेत्र के अनुसार अलग समय-सीमा लागू हो सकती है)।</li>
 <li><strong>सहायता की भाषाएं:</strong> स्पेनिश, अंग्रेज़ी।</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · गोपनीयता नीति v2.4 · वैश्विक वितरण · नवंबर 2026 · Antonio Barajas (dtonybarajas) द्वारा विकसित',
+footer:'BudgetX · com.dtonybarajas.budgetx · गोपनीयता नीति v2.5 · वैश्विक वितरण · नवंबर 2026 · Antonio Barajas (dtonybarajas) द्वारा विकसित',
 },
 
 ja: {
 dir:'ltr', lang:'ja',
 title:'プライバシーポリシー — BudgetX',
-date:'発効日：2026年11月17日・最終更新：2026年11月17日',
-badge:'バージョン 2.4・グローバル配信',
+date:'発効日：2026年11月17日・最終更新：2026年11月29日',
+badge:'バージョン 2.5・グローバル配信',
 intro:`<p>このプライバシーポリシーは、<strong>BudgetX</strong>アプリ（<code>com.dtonybarajas.budgetx</code>、以下「BudgetX」「当アプリ」「当社」）が世界中でご利用いただく際に、お客様の情報をどのように収集・使用・保存・共有するかを説明します。BudgetXはAndroid専用です。</p>`,
 summary_title:'要点',
 summary:'お客様の財務データはお客様のものです。マーケティング目的で販売・共有することはありません。<em>設定 → データ → アカウントを削除</em>からいつでも全データを削除できます。',
@@ -1279,13 +1360,22 @@ s4_table:[
 ['Firebase Analytics','集計統計','タイトル・金額なしの利用イベント'],
 ['Firebase Crashlytics','エラーレポート','クラッシュ診断'],
 ['Firebase AI / Google Gemini','AIインサイト','集計データ + 通貨 + 言語'],
+['WhatsApp Business Platform (Meta)','WhatsApp の BudgetX（任意）','WhatsApp の電話番号と、BudgetX に送ったメッセージ、ボイスメッセージ、写真'],
+['Google Vertex AI (Gemini)','WhatsApp で送られたメッセージの読み取り','メッセージ、ボイスメッセージまたは写真、通貨、言語、タイムゾーン、口座名とカテゴリ名'],
 ['Google AdMob','広告（無料版）','広告ID、端末データ、アプリの操作、おおよその位置情報（IPアドレスから推定）'],
 ['Google Play Billing','アプリ内購入','Google Playが管理'],
 ['RestCountries API','国・通貨リファレンス','個人データなし'],
 ],
 s5_title:'5. AIインサイト',
 s5_disclaimer:'<strong>⚠️ 重要：</strong>AIインサイトは<strong>情報提供のみを目的としており</strong>、<strong>財務・投資アドバイスではありません</strong>。重要な決定については資格のある専門家にご相談ください。',
-s5:`<p>BudgetXはFirebase AI（Google Gemini API）を使用して予算のインサイトを生成します。送信するのは集計された財務データ（カテゴリ別の集計、合計、期間）のみで、取引の自由入力のタイトルは送信しません。回答はクラウド上のお客様専用のスペースに保存され、1日あたりのリクエスト上限があります。</p>`,
+s5:`<p>BudgetXはFirebase AI（Google Gemini API）を使用して予算のインサイトを生成します。送信するのは集計された財務データ（カテゴリ別の集計、合計、期間）のみで、取引の自由入力のタイトルは送信しません。回答はクラウド上のお客様専用のスペースに保存され、1日あたりのリクエスト上限があります。</p>
+<h3>WhatsApp の BudgetX（任意）</h3>
+<p><em>設定 → WhatsApp</em> で WhatsApp を連携すると（アカウントが必要です）、BudgetX の WhatsApp 番号にメッセージ、ボイスメッセージ、レシートの写真を送るだけで取引を追加できます。</p>
+<ul><li><strong>処理される内容：</strong>送信されたメッセージ、ボイスメッセージ、写真は、金額・カテゴリ・日付を読み取るために Google Vertex AI（Gemini）が一度だけ読み取ります。その際、通貨、言語、タイムゾーン、口座名とカテゴリ名も使用します。作成された取引はほかの取引と同じようにアカウントに保存されます。</li>
+<li><strong>保存しないもの：</strong>BudgetX はメッセージ、ボイスメッセージ、写真を保存せず、読み取り後に破棄します。電話番号も保存しません。保存するのは番号から作成した元に戻せない一方向のコードと、設定に表示する末尾 4 桁だけです。</li>
+<li><strong>WhatsApp：</strong>チャット自体は <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp のプライバシーポリシー</a>に基づき WhatsApp（Meta Platforms）を経由します。BudgetX は端末や WhatsApp からチャットを削除できません。</li>
+<li><strong>上限：</strong>1 日に送れるメッセージ数には上限があります。上限を引き上げるため、「広告を削除」の購入を Google Play で確認し、その一方向のコードだけを保存します。</li>
+<li><strong>利用の停止：</strong>設定 → WhatsApp で<em>連携を解除</em>をタップするか、チャットで STOP と送信してください。アカウントを削除した場合も連携は解除されます。</li></ul>`,
 s6_title:'6. 広告（Google AdMob）',
 s6:`<p>BudgetXの無料版は、Google AdMobを通じてバナー広告と任意視聴のリワード広告を表示します。当アプリは<strong>子ども向けではない</strong>設定です。</p>
 <h3>EEA・英国・スイスでの同意</h3>
@@ -1361,7 +1451,8 @@ s10:`<p>BudgetXは13歳未満（またはお住まいの国で適用される最
 s11_title:'11. データ保持',
 s11:`<ul><li><strong>端末内のデータ：</strong>アプリをアンインストールすると削除されます。</li>
 <li><strong>クラウドのデータ：</strong>アンインストールしても自動的には削除されません。アンインストールする前に<em>設定 → データ → アカウントを削除</em>を使用してください。</li>
-<li><strong>Analytics / Crashlytics：</strong>Firebase/Googleの既定の保存期間に従います（Analyticsは約2か月、Crashlyticsは約90日）。</li></ul>
+<li><strong>Analytics / Crashlytics：</strong>Firebase/Googleの既定の保存期間に従います（Analyticsは約2か月、Crashlyticsは約90日）。</li>
+<li><strong>WhatsApp の BudgetX：</strong>メッセージ、ボイスメッセージ、写真は保存されません。連携（電話番号の一方向のコード）は、連携を解除するかアカウントを削除するまで保持され、1 日のメッセージ数のカウンターは 2 日後に削除されます。</li></ul>
 <div class="box-amber"><strong>重要：</strong>アカウントを削除せずにアプリをアンインストールした場合、財務データはクラウドに残ります。削除のご依頼は<a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>まで。</div>`,
 s12_title:'12. 国際データ転送',
 s12:`<ul><li><span class="rtag">EU/EEA</span> Google（米国）へのデータ移転は、標準契約条項（SCC、GDPR第46条）に基づいて行われます。</li>
@@ -1387,19 +1478,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. お問い合わせとDPO',
 s16:`<ul><li><strong>メール：</strong><a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>回答期間：</strong>最大30暦日（地域によって異なる期限が適用される場合があります）。</li>
 <li><strong>対応言語：</strong>スペイン語、英語。</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · プライバシーポリシー v2.4 · グローバル配信 · 2026年11月 · Antonio Barajas (dtonybarajas) 開発',
+footer:'BudgetX · com.dtonybarajas.budgetx · プライバシーポリシー v2.5 · グローバル配信 · 2026年11月 · Antonio Barajas (dtonybarajas) 開発',
 },
 
 ko: {
 dir:'ltr', lang:'ko',
 title:'개인정보 처리방침 — BudgetX',
-date:'시행일: 2026년 11월 17일 · 최종 업데이트: 2026년 11월 17일',
-badge:'버전 2.4 · 글로벌 배포',
+date:'시행일: 2026년 11월 17일 · 최종 업데이트: 2026년 11월 29일',
+badge:'버전 2.5 · 글로벌 배포',
 intro:`<p>본 개인정보 처리방침은 <strong>BudgetX</strong> 앱(<code>com.dtonybarajas.budgetx</code>)이 전 세계에서 귀하의 정보를 수집, 사용, 저장, 공유하는 방법을 설명합니다. BudgetX는 Android 전용입니다.</p>`,
 summary_title:'핵심 요약',
 summary:'귀하의 재무 데이터는 귀하의 것입니다. 마케팅 목적으로 판매하거나 공유하지 않습니다. <em>설정 → 데이터 → 계정 삭제</em>에서 언제든지 모든 정보를 삭제할 수 있습니다.',
@@ -1442,13 +1535,22 @@ s4_table:[
 ['Firebase Analytics','집계 통계','제목·금액 없는 사용 이벤트'],
 ['Firebase Crashlytics','오류 보고','충돌 진단'],
 ['Firebase AI / Google Gemini','AI 인사이트','집계 데이터 + 통화 + 언어'],
+['WhatsApp Business Platform (Meta)','WhatsApp의 BudgetX(선택)','WhatsApp 번호와 BudgetX에 보낸 메시지, 음성 메시지, 사진'],
+['Google Vertex AI (Gemini)','WhatsApp으로 보낸 메시지 읽기','메시지, 음성 메시지 또는 사진, 통화, 언어, 시간대, 계좌 및 카테고리 이름'],
 ['Google AdMob','광고(무료 버전)','광고 ID, 기기 데이터, 앱 상호작용, 대략적인 위치(IP 주소 기반)'],
 ['Google Play Billing','인앱 구매','Google Play 관리'],
 ['RestCountries API','국가/통화 참조','개인 데이터 없음'],
 ],
 s5_title:'5. AI 인사이트',
 s5_disclaimer:'<strong>⚠️ 중요:</strong> AI 인사이트는 <strong>정보 제공 목적에 한하며</strong>, <strong>금융·투자 조언이 아닙니다</strong>. 중요한 결정은 자격 있는 전문가와 상담하십시오.',
-s5:`<p>BudgetX는 Firebase AI(Google Gemini API)를 사용해 예산 인사이트를 생성합니다. 집계된 재무 데이터(카테고리별 요약, 합계, 기간)만 전송하며, 거래의 자유 입력 제목은 절대 전송하지 않습니다. 응답은 클라우드의 개인 공간에 저장되며 일일 요청 한도가 적용됩니다.</p>`,
+s5:`<p>BudgetX는 Firebase AI(Google Gemini API)를 사용해 예산 인사이트를 생성합니다. 집계된 재무 데이터(카테고리별 요약, 합계, 기간)만 전송하며, 거래의 자유 입력 제목은 절대 전송하지 않습니다. 응답은 클라우드의 개인 공간에 저장되며 일일 요청 한도가 적용됩니다.</p>
+<h3>WhatsApp의 BudgetX(선택)</h3>
+<p><em>설정 → WhatsApp</em>에서 WhatsApp을 연결하면(계정 필요) BudgetX의 WhatsApp 번호로 메시지를 쓰거나 음성 메시지 또는 영수증 사진을 보내 거래를 추가할 수 있습니다.</p>
+<ul><li><strong>처리되는 정보:</strong> 보내신 메시지, 음성 메시지, 사진은 금액, 카테고리, 날짜를 찾기 위해 Google Vertex AI(Gemini)가 한 번 읽으며, 이때 통화, 언어, 시간대, 계좌 및 카테고리 이름도 함께 사용됩니다. 생성된 거래는 다른 거래와 마찬가지로 계정에 저장됩니다.</li>
+<li><strong>보관하지 않는 정보:</strong> BudgetX는 메시지, 음성 메시지, 사진을 저장하지 않으며 읽은 후 폐기합니다. 전화번호도 저장하지 않습니다. 번호에서 만든, 번호로 되돌릴 수 없는 단방향 코드와 설정에 표시되는 마지막 네 자리만 보관합니다.</li>
+<li><strong>WhatsApp:</strong> 채팅 자체는 <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp 개인정보처리방침</a>에 따라 WhatsApp(Meta Platforms)을 통해 전송됩니다. BudgetX는 휴대폰이나 WhatsApp에서 채팅을 삭제할 수 없습니다.</li>
+<li><strong>한도:</strong> 하루에 보낼 수 있는 메시지 수에는 한도가 있습니다. 더 높은 한도를 위해 Google Play에서 '광고 제거' 구매를 확인하며, 그 단방향 코드만 보관합니다.</li>
+<li><strong>중지:</strong> 설정 → WhatsApp에서 <em>연결 해제</em>를 탭하거나 채팅에서 STOP을 보내세요. 계정을 삭제해도 연결이 해제됩니다.</li></ul>`,
 s6_title:'6. 광고(Google AdMob)',
 s6:`<p>BudgetX 무료 버전은 Google AdMob을 통해 배너 광고와 선택형 리워드 광고를 표시합니다. 앱은 <strong>아동 대상이 아닌</strong> 것으로 설정되어 있습니다.</p>
 <h3>EEA·영국·스위스에서의 동의</h3>
@@ -1524,7 +1626,8 @@ s10:`<p>BudgetX는 만 13세 미만(또는 귀하의 국가에서 적용되는 �
 s11_title:'11. 데이터 보존',
 s11:`<ul><li><strong>기기 내 데이터:</strong> 앱을 삭제하면 함께 삭제됩니다.</li>
 <li><strong>클라우드 데이터:</strong> 앱을 삭제해도 자동으로 삭제되지 않습니다. 앱을 삭제하기 전에 <em>설정 → 데이터 → 계정 삭제</em>를 사용하십시오.</li>
-<li><strong>Analytics / Crashlytics:</strong> Firebase/Google의 기본 보존 기간을 따릅니다(Analytics 약 2개월, Crashlytics 약 90일).</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> Firebase/Google의 기본 보존 기간을 따릅니다(Analytics 약 2개월, Crashlytics 약 90일).</li>
+<li><strong>WhatsApp의 BudgetX:</strong> 메시지, 음성 메시지, 사진은 저장되지 않습니다. 연결 정보(전화번호의 단방향 코드)는 연결을 해제하거나 계정을 삭제할 때까지 보관되며, 일일 메시지 카운터는 2일 후 삭제됩니다.</li></ul>
 <div class="box-amber"><strong>중요:</strong> 계정을 먼저 삭제하지 않고 앱을 삭제하면 재무 데이터가 클라우드에 남습니다. <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>로 삭제를 요청하십시오.</div>`,
 s12_title:'12. 국제 데이터 이전',
 s12:`<ul><li><span class="rtag">EU/EEA</span> Google(미국)로의 이전은 표준계약조항(SCC, GDPR 제46조)에 따라 이루어집니다.</li>
@@ -1550,19 +1653,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. 연락처 및 DPO',
 s16:`<ul><li><strong>이메일:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>답변 기한:</strong> 최대 30일(역일)(지역에 따라 다른 기한이 적용될 수 있음).</li>
 <li><strong>지원 언어:</strong> 스페인어, 영어.</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · 개인정보 처리방침 v2.4 · 글로벌 배포 · 2026년 11월 · Antonio Barajas (dtonybarajas) 개발',
+footer:'BudgetX · com.dtonybarajas.budgetx · 개인정보 처리방침 v2.5 · 글로벌 배포 · 2026년 11월 · Antonio Barajas (dtonybarajas) 개발',
 },
 
 ar: {
 dir:'rtl', lang:'ar',
 title:'سياسة الخصوصية — BudgetX',
-date:'تاريخ السريان: 17 نوفمبر 2026 · آخر تحديث: 17 نوفمبر 2026',
-badge:'الإصدار 2.4 · التوزيع العالمي',
+date:'تاريخ السريان: 17 نوفمبر 2026 · آخر تحديث: 29 نوفمبر 2026',
+badge:'الإصدار 2.5 · التوزيع العالمي',
 intro:`<p>تصف سياسة الخصوصية هذه كيفية قيام تطبيق <strong>BudgetX</strong> (<code>com.dtonybarajas.budgetx</code>، المشار إليه فيما بعد بـ"BudgetX" أو "التطبيق" أو "نحن") بجمع معلوماتك واستخدامها وتخزينها ومشاركتها عند استخدامه في أي مكان حول العالم. BudgetX متاح لنظام Android فقط.</p>`,
 summary_title:'الخلاصة باختصار',
 summary:'بياناتك المالية ملكك وحدك. لا نبيعها ولا نشاركها لأغراض تسويقية. يمكنك حذف جميع معلوماتك في أي وقت من <em>الإعدادات ← البيانات ← حذف الحساب</em>.',
@@ -1605,13 +1710,22 @@ s4_table:[
 ['Firebase Analytics','إحصاءات مجمّعة','أحداث الاستخدام دون عناوين أو مبالغ'],
 ['Firebase Crashlytics','تقارير الأخطاء','تشخيصات الأعطال'],
 ['Firebase AI / Google Gemini','رؤى الذكاء الاصطناعي','بيانات مجمّعة + عملة + لغة'],
+['WhatsApp Business Platform (Meta)','BudgetX على واتساب (اختياري)','رقم واتساب الخاص بك والرسائل والرسائل الصوتية والصور التي ترسلها إلى BudgetX'],
+['Google Vertex AI (Gemini)','قراءة الرسائل المرسلة عبر واتساب','الرسالة أو الرسالة الصوتية أو الصورة، وعملتك ولغتك ومنطقتك الزمنية وأسماء حساباتك وفئاتك'],
 ['Google AdMob','إعلانات (النسخة المجانية)','معرّف الإعلانات، بيانات الجهاز، التفاعلات مع التطبيق، الموقع التقريبي (من عنوان IP)'],
 ['Google Play Billing','المشتريات داخل التطبيق','تديرها Google Play'],
 ['RestCountries API','مرجع البلدان والعملات','لا توجد بيانات شخصية'],
 ],
 s5_title:'5. رؤى الذكاء الاصطناعي',
 s5_disclaimer:'<strong>⚠️ تنبيه مهم:</strong> رؤى الذكاء الاصطناعي <strong>للأغراض الإعلامية فقط</strong> و<strong>لا تُعدّ نصيحة مالية أو استثمارية</strong>. استشر متخصصاً مؤهلاً للقرارات الهامة.',
-s5:`<p>يستخدم BudgetX خدمة Firebase AI (واجهة Google Gemini) لتوليد رؤى الميزانية. نرسل فقط بيانات مالية مجمّعة (ملخصات حسب الفئة والإجماليات والفترات الزمنية)، ولا نرسل أبداً العناوين النصية لمعاملاتك. تُحفظ الردود في مساحتك الخاصة على السحابة وتخضع لحد أقصى يومي للطلبات.</p>`,
+s5:`<p>يستخدم BudgetX خدمة Firebase AI (واجهة Google Gemini) لتوليد رؤى الميزانية. نرسل فقط بيانات مالية مجمّعة (ملخصات حسب الفئة والإجماليات والفترات الزمنية)، ولا نرسل أبداً العناوين النصية لمعاملاتك. تُحفظ الردود في مساحتك الخاصة على السحابة وتخضع لحد أقصى يومي للطلبات.</p>
+<h3>BudgetX على واتساب (اختياري)</h3>
+<p>إذا ربطت واتساب من <em>الإعدادات ← واتساب</em> (يلزم وجود حساب)، يمكنك إضافة المعاملات بالكتابة أو بتسجيل رسالة صوتية أو بإرسال صورة إيصال إلى رقم واتساب الخاص بـ BudgetX.</p>
+<ul><li><strong>ما تتم معالجته:</strong> يقرأ Google Vertex AI (Gemini) كل رسالة أو رسالة صوتية أو صورة ترسلها مرة واحدة لمعرفة المبلغ والفئة والتاريخ، مع عملتك ولغتك ومنطقتك الزمنية وأسماء حساباتك وفئاتك. وتُحفظ المعاملات الناتجة في حسابك مثل أي معاملة أخرى.</li>
+<li><strong>ما لا نحتفظ به:</strong> لا يحفظ BudgetX رسائلك أو رسائلك الصوتية أو صورك، بل يتخلص منها بعد قراءتها. ولا نحفظ رقم هاتفك أيضًا: نحتفظ فقط برمز أحادي الاتجاه مشتق منه لا يمكن إعادته إلى الرقم، وبآخر أربعة أرقام منه تظهر في الإعدادات.</li>
+<li><strong>واتساب:</strong> تمر المحادثة نفسها عبر واتساب (Meta Platforms) وفق <a href="https://www.whatsapp.com/legal/privacy-policy">سياسة خصوصية واتساب</a>. ولا يستطيع BudgetX حذفها من هاتفك أو من واتساب.</li>
+<li><strong>الحدود:</strong> يوجد حد يومي لعدد الرسائل. وللحصول على الحد الأعلى نتحقق من شرائك «إزالة الإعلانات» لدى Google Play ونحتفظ فقط برمز أحادي الاتجاه له.</li>
+<li><strong>الإيقاف:</strong> انقر على <em>إلغاء الربط</em> في الإعدادات ← واتساب أو أرسل STOP في المحادثة. كما يؤدي حذف حسابك إلى إزالة الربط.</li></ul>`,
 s6_title:'6. الإعلانات (Google AdMob)',
 s6:`<p>تعرض النسخة المجانية من BudgetX إعلانات بانر وإعلانات مكافأة اختيارية عبر Google AdMob. تم ضبط التطبيق على أنه <strong>غير موجّه للأطفال</strong>.</p>
 <h3>الموافقة في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا</h3>
@@ -1687,7 +1801,8 @@ s10:`<p>لا يستهدف BudgetX الأطفال دون سن 13 عاماً (أو
 s11_title:'11. الاحتفاظ بالبيانات',
 s11:`<ul><li><strong>البيانات المحلية:</strong> تُحذف عند إلغاء تثبيت التطبيق.</li>
 <li><strong>بيانات السحابة:</strong> لا تُحذف تلقائياً عند إلغاء التثبيت. استخدم <em>الإعدادات ← البيانات ← حذف الحساب</em> قبل إلغاء التثبيت.</li>
-<li><strong>Analytics / Crashlytics:</strong> تخضع لمدد الاحتفاظ الافتراضية لدى Firebase/Google (نحو شهرين لـ Analytics، ونحو 90 يوماً لـ Crashlytics).</li></ul>
+<li><strong>Analytics / Crashlytics:</strong> تخضع لمدد الاحتفاظ الافتراضية لدى Firebase/Google (نحو شهرين لـ Analytics، ونحو 90 يوماً لـ Crashlytics).</li>
+<li><strong>BudgetX على واتساب:</strong> لا تُحفظ الرسائل أو الرسائل الصوتية أو الصور. ويُحتفظ بالربط (رمز أحادي الاتجاه لرقمك) حتى تلغي الربط أو تحذف حسابك، وتُحذف عدادات الرسائل اليومية بعد يومين.</li></ul>
 <div class="box-amber"><strong>مهم:</strong> إذا ألغيت تثبيت التطبيق دون حذف حسابك أولاً، تبقى بياناتك المالية في السحابة. اطلب حذفها عبر <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>`,
 s12_title:'12. نقل البيانات الدولي',
 s12:`<ul><li><span class="rtag">الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية</span> يتم نقل البيانات إلى Google (الولايات المتحدة) بموجب البنود التعاقدية القياسية (SCCs، المادة 46 من GDPR).</li>
@@ -1713,19 +1828,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. التواصل ومسؤول حماية البيانات',
 s16:`<ul><li><strong>البريد الإلكتروني:</strong> <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>وقت الرد:</strong> 30 يوماً تقويمياً كحد أقصى (قد تنطبق مُدد مختلفة حسب المنطقة).</li>
 <li><strong>لغات الدعم:</strong> الإسبانية، الإنجليزية.</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · سياسة الخصوصية v2.4 · التوزيع العالمي · نوفمبر 2026 · تطوير Antonio Barajas (dtonybarajas)',
+footer:'BudgetX · com.dtonybarajas.budgetx · سياسة الخصوصية v2.5 · التوزيع العالمي · نوفمبر 2026 · تطوير Antonio Barajas (dtonybarajas)',
 },
 
 zhs: {
 dir:'ltr', lang:'zh-Hans',
 title:'隐私政策 — BudgetX',
-date:'生效日期：2026年11月17日 · 最后更新：2026年11月17日',
-badge:'版本 2.4 · 全球发布',
+date:'生效日期：2026年11月17日 · 最后更新：2026年11月29日',
+badge:'版本 2.5 · 全球发布',
 intro:`<p>本隐私政策说明 <strong>BudgetX</strong> 应用（<code>com.dtonybarajas.budgetx</code>，以下简称“BudgetX”“本应用”或“我们”）在全球范围内使用时，如何收集、使用、存储和共享您的信息。建议您在使用本应用前阅读本政策。BudgetX 仅支持 Android。</p>`,
 summary_title:'要点速览',
 summary:'您的财务数据属于您。我们不会出售这些数据，也不会出于营销目的与第三方共享。我们仅将其用于运行本应用。您可以随时在 <em>设置 → 数据 → 删除账号</em> 中删除您的全部信息。',
@@ -1786,13 +1903,22 @@ s4_table:[
 ['Firebase Analytics','汇总使用统计','使用事件，不含标题/金额'],
 ['Firebase Crashlytics','错误报告','崩溃诊断'],
 ['Firebase AI / Google Gemini','AI 分析建议','汇总数据 + 货币 + 语言'],
+['WhatsApp Business Platform (Meta)','WhatsApp 上的 BudgetX（可选）','你的 WhatsApp 号码，以及你发送给 BudgetX 的消息、语音消息和照片'],
+['Google Vertex AI (Gemini)','读取通过 WhatsApp 发送的消息','消息、语音消息或照片；你的货币、语言、时区以及账户和类别名称'],
 ['Google AdMob','广告（免费版）','广告 ID、设备数据、应用内互动、大致位置（根据 IP 地址推断）'],
 ['Google Play Billing','应用内购买','完全由 Google Play 处理'],
 ['RestCountries API','国家/货币参考数据','不含个人数据'],
 ],
 s5_title:'5. AI 分析建议',
 s5_disclaimer:'<strong>⚠️ 重要提示：</strong>BudgetX 的 AI 分析建议<strong>仅供参考</strong>，<strong>不构成任何财务、税务或投资建议</strong>。做出重要决定前，请咨询合格的财务专业人士。',
-s5:`<p>BudgetX 使用 Firebase AI（Google Gemini API）生成预算分析建议。我们只发送汇总的财务数据（按类别汇总、总额和日期范围），绝不发送您交易的自由文本标题。回复会保存在您在云端的私人空间中，并受每日请求次数上限的限制。</p>`,
+s5:`<p>BudgetX 使用 Firebase AI（Google Gemini API）生成预算分析建议。我们只发送汇总的财务数据（按类别汇总、总额和日期范围），绝不发送您交易的自由文本标题。回复会保存在您在云端的私人空间中，并受每日请求次数上限的限制。</p>
+<h3>WhatsApp 上的 BudgetX（可选）</h3>
+<p>如果你在<em>设置 → WhatsApp</em>中连接 WhatsApp（需要账号），就可以向 BudgetX 的 WhatsApp 号码发送文字、语音消息或收据照片来添加交易。</p>
+<ul><li><strong>处理的内容：</strong>你发送的每条消息、语音消息或照片都会由 Google Vertex AI（Gemini）读取一次，以识别金额、类别和日期，同时会使用你的货币、语言、时区以及账户和类别名称。生成的交易会像其他交易一样保存在你的账号中。</li>
+<li><strong>我们不保存的内容：</strong>BudgetX 不保存你的消息、语音消息或照片，读取后即丢弃。我们也不保存你的电话号码：只保存由号码生成、无法还原成号码的单向代码，以及在设置中显示的后四位数字。</li>
+<li><strong>WhatsApp：</strong>聊天本身通过 WhatsApp（Meta Platforms）进行，适用 <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp 隐私政策</a>。BudgetX 无法从你的手机或 WhatsApp 中删除聊天内容。</li>
+<li><strong>上限：</strong>每天可发送的消息数量有上限。为了提供更高的上限，我们会通过 Google Play 核实你的“移除广告”购买，并且只保存它的单向代码。</li>
+<li><strong>停止使用：</strong>在设置 → WhatsApp 中点按<em>断开连接</em>，或在聊天中发送 STOP。删除账号也会解除连接。</li></ul>`,
 s6_title:'6. 广告（Google AdMob）',
 s6:`<p>BudgetX 免费版通过 Google AdMob 展示横幅广告和可自愿观看的激励广告。本应用设置为<strong>不面向儿童</strong>。</p>
 <h3>欧洲经济区 / 英国 / 瑞士的同意</h3>
@@ -1868,7 +1994,8 @@ s10:`<p>BudgetX 不面向 13 岁以下的儿童（或您所在国家/地区适�
 s11_title:'11. 数据保留',
 s11:`<ul><li><strong>本地数据：</strong>卸载应用时删除。</li>
 <li><strong>云端数据：</strong>卸载时不会自动删除。请在卸载前使用 <em>设置 → 数据 → 删除账号</em>。</li>
-<li><strong>Analytics / Crashlytics：</strong>遵循 Firebase/Google 的默认保留期限（Analytics 约 2 个月；Crashlytics 约 90 天）。</li></ul>
+<li><strong>Analytics / Crashlytics：</strong>遵循 Firebase/Google 的默认保留期限（Analytics 约 2 个月；Crashlytics 约 90 天）。</li>
+<li><strong>WhatsApp 上的 BudgetX：</strong>不保存消息、语音消息和照片。连接信息（你号码的单向代码）会保留到你断开连接或删除账号为止；每日消息计数会在两天后删除。</li></ul>
 <div class="box-amber"><strong>重要：</strong>如果您未先删除账号就卸载应用，您的财务数据将保留在云端。请发送邮件至 <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a> 申请删除。</div>`,
 s12_title:'12. 国际数据传输',
 s12:`<ul><li><span class="rtag">欧盟/欧洲经济区</span> 向 Google（美国）的数据传输依据标准合同条款（SCCs，GDPR 第 46 条）进行。</li>
@@ -1894,19 +2021,21 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. 联系方式与数据保护官',
 s16:`<ul><li><strong>电子邮件：</strong><a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>答复时间：</strong>最长 30 个自然日（部分地区可能适用不同时限）。</li>
 <li><strong>客服语言：</strong>西班牙语、英语。</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · 隐私政策 v2.4 · 全球发布 · 2026年11月 · 由 Antonio Barajas (dtonybarajas) 开发',
+footer:'BudgetX · com.dtonybarajas.budgetx · 隐私政策 v2.5 · 全球发布 · 2026年11月 · 由 Antonio Barajas (dtonybarajas) 开发',
 },
 
 zht: {
 dir:'ltr', lang:'zh-Hant',
 title:'隱私權政策 — BudgetX',
-date:'生效日期：2026年11月17日 · 最後更新：2026年11月17日',
-badge:'版本 2.4 · 全球發布',
+date:'生效日期：2026年11月17日 · 最後更新：2026年11月29日',
+badge:'版本 2.5 · 全球發布',
 intro:`<p>本隱私權政策說明 <strong>BudgetX</strong> 應用程式（<code>com.dtonybarajas.budgetx</code>，以下簡稱「BudgetX」「本應用程式」或「我們」）在全球各地使用時，如何蒐集、使用、儲存及分享您的資訊。建議您在使用本應用程式前閱讀本政策。BudgetX 僅支援 Android。</p>`,
 summary_title:'重點摘要',
 summary:'您的財務資料屬於您。我們不會出售這些資料，也不會為行銷目的與第三方分享。我們僅將其用於運作本應用程式。您可以隨時在 <em>設定 → 資料 → 刪除帳號</em> 中刪除您的所有資訊。',
@@ -1967,13 +2096,22 @@ s4_table:[
 ['Firebase Analytics','彙總使用統計','使用事件，不含標題／金額'],
 ['Firebase Crashlytics','錯誤回報','當機診斷'],
 ['Firebase AI / Google Gemini','AI 分析建議','彙總資料 + 貨幣 + 語言'],
+['WhatsApp Business Platform (Meta)','WhatsApp 上的 BudgetX（選用）','你的 WhatsApp 號碼，以及你傳送給 BudgetX 的訊息、語音訊息和照片'],
+['Google Vertex AI (Gemini)','讀取透過 WhatsApp 傳送的訊息','訊息、語音訊息或照片；你的貨幣、語言、時區以及帳戶和類別名稱'],
 ['Google AdMob','廣告（免費版）','廣告 ID、裝置資料、應用程式內互動、大致位置（依 IP 位址推估）'],
 ['Google Play Billing','應用程式內購買','完全由 Google Play 處理'],
 ['RestCountries API','國家／貨幣參考資料','不含個人資料'],
 ],
 s5_title:'5. AI 分析建議',
 s5_disclaimer:'<strong>⚠️ 重要提醒：</strong>BudgetX 的 AI 分析建議<strong>僅供參考</strong>，<strong>不構成任何財務、稅務或投資建議</strong>。做出重要決定前，請諮詢合格的財務專業人士。',
-s5:`<p>BudgetX 使用 Firebase AI（Google Gemini API）產生預算分析建議。我們只傳送彙總的財務資料（依類別彙總、總額及日期範圍），絕不傳送您交易的自由文字標題。回應會儲存在您在雲端的私人空間中，並受每日請求次數上限限制。</p>`,
+s5:`<p>BudgetX 使用 Firebase AI（Google Gemini API）產生預算分析建議。我們只傳送彙總的財務資料（依類別彙總、總額及日期範圍），絕不傳送您交易的自由文字標題。回應會儲存在您在雲端的私人空間中，並受每日請求次數上限限制。</p>
+<h3>WhatsApp 上的 BudgetX（選用）</h3>
+<p>如果你在<em>設定 → WhatsApp</em>中連結 WhatsApp（需要帳號），就可以向 BudgetX 的 WhatsApp 號碼傳送文字、語音訊息或收據照片來新增交易。</p>
+<ul><li><strong>處理的內容：</strong>你傳送的每則訊息、語音訊息或照片都會由 Google Vertex AI（Gemini）讀取一次，以辨識金額、類別和日期，同時會使用你的貨幣、語言、時區以及帳戶和類別名稱。產生的交易會像其他交易一樣儲存在你的帳號中。</li>
+<li><strong>我們不保存的內容：</strong>BudgetX 不保存你的訊息、語音訊息或照片，讀取後即捨棄。我們也不保存你的電話號碼：只保存由號碼產生、無法還原成號碼的單向代碼，以及在設定中顯示的末四碼。</li>
+<li><strong>WhatsApp：</strong>聊天本身透過 WhatsApp（Meta Platforms）進行，適用 <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp 隱私權政策</a>。BudgetX 無法從你的手機或 WhatsApp 中刪除聊天內容。</li>
+<li><strong>上限：</strong>每天可傳送的訊息數量有上限。為了提供更高的上限，我們會透過 Google Play 核實你的「移除廣告」購買，而且只保存它的單向代碼。</li>
+<li><strong>停止使用：</strong>在設定 → WhatsApp 中輕觸<em>解除連結</em>，或在聊天中傳送 STOP。刪除帳號也會解除連結。</li></ul>`,
 s6_title:'6. 廣告（Google AdMob）',
 s6:`<p>BudgetX 免費版透過 Google AdMob 顯示橫幅廣告及可自行選擇觀看的獎勵廣告。本應用程式設定為<strong>不以兒童為對象</strong>。</p>
 <h3>歐洲經濟區／英國／瑞士的同意</h3>
@@ -2049,7 +2187,8 @@ s10:`<p>BudgetX 不以 13 歲以下兒童為對象（或您所在國家／地區
 s11_title:'11. 資料保留',
 s11:`<ul><li><strong>本機資料：</strong>解除安裝應用程式時刪除。</li>
 <li><strong>雲端資料：</strong>解除安裝時不會自動刪除。請在解除安裝前使用 <em>設定 → 資料 → 刪除帳號</em>。</li>
-<li><strong>Analytics / Crashlytics：</strong>依 Firebase/Google 的預設保留期限（Analytics 約 2 個月；Crashlytics 約 90 天）。</li></ul>
+<li><strong>Analytics / Crashlytics：</strong>依 Firebase/Google 的預設保留期限（Analytics 約 2 個月；Crashlytics 約 90 天）。</li>
+<li><strong>WhatsApp 上的 BudgetX：</strong>不保存訊息、語音訊息和照片。連結資訊（你號碼的單向代碼）會保留到你解除連結或刪除帳號為止；每日訊息計數會在兩天後刪除。</li></ul>
 <div class="box-amber"><strong>重要：</strong>若您未先刪除帳號就解除安裝應用程式，您的財務資料會保留在雲端。請寄送電子郵件至 <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a> 申請刪除。</div>`,
 s12_title:'12. 跨境資料傳輸',
 s12:`<ul><li><span class="rtag">歐盟／歐洲經濟區</span> 傳輸至 Google（美國）的資料依據標準契約條款（SCCs，GDPR 第 46 條）進行。</li>
@@ -2075,12 +2214,14 @@ s15:`<ul>
 <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li>
 <li><a href="https://play.google.com/about/play-terms/">Google Play Billing</a></li>
 <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a></li>
-<li><a href="https://restcountries.com">RestCountries API</a></li></ul>`,
+<li><a href="https://restcountries.com">RestCountries API</a></li>
+<li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp (Meta)</a></li>
+<li><a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Vertex AI</a></li></ul>`,
 s16_title:'16. 聯絡方式與資料保護長',
 s16:`<ul><li><strong>電子郵件：</strong><a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></li>
 <li><strong>回覆時間：</strong>最長 30 個日曆天（部分地區可能適用不同期限）。</li>
 <li><strong>客服語言：</strong>西班牙文、英文。</li></ul>`,
-footer:'BudgetX · com.dtonybarajas.budgetx · 隱私權政策 v2.4 · 全球發布 · 2026年11月 · 由 Antonio Barajas (dtonybarajas) 開發',
+footer:'BudgetX · com.dtonybarajas.budgetx · 隱私權政策 v2.5 · 全球發布 · 2026年11月 · 由 Antonio Barajas (dtonybarajas) 開發',
 },
 
 };
