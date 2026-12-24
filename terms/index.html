@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BudgetX — Terms and Conditions / Términos y condiciones</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;max-width:880px;margin:0 auto;padding:0 20px 40px;line-height:1.75;color:#1a1a1a;font-size:15px;background:#fff}
+  h1{color:#1a73e8;font-size:26px;margin-bottom:4px}
+  h2{color:#1a73e8;font-size:17px;margin-top:38px;margin-bottom:8px;border-bottom:2px solid #e8f0fe;padding-bottom:6px}
+  h3{color:#333;font-size:15px;margin-top:18px;margin-bottom:5px;font-weight:600}
+  p{margin:8px 0}
+  ul{padding-left:22px;margin:8px 0}
+  li{margin-bottom:6px}
+  a{color:#1a73e8}
+  code{background:#f1f3f9;padding:2px 6px;border-radius:4px;font-size:12.5px;color:#c0392b}
+  table{border-collapse:collapse;width:100%;margin-top:10px;font-size:13.5px}
+  th,td{border:1px solid #dde3f0;padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:#e8f0fe;color:#1a73e8;font-weight:600}
+  tr:nth-child(even) td{background:#f9fafe}
+  .date{color:#666;font-size:13px;margin:4px 0 6px}
+  .badge{display:inline-block;background:#e8f0fe;color:#1a73e8;font-size:12px;font-weight:600;padding:2px 10px;border-radius:12px;margin-bottom:16px}
+  .box-blue{background:#f8f9ff;border-left:4px solid #1a73e8;padding:13px 17px;border-radius:0 8px 8px 0;margin:14px 0;font-size:14px}
+  .box-amber{background:#fffbea;border-left:4px solid #f59e0b;padding:13px 17px;border-radius:0 8px 8px 0;margin:14px 0;font-size:14px}
+  .box-green{background:#f0fdf4;border-left:4px solid #22c55e;padding:13px 17px;border-radius:0 8px 8px 0;margin:14px 0;font-size:14px}
+  .rtag{display:inline-block;background:#e8f0fe;color:#1557b0;font-size:11px;font-weight:700;padding:1px 7px;border-radius:10px;margin-right:4px;vertical-align:middle}
+  .toc{background:#f5f7ff;border:1px solid #dde3f0;border-radius:8px;padding:15px 20px;margin:22px 0}
+  .toc h3{margin-top:0;color:#1a73e8}
+  .toc ol{margin:6px 0 0;padding-left:20px}
+  .toc li{margin-bottom:4px;font-size:13.5px}
+  .toc a{text-decoration:none;color:#333}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid #dde3f0;font-size:12px;color:#888;text-align:center}
+
+  /* ── Language selector ── */
+  #lang-bar{position:sticky;top:0;z-index:100;background:#fff;padding:10px 0 9px;border-bottom:1px solid #e8f0fe;margin-bottom:24px;display:flex;align-items:center;gap:10px}
+  #lang-bar label{font-size:12px;color:#888;white-space:nowrap;flex-shrink:0}
+  #lang-select{padding:6px 32px 6px 10px;border-radius:6px;border:1px solid #d0d8f0;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%231a73e8' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E") no-repeat right 10px center;-webkit-appearance:none;appearance:none;color:#1a1a1a;font-size:14px;cursor:pointer;min-width:200px}
+  #lang-select:focus{outline:2px solid #1a73e8;outline-offset:1px;border-color:#1a73e8}
+
+  /* RTL support */
+  [dir="rtl"] ul{padding-right:22px;padding-left:0}
+  [dir="rtl"] .box-blue,[dir="rtl"] .box-amber,[dir="rtl"] .box-green{border-left:none;border-right:4px solid;border-radius:8px 0 0 8px}
+  [dir="rtl"] .box-blue{border-color:#1a73e8}
+  [dir="rtl"] .box-amber{border-color:#f59e0b}
+  [dir="rtl"] .box-green{border-color:#22c55e}
+  [dir="rtl"] .rtag{margin-right:0;margin-left:4px}
+  [dir="rtl"] #lang-bar{flex-direction:row-reverse}
+  [dir="rtl"] #lang-select{background-position:left 10px center;padding:6px 10px 6px 32px}
+  @media (max-width:480px){table{font-size:12.5px}th,td{padding:8px 6px}}
+  [dir="rtl"] th,[dir="rtl"] td{text-align:right}
+  [dir="rtl"] .toc ol{padding-right:20px;padding-left:0}
+</style>
+</head>
+<body>
+
+<div id="lang-bar">
+  <label for="lang-select" id="lang-label">🌐 Language</label>
+  <select id="lang-select" onchange="setLang(this.value)">
+    <option value="es">🇪🇸 Español</option>
+    <option value="en">🇺🇸 English</option>
+    <option value="fr">🇫🇷 Français</option>
+    <option value="de">🇩🇪 Deutsch</option>
+    <option value="pt">🇧🇷 Português (BR)</option>
+    <option value="hi">🇮🇳 हिन्दी</option>
+    <option value="ja">🇯🇵 日本語</option>
+    <option value="ko">🇰🇷 한국어</option>
+    <option value="ar">🇸🇦 العربية</option>
+    <option value="zhs">简体中文</option>
+    <option value="zht">繁體中文</option>
+  </select>
+</div>
+
+<div id="content">
+<h1>BudgetX Terms and Conditions</h1>
+<p class="date">Effective date: December 24, 2026</p>
+<span class="badge">Version 1.0</span>
+<p>These Terms are published alongside the privacy policy and apply in every country where BudgetX is offered.</p>
+<div class="toc"><h3>Contents</h3><ol><li><a href="#s1">Who we are and what you accept</a></li><li><a href="#s2">Who can use BudgetX</a></li><li><a href="#s3">What the app does and does not do</a></li><li><a href="#s4">Your account and your data</a></li><li><a href="#s5">Plans, payments and refunds</a></li><li><a href="#s6">AI analysis</a></li><li><a href="#s7">Ads</a></li><li><a href="#s8">What you can and cannot do</a></li><li><a href="#s9">Ownership of the app</a></li><li><a href="#s10">Availability and changes to the app</a></li><li><a href="#s11">Liability</a></li><li><a href="#s12">Termination</a></li><li><a href="#s13">Changes to these Terms</a></li><li><a href="#s14">Governing law and claims</a></li><li><a href="#s15">Contact and languages</a></li></ol></div>
+
+<h2 id="s1">1. Who we are and what you accept</h2><p>BudgetX is a personal budgeting app for Android, created and offered by Antonio Barajas, an independent developer (“BudgetX”, “we”, “us”). By continuing on the welcome screen, or by using the app, you accept these Terms. If you do not agree, do not use it.</p>
+<p>The <a href="https://dtonybarajas.github.io/budgetx-privacy/">privacy policy</a> explains what data we use and why. Purchases and downloads are also governed by Google Play’s terms.</p>
+<h2 id="s2">2. Who can use BudgetX</h2><p>BudgetX is intended for people aged 18 or over. A minor may use it only with the permission of a parent or guardian, who accepts these Terms on the minor’s behalf.</p>
+<p>In some places, the law requires us to check your age range with Google Play. Depending on its answer, the app may limit AI analysis, ads, purchases and use with an account. The privacy policy explains the details.</p>
+<p>AI analysis is only for people aged 18 or over in every country (section 6).</p>
+<h2 id="s3">3. What the app does and does not do</h2><p>BudgetX helps you record expenses and income, set limits with budgets and see where your money goes. You enter the data: the app does not connect to your bank, move money or make payments.</p>
+<p><strong>BudgetX does not give financial, accounting, tax or legal advice.</strong> Totals, charts, projections and alerts depend on what you enter and are a guide. Check them before making an important decision.</p>
+<p>Alerts and reminders may arrive late or not at all, for example if your phone is saving battery or you turned notifications off. Do not rely on them alone to pay on time.</p>
+<h2 id="s4">4. Your account and your data</h2><p>You can use BudgetX without an account. In that case your data is only on your phone, and if you lose the phone or uninstall the app, you lose the data.</p>
+<p>If you create an account:</p>
+<ul><li>Use an email address of your own, and look after your password and your phone.</li>
+<li>Your transactions, accounts and categories are also saved in the cloud. <strong>Your budgets and recurring transactions are not:</strong> they exist only on your phone.</li>
+<li>Signing out deletes the data on that phone. What is in the cloud comes back when you sign in; budgets and recurring transactions cannot be recovered.</li>
+<li>You can delete your account and its data whenever you want, from the app’s settings.</li></ul>
+<p>You are responsible for the data you enter in the app: for its being correct and for having the right to use it, for example if it includes another person’s information.</p>
+<p>Your data is yours. You only allow us to store and process it so that the app works, as the privacy policy describes. The cloud copy helps, but it does not replace your own records: you can export your transactions to a CSV file.</p>
+<h2 id="s5">5. Plans, payments and refunds</h2><p>BudgetX can be used for free. There are two optional subscriptions, monthly or yearly:</p>
+<table><tr><th></th><th>Free</th><th>Premium</th><th>Pro</th></tr><tr><td>Banner ads</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>CSV export</td><td>With ads</td><td>No ads</td><td>No ads</td></tr><tr><td>AI analysis</td><td>With ads</td><td>With fewer ads</td><td>No ads</td></tr></table>
+<ul><li><strong>Price:</strong> the one Google Play shows you before you buy. Google Play takes the payment; we do not receive your card details.</li>
+<li><strong>Renewal:</strong> the subscription renews automatically at the end of each period until you cancel it.</li>
+<li><strong>Cancellation:</strong> you can cancel in Google Play whenever you want. You keep the plan until the end of the period you already paid for. Uninstalling the app or deleting your BudgetX account does not cancel the subscription.</li>
+<li><strong>Free trial:</strong> some plans may include a free trial. You will see how long it lasts before you buy. When it ends, Google Play charges the price shown, unless you cancel first.</li>
+<li><strong>Changing plans:</strong> you can move from Premium to Pro in the app. Google Play calculates and takes the payment for the change, under the conditions it shows you when you buy.</li>
+<li><strong>If a payment fails:</strong> the plan may be suspended until the payment is completed in Google Play.</li>
+<li><strong>“Remove Ads”:</strong> this one-time purchase is no longer sold. If you bought it, you keep Premium.</li></ul>
+<p><strong>Refunds and right of withdrawal.</strong> Purchases are made in Google Play, and refunds are requested there, under its policies. If the law of your country gives you the right to withdraw from the purchase or to a refund, these Terms do not take it away.</p>
+<p>Prices may change. If you have a subscription, Google Play’s rules and notices apply, and you can cancel it.</p>
+<h2 id="s6">6. AI analysis</h2><p>The analyses are written by Google Gemini, an artificial intelligence service from Google, based on figures the app calculates.</p>
+<ul><li><strong>They are only for people aged 18 or over,</strong> and you need a BudgetX account.</li>
+<li><strong>They may contain errors.</strong> They are not financial advice, and you decide what to do with them.</li>
+<li><strong>They have daily limits,</strong> which may change. If the service fails or is overloaded, an analysis may not be produced and you may have to try again later.</li>
+<li><strong>They are not available in every country.</strong> Today they are not available in the European Economic Area, Switzerland or the United Kingdom.</li></ul>
+<p>Section 5 of the privacy policy explains what is sent to Google and what Google may do with it.</p>
+<h2 id="s7">7. Ads</h2><p>The Free and Premium plans show Google AdMob ads, as set out in the table in section 5. Some features ask you to watch one or more full ads; the app tells you beforehand.</p>
+<p>The ads come from third parties. We do not choose each ad and are not responsible for the products they offer.</p>
+<h2 id="s8">8. What you can and cannot do</h2><p><strong>You can</strong> use BudgetX for your personal finances, on the phones you use, and export your transactions whenever you want.</p>
+<p><strong>You cannot:</strong></p>
+<ul><li>use it for anything illegal or to deceive other people;</li>
+<li>access or try to access another person’s account or data;</li>
+<li>get around the limits, the ads, the age restrictions or the security measures;</li>
+<li>use automated programs to make requests, watch ads or overload the service;</li>
+<li>copy, modify, sell or distribute the app, or extract its code, except where the law allows you to;</li>
+<li>use BudgetX’s name, logo or design as if they were yours.</li></ul>
+<h2 id="s9">9. Ownership of the app</h2><p>The app, its code, its design, its name and its logo belong to Antonio Barajas or to those who gave him permission to use them. We give you a personal, non-exclusive and non-transferable permission to use the app for as long as you comply with these Terms. That permission does not give you any ownership of it.</p>
+<p>If you send us ideas or comments, we may use them to improve the app without paying you for them.</p>
+<h2 id="s10">10. Availability and changes to the app</h2><p>We work to keep BudgetX running well, but we cannot promise that it will always be available or free of errors. It also depends on your phone, your connection and third-party services such as Google Play and Firebase.</p>
+<p>BudgetX is constantly evolving. Features, including those of paid plans, may be added, modified, turned on, turned off or withdrawn at any time and without prior notice. A paid plan gives access to the features available at any given time and does not guarantee that any particular feature will be kept. If a change does not suit you, you can cancel your subscription. Where the law gives you the right to prior notice, to end the contract or to a refund, we will honor it.</p>
+<h2 id="s11">11. Liability</h2><p><strong>Nothing in these Terms limits the rights the law gives you as a consumer, or our liability where the law does not allow it to be limited,</strong> for example for willful misconduct or gross negligence.</p>
+<p>You use BudgetX by your own choice and at your own risk. To the extent the law allows, we are not liable for any damage or loss resulting from using the app or from being unable to use it, for example:</p>
+<ul><li>money decisions you make based on the app;</li>
+<li>data entered incorrectly;</li>
+<li>data that was only on your phone and was lost;</li>
+<li>alerts or reminders that arrived late or did not arrive;</li>
+<li>failures of your phone, your connection or third-party services.</li></ul>
+<p>If we are found liable, our liability will be limited, to the extent the law allows, to the total amount you paid for BudgetX during the twelve (12) months before the event that gave rise to the claim. We offer the app as is, with no guarantee that it will serve a particular purpose.</p>
+<h2 id="s12">12. Termination</h2><p>You can stop using BudgetX whenever you want: delete your account, uninstall the app and cancel your subscription in Google Play if you have one.</p>
+<p>We may suspend or close an account that seriously breaches these Terms or that puts the service or other people at risk. Where possible, we will notify you beforehand.</p>
+<p>If we ever stop offering BudgetX, we will announce it reasonably in advance so that you can export your transactions.</p>
+<h2 id="s13">13. Changes to these Terms</h2><p>We may update these Terms. The current version, with its date, is always on this page. We will announce important changes in the release notes on Google Play and on this page; where the law requires us to notify you in another way or to ask for your acceptance, we will.</p>
+<p>If you do not agree with a change, you can stop using the app and cancel your subscription.</p>
+<h2 id="s14">14. Governing law and claims</h2><p>If you are a consumer, the mandatory rules of the country where you live protect you, and you can bring a claim before its authorities. In all other respects, the laws of Colombia apply, where the person responsible for BudgetX is located.</p>
+<p>If you have any question or suggestion, write to us at <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</p>
+<p>If any part of these Terms is found to be invalid, the rest remains in force.</p>
+<p>These Terms and the privacy policy are the entire agreement between you and us about the app. If we do not enforce a rule on some occasion, that does not mean we waive it.</p>
+<h2 id="s15">15. Contact and languages</h2><p>Antonio Barajas (BudgetX) · Bogotá, Colombia · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>These Terms are available in several languages. If a translation differs from the English version, the English version prevails, unless the law of your country says otherwise.</p>
+<footer>BudgetX · com.dtonybarajas.budgetx · Terms and Conditions v1.0 · December 2026 · Developed by Antonio Barajas (dtonybarajas)</footer>
+</div>
+
+<script>
+// English prevails: a change goes in the English text first, then in the other ten.
+const T={
+es: {
+dir:'ltr',lang:'es',
+title:`Términos y condiciones de BudgetX`,
+date:`Fecha de entrada en vigor: 24 de diciembre de 2026`,
+badge:`Versión 1.0`,
+toc_title:`Contenido`,
+intro:`<p>Estos Términos se publican junto a la política de privacidad y valen para todos los países donde se ofrece BudgetX.</p>`,
+sections:[
+{h:`1. Quiénes somos y qué aceptas`,
+b:`<p>BudgetX es una app para Android de presupuesto personal, creada y ofrecida por Antonio Barajas, desarrollador independiente (“BudgetX”, “nosotros”). Al continuar en la pantalla de bienvenida, o al usar la app, aceptas estos Términos. Si no estás de acuerdo, no la uses.</p>
+<p>La <a href="https://dtonybarajas.github.io/budgetx-privacy/">política de privacidad</a> explica qué datos usamos y para qué. Las compras y la descarga se rigen además por las condiciones de Google Play.</p>`},
+{h:`2. Quién puede usar BudgetX`,
+b:`<p>BudgetX está pensada para personas de 18 años o más. Un menor de edad solo puede usarla con permiso de su madre, padre o tutor, que acepta estos Términos en su nombre.</p>
+<p>En algunos lugares, la ley nos obliga a consultar tu rango de edad con Google Play. Según su respuesta, la app puede limitar los análisis con IA, los anuncios, las compras y el uso con cuenta. La política de privacidad explica los detalles.</p>
+<p>Los análisis con IA son solo para mayores de 18 años en todos los países (sección 6).</p>`},
+{h:`3. Qué hace la app y qué no`,
+b:`<p>BudgetX te ayuda a anotar gastos e ingresos, ponerles límite con presupuestos y ver en qué se va tu dinero. Tú escribes los datos: la app no se conecta a tu banco, no mueve dinero y no hace pagos.</p>
+<p><strong>BudgetX no da asesoría financiera, contable, tributaria ni legal.</strong> Los totales, gráficos, proyecciones y alertas dependen de lo que anotas y son una guía. Compruébalos antes de tomar una decisión importante.</p>
+<p>Las alertas y los recordatorios pueden llegar tarde o no llegar, por ejemplo si el teléfono ahorra batería o si apagaste las notificaciones. No dependas solo de ellos para pagar a tiempo.</p>`},
+{h:`4. Tu cuenta y tus datos`,
+b:`<p>Puedes usar BudgetX sin cuenta. En ese caso tus datos están solo en tu teléfono, y si lo pierdes o desinstalas la app, los pierdes.</p>
+<p>Si creas una cuenta:</p>
+<ul><li>Usa un correo tuyo, y cuida tu contraseña y tu teléfono.</li>
+<li>Tus transacciones, cuentas y categorías se guardan también en la nube. <strong>Tus presupuestos y movimientos recurrentes no:</strong> viven solo en tu teléfono.</li>
+<li>Cerrar sesión borra los datos de ese teléfono. Lo que está en la nube vuelve cuando inicias sesión; los presupuestos y los movimientos recurrentes no se pueden recuperar.</li>
+<li>Puedes eliminar tu cuenta y sus datos cuando quieras, desde los ajustes de la app.</li></ul>
+<p>Eres responsable de los datos que escribes en la app: que sean correctos y que tengas derecho a usarlos, por ejemplo si incluyen información de otra persona.</p>
+<p>Tus datos son tuyos. Solo nos permites guardarlos y procesarlos para que la app funcione, como dice la política de privacidad. La copia en la nube ayuda, pero no sustituye tus propios registros: puedes exportar tus movimientos a un archivo CSV.</p>`},
+{h:`5. Planes, pagos y reembolsos`,
+b:`<p>BudgetX se puede usar gratis. Hay dos suscripciones opcionales, mensuales o anuales:</p>
+<table><tr><th></th><th>Gratis</th><th>Premium</th><th>Pro</th></tr><tr><td>Banners de publicidad</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>Exportar a CSV</td><td>Con anuncios</td><td>Sin anuncios</td><td>Sin anuncios</td></tr><tr><td>Análisis con IA</td><td>Con anuncios</td><td>Con menos anuncios</td><td>Sin anuncios</td></tr></table>
+<ul><li><strong>Precio:</strong> el que Google Play te muestra antes de comprar. Google Play hace el cobro; nosotros no recibimos los datos de tu tarjeta.</li>
+<li><strong>Renovación:</strong> la suscripción se renueva sola al final de cada periodo, hasta que la canceles.</li>
+<li><strong>Cancelación:</strong> la haces en Google Play cuando quieras. Conservas el plan hasta el final del periodo que ya pagaste. Desinstalar la app o eliminar tu cuenta de BudgetX no cancela la suscripción.</li>
+<li><strong>Prueba gratis:</strong> algunos planes pueden incluir una prueba gratis. Verás la duración antes de comprar. Al terminar, Google Play cobra el precio mostrado, salvo que canceles antes.</li>
+<li><strong>Cambio de plan:</strong> puedes pasar de Premium a Pro en la app. Google Play calcula y hace el cobro del cambio, según las condiciones que te muestra al comprar.</li>
+<li><strong>Si un cobro falla:</strong> el plan puede suspenderse hasta que se complete el pago en Google Play.</li>
+<li><strong>“Quitar anuncios”:</strong> esta compra única ya no se vende. Si la hiciste, conservas Premium.</li></ul>
+<p><strong>Reembolsos y derecho a arrepentirte.</strong> Las compras se hacen en Google Play, y los reembolsos se piden allí, según sus políticas. Si la ley de tu país te da derecho a arrepentirte de la compra o a un reembolso, estos Términos no te lo quitan.</p>
+<p>Los precios pueden cambiar. Si tienes una suscripción, se aplican las reglas y los avisos de Google Play, y puedes cancelarla.</p>`},
+{h:`6. Análisis con IA`,
+b:`<p>Los análisis los escribe Google Gemini, un servicio de inteligencia artificial de Google, a partir de cifras que calcula la app.</p>
+<ul><li><strong>Son solo para mayores de 18 años,</strong> y necesitas una cuenta de BudgetX.</li>
+<li><strong>Pueden contener errores.</strong> No son asesoría financiera, y tú decides qué hacer con ellos.</li>
+<li><strong>Tienen límites diarios,</strong> que pueden cambiar. Si el servicio falla o está saturado, puede que un análisis no salga y tengas que intentarlo más tarde.</li>
+<li><strong>No están disponibles en todos los países.</strong> Hoy no lo están en el Espacio Económico Europeo, Suiza ni el Reino Unido.</li></ul>
+<p>La sección 5 de la política de privacidad explica qué se envía a Google y qué puede hacer con ello.</p>`},
+{h:`7. Anuncios`,
+b:`<p>Los planes Gratis y Premium muestran anuncios de Google AdMob, según la tabla de la sección 5. Algunas funciones piden ver uno o más anuncios completos; la app te avisa antes.</p>
+<p>Los anuncios son de terceros. No elegimos cada anuncio ni respondemos por los productos que ofrecen.</p>`},
+{h:`8. Qué puedes y qué no puedes hacer`,
+b:`<p><strong>Puedes</strong> usar BudgetX para tus finanzas personales, en los teléfonos que uses, y exportar tus movimientos cuando quieras.</p>
+<p><strong>No puedes:</strong></p>
+<ul><li>usarla para algo ilegal o para engañar a otras personas;</li>
+<li>entrar o intentar entrar a la cuenta o a los datos de otra persona;</li>
+<li>saltarte los límites, los anuncios, las restricciones de edad o las medidas de seguridad;</li>
+<li>usar programas automáticos para hacer peticiones, ver anuncios o sobrecargar el servicio;</li>
+<li>copiar, modificar, vender o distribuir la app, ni extraer su código, salvo en lo que la ley te permita;</li>
+<li>usar el nombre, el logo o el diseño de BudgetX como si fueran tuyos.</li></ul>`},
+{h:`9. Propiedad de la app`,
+b:`<p>La app, su código, su diseño, su nombre y su logo son de Antonio Barajas o de quienes le dieron permiso para usarlos. Te damos un permiso personal, no exclusivo e intransferible para usar la app mientras cumplas estos Términos. Ese permiso no te da ninguna propiedad sobre ella.</p>
+<p>Si nos envías ideas o comentarios, podemos usarlos para mejorar la app sin pagarte por ellos.</p>`},
+{h:`10. Disponibilidad y cambios en la app`,
+b:`<p>Trabajamos para que BudgetX funcione bien, pero no podemos prometer que esté siempre disponible ni libre de errores. Depende también de tu teléfono, de tu conexión y de servicios de terceros, como Google Play y Firebase.</p>
+<p>BudgetX está en continua evolución. Las funciones, incluidas las de los planes de pago, pueden agregarse, modificarse, activarse, desactivarse o retirarse en cualquier momento y sin previo aviso. Un plan de pago da acceso a las funciones disponibles en cada momento y no garantiza que una función en particular se mantenga. Si un cambio no te conviene, puedes cancelar tu suscripción. Cuando la ley te reconozca el derecho a un aviso previo, a terminar el contrato o a un reembolso, lo respetaremos.</p>`},
+{h:`11. Responsabilidad`,
+b:`<p><strong>Nada en estos Términos limita los derechos que la ley te da como consumidor, ni nuestra responsabilidad cuando la ley no permite limitarla,</strong> por ejemplo por dolo o culpa grave.</p>
+<p>Usas BudgetX por decisión propia y bajo tu responsabilidad. Hasta donde la ley lo permita, no respondemos por ningún daño o pérdida que resulte de usar la app o de no poder usarla, por ejemplo:</p>
+<ul><li>decisiones de dinero que tomes con base en la app;</li>
+<li>datos mal anotados;</li>
+<li>datos que estaban solo en tu teléfono y se perdieron;</li>
+<li>alertas o recordatorios que llegaron tarde o no llegaron;</li>
+<li>fallos de tu teléfono, tu conexión o servicios de terceros.</li></ul>
+<p>En caso de que se determine nuestra responsabilidad, esta se limitará, en la medida en que la ley lo permita, al importe total que hayas pagado por BudgetX durante los doce (12) meses anteriores al hecho que dio origen a la reclamación. Ofrecemos la app tal como está, sin garantizar que cumpla un fin concreto.</p>`},
+{h:`12. Terminación`,
+b:`<p>Puedes dejar de usar BudgetX cuando quieras: elimina tu cuenta, desinstala la app y cancela tu suscripción en Google Play si tienes una.</p>
+<p>Podemos suspender o cerrar una cuenta que incumpla estos Términos de forma grave o que ponga en riesgo el servicio o a otras personas. Cuando sea posible, te avisaremos antes.</p>
+<p>Si algún día dejamos de ofrecer BudgetX, lo avisaremos con anticipación razonable para que puedas exportar tus movimientos.</p>`},
+{h:`13. Cambios a estos Términos`,
+b:`<p>Podemos actualizar estos Términos. La versión vigente, con su fecha, está siempre en esta página. Avisaremos los cambios importantes en las notas de la versión en Google Play y en esta página; cuando la ley exija avisarte de otra forma o pedir tu aceptación, lo haremos.</p>
+<p>Si no estás de acuerdo con un cambio, puedes dejar de usar la app y cancelar tu suscripción.</p>`},
+{h:`14. Ley aplicable y reclamos`,
+b:`<p>Si eres consumidor, te protegen las normas obligatorias del país donde vives, y puedes reclamar ante sus autoridades. En lo demás se aplican las leyes de Colombia, donde está el responsable de BudgetX.</p>
+<p>Ante cualquier duda o sugerencia, escríbenos a <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</p>
+<p>Si una parte de estos Términos resulta inválida, el resto sigue vigente.</p>
+<p>Estos Términos y la política de privacidad son el acuerdo completo entre tú y nosotros sobre la app. Si alguna vez no exigimos el cumplimiento de una regla, no significa que renunciemos a ella.</p>`},
+{h:`15. Contacto e idiomas`,
+b:`<p>Antonio Barajas (BudgetX) · Bogotá, Colombia · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>Estos Términos están disponibles en varios idiomas. Si una traducción es diferente de la versión en inglés, prevalece la versión en inglés, salvo que la ley de tu país diga otra cosa.</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · Términos y condiciones v1.0 · diciembre de 2026 · Desarrollado por Antonio Barajas (dtonybarajas)`
+},
+
+en: {
+dir:'ltr',lang:'en',
+title:`BudgetX Terms and Conditions`,
+date:`Effective date: December 24, 2026`,
+badge:`Version 1.0`,
+toc_title:`Contents`,
+intro:`<p>These Terms are published alongside the privacy policy and apply in every country where BudgetX is offered.</p>`,
+sections:[
+{h:`1. Who we are and what you accept`,
+b:`<p>BudgetX is a personal budgeting app for Android, created and offered by Antonio Barajas, an independent developer (“BudgetX”, “we”, “us”). By continuing on the welcome screen, or by using the app, you accept these Terms. If you do not agree, do not use it.</p>
+<p>The <a href="https://dtonybarajas.github.io/budgetx-privacy/">privacy policy</a> explains what data we use and why. Purchases and downloads are also governed by Google Play’s terms.</p>`},
+{h:`2. Who can use BudgetX`,
+b:`<p>BudgetX is intended for people aged 18 or over. A minor may use it only with the permission of a parent or guardian, who accepts these Terms on the minor’s behalf.</p>
+<p>In some places, the law requires us to check your age range with Google Play. Depending on its answer, the app may limit AI analysis, ads, purchases and use with an account. The privacy policy explains the details.</p>
+<p>AI analysis is only for people aged 18 or over in every country (section 6).</p>`},
+{h:`3. What the app does and does not do`,
+b:`<p>BudgetX helps you record expenses and income, set limits with budgets and see where your money goes. You enter the data: the app does not connect to your bank, move money or make payments.</p>
+<p><strong>BudgetX does not give financial, accounting, tax or legal advice.</strong> Totals, charts, projections and alerts depend on what you enter and are a guide. Check them before making an important decision.</p>
+<p>Alerts and reminders may arrive late or not at all, for example if your phone is saving battery or you turned notifications off. Do not rely on them alone to pay on time.</p>`},
+{h:`4. Your account and your data`,
+b:`<p>You can use BudgetX without an account. In that case your data is only on your phone, and if you lose the phone or uninstall the app, you lose the data.</p>
+<p>If you create an account:</p>
+<ul><li>Use an email address of your own, and look after your password and your phone.</li>
+<li>Your transactions, accounts and categories are also saved in the cloud. <strong>Your budgets and recurring transactions are not:</strong> they exist only on your phone.</li>
+<li>Signing out deletes the data on that phone. What is in the cloud comes back when you sign in; budgets and recurring transactions cannot be recovered.</li>
+<li>You can delete your account and its data whenever you want, from the app’s settings.</li></ul>
+<p>You are responsible for the data you enter in the app: for its being correct and for having the right to use it, for example if it includes another person’s information.</p>
+<p>Your data is yours. You only allow us to store and process it so that the app works, as the privacy policy describes. The cloud copy helps, but it does not replace your own records: you can export your transactions to a CSV file.</p>`},
+{h:`5. Plans, payments and refunds`,
+b:`<p>BudgetX can be used for free. There are two optional subscriptions, monthly or yearly:</p>
+<table><tr><th></th><th>Free</th><th>Premium</th><th>Pro</th></tr><tr><td>Banner ads</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>CSV export</td><td>With ads</td><td>No ads</td><td>No ads</td></tr><tr><td>AI analysis</td><td>With ads</td><td>With fewer ads</td><td>No ads</td></tr></table>
+<ul><li><strong>Price:</strong> the one Google Play shows you before you buy. Google Play takes the payment; we do not receive your card details.</li>
+<li><strong>Renewal:</strong> the subscription renews automatically at the end of each period until you cancel it.</li>
+<li><strong>Cancellation:</strong> you can cancel in Google Play whenever you want. You keep the plan until the end of the period you already paid for. Uninstalling the app or deleting your BudgetX account does not cancel the subscription.</li>
+<li><strong>Free trial:</strong> some plans may include a free trial. You will see how long it lasts before you buy. When it ends, Google Play charges the price shown, unless you cancel first.</li>
+<li><strong>Changing plans:</strong> you can move from Premium to Pro in the app. Google Play calculates and takes the payment for the change, under the conditions it shows you when you buy.</li>
+<li><strong>If a payment fails:</strong> the plan may be suspended until the payment is completed in Google Play.</li>
+<li><strong>“Remove Ads”:</strong> this one-time purchase is no longer sold. If you bought it, you keep Premium.</li></ul>
+<p><strong>Refunds and right of withdrawal.</strong> Purchases are made in Google Play, and refunds are requested there, under its policies. If the law of your country gives you the right to withdraw from the purchase or to a refund, these Terms do not take it away.</p>
+<p>Prices may change. If you have a subscription, Google Play’s rules and notices apply, and you can cancel it.</p>`},
+{h:`6. AI analysis`,
+b:`<p>The analyses are written by Google Gemini, an artificial intelligence service from Google, based on figures the app calculates.</p>
+<ul><li><strong>They are only for people aged 18 or over,</strong> and you need a BudgetX account.</li>
+<li><strong>They may contain errors.</strong> They are not financial advice, and you decide what to do with them.</li>
+<li><strong>They have daily limits,</strong> which may change. If the service fails or is overloaded, an analysis may not be produced and you may have to try again later.</li>
+<li><strong>They are not available in every country.</strong> Today they are not available in the European Economic Area, Switzerland or the United Kingdom.</li></ul>
+<p>Section 5 of the privacy policy explains what is sent to Google and what Google may do with it.</p>`},
+{h:`7. Ads`,
+b:`<p>The Free and Premium plans show Google AdMob ads, as set out in the table in section 5. Some features ask you to watch one or more full ads; the app tells you beforehand.</p>
+<p>The ads come from third parties. We do not choose each ad and are not responsible for the products they offer.</p>`},
+{h:`8. What you can and cannot do`,
+b:`<p><strong>You can</strong> use BudgetX for your personal finances, on the phones you use, and export your transactions whenever you want.</p>
+<p><strong>You cannot:</strong></p>
+<ul><li>use it for anything illegal or to deceive other people;</li>
+<li>access or try to access another person’s account or data;</li>
+<li>get around the limits, the ads, the age restrictions or the security measures;</li>
+<li>use automated programs to make requests, watch ads or overload the service;</li>
+<li>copy, modify, sell or distribute the app, or extract its code, except where the law allows you to;</li>
+<li>use BudgetX’s name, logo or design as if they were yours.</li></ul>`},
+{h:`9. Ownership of the app`,
+b:`<p>The app, its code, its design, its name and its logo belong to Antonio Barajas or to those who gave him permission to use them. We give you a personal, non-exclusive and non-transferable permission to use the app for as long as you comply with these Terms. That permission does not give you any ownership of it.</p>
+<p>If you send us ideas or comments, we may use them to improve the app without paying you for them.</p>`},
+{h:`10. Availability and changes to the app`,
+b:`<p>We work to keep BudgetX running well, but we cannot promise that it will always be available or free of errors. It also depends on your phone, your connection and third-party services such as Google Play and Firebase.</p>
+<p>BudgetX is constantly evolving. Features, including those of paid plans, may be added, modified, turned on, turned off or withdrawn at any time and without prior notice. A paid plan gives access to the features available at any given time and does not guarantee that any particular feature will be kept. If a change does not suit you, you can cancel your subscription. Where the law gives you the right to prior notice, to end the contract or to a refund, we will honor it.</p>`},
+{h:`11. Liability`,
+b:`<p><strong>Nothing in these Terms limits the rights the law gives you as a consumer, or our liability where the law does not allow it to be limited,</strong> for example for willful misconduct or gross negligence.</p>
+<p>You use BudgetX by your own choice and at your own risk. To the extent the law allows, we are not liable for any damage or loss resulting from using the app or from being unable to use it, for example:</p>
+<ul><li>money decisions you make based on the app;</li>
+<li>data entered incorrectly;</li>
+<li>data that was only on your phone and was lost;</li>
+<li>alerts or reminders that arrived late or did not arrive;</li>
+<li>failures of your phone, your connection or third-party services.</li></ul>
+<p>If we are found liable, our liability will be limited, to the extent the law allows, to the total amount you paid for BudgetX during the twelve (12) months before the event that gave rise to the claim. We offer the app as is, with no guarantee that it will serve a particular purpose.</p>`},
+{h:`12. Termination`,
+b:`<p>You can stop using BudgetX whenever you want: delete your account, uninstall the app and cancel your subscription in Google Play if you have one.</p>
+<p>We may suspend or close an account that seriously breaches these Terms or that puts the service or other people at risk. Where possible, we will notify you beforehand.</p>
+<p>If we ever stop offering BudgetX, we will announce it reasonably in advance so that you can export your transactions.</p>`},
+{h:`13. Changes to these Terms`,
+b:`<p>We may update these Terms. The current version, with its date, is always on this page. We will announce important changes in the release notes on Google Play and on this page; where the law requires us to notify you in another way or to ask for your acceptance, we will.</p>
+<p>If you do not agree with a change, you can stop using the app and cancel your subscription.</p>`},
+{h:`14. Governing law and claims`,
+b:`<p>If you are a consumer, the mandatory rules of the country where you live protect you, and you can bring a claim before its authorities. In all other respects, the laws of Colombia apply, where the person responsible for BudgetX is located.</p>
+<p>If you have any question or suggestion, write to us at <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</p>
+<p>If any part of these Terms is found to be invalid, the rest remains in force.</p>
+<p>These Terms and the privacy policy are the entire agreement between you and us about the app. If we do not enforce a rule on some occasion, that does not mean we waive it.</p>`},
+{h:`15. Contact and languages`,
+b:`<p>Antonio Barajas (BudgetX) · Bogotá, Colombia · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>These Terms are available in several languages. If a translation differs from the English version, the English version prevails, unless the law of your country says otherwise.</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · Terms and Conditions v1.0 · December 2026 · Developed by Antonio Barajas (dtonybarajas)`
+},
+
+fr: {
+dir:'ltr',lang:'fr',
+title:`Conditions d’utilisation de BudgetX`,
+date:`Date d'entrée en vigueur : 24 décembre 2026`,
+badge:`Version 1.0`,
+toc_title:`Sommaire`,
+intro:`<p>Ces Conditions sont publiées avec la politique de confidentialité et s’appliquent dans tous les pays où BudgetX est proposé.</p>`,
+sections:[
+{h:`1. Qui nous sommes et ce que vous acceptez`,
+b:`<p>BudgetX est une application Android de budget personnel, créée et proposée par Antonio Barajas, développeur indépendant (« BudgetX », « nous »). En continuant sur l’écran de bienvenue, ou en utilisant l’application, vous acceptez ces Conditions. Si vous n’êtes pas d’accord, ne l’utilisez pas.</p>
+<p>La <a href="https://dtonybarajas.github.io/budgetx-privacy/">politique de confidentialité</a> explique quelles données nous utilisons et pourquoi. Les achats et les téléchargements sont également régis par les conditions de Google Play.</p>`},
+{h:`2. Qui peut utiliser BudgetX`,
+b:`<p>BudgetX est destiné aux personnes âgées de 18 ans ou plus. Une personne mineure ne peut l’utiliser qu’avec l’autorisation d’un parent ou d’un tuteur, qui accepte ces Conditions en son nom.</p>
+<p>Dans certains endroits, la loi nous oblige à vérifier votre tranche d’âge auprès de Google Play. Selon sa réponse, l’application peut limiter l’analyse par IA, les publicités, les achats et l’utilisation avec un compte. La politique de confidentialité en explique les détails.</p>
+<p>L’analyse par IA est réservée aux personnes âgées de 18 ans ou plus dans tous les pays (section 6).</p>`},
+{h:`3. Ce que l’application fait et ne fait pas`,
+b:`<p>BudgetX vous aide à noter vos dépenses et vos revenus, à fixer des limites avec des budgets et à voir où va votre argent. C’est vous qui saisissez les données : l’application ne se connecte pas à votre banque, ne déplace pas d’argent et n’effectue pas de paiements.</p>
+<p><strong>BudgetX ne fournit pas de conseils financiers, comptables, fiscaux ou juridiques.</strong> Les totaux, les graphiques, les projections et les alertes dépendent de ce que vous saisissez et ne sont qu’un guide. Vérifiez-les avant de prendre une décision importante.</p>
+<p>Les alertes et les rappels peuvent arriver en retard ou ne pas arriver du tout, par exemple si votre téléphone économise la batterie ou si vous avez désactivé les notifications. Ne comptez pas uniquement sur eux pour payer à temps.</p>`},
+{h:`4. Votre compte et vos données`,
+b:`<p>Vous pouvez utiliser BudgetX sans compte. Dans ce cas, vos données se trouvent uniquement sur votre téléphone, et si vous perdez le téléphone ou désinstallez l’application, vous perdez les données.</p>
+<p>Si vous créez un compte :</p>
+<ul><li>Utilisez une adresse e-mail qui vous appartient, et protégez votre mot de passe et votre téléphone.</li>
+<li>Vos transactions, vos comptes et vos catégories sont aussi enregistrés dans le cloud. <strong>Vos budgets et vos transactions récurrentes ne le sont pas :</strong> ils existent uniquement sur votre téléphone.</li>
+<li>Se déconnecter efface les données de ce téléphone. Ce qui est dans le cloud revient lorsque vous vous connectez ; les budgets et les transactions récurrentes ne peuvent pas être récupérés.</li>
+<li>Vous pouvez supprimer votre compte et ses données quand vous le souhaitez, depuis les paramètres de l’application.</li></ul>
+<p>Vous êtes responsable des données que vous saisissez dans l’application : de leur exactitude et de votre droit de les utiliser, par exemple si elles comprennent des informations sur une autre personne.</p>
+<p>Vos données vous appartiennent. Vous nous autorisez seulement à les conserver et à les traiter pour que l’application fonctionne, comme le décrit la politique de confidentialité. La copie dans le cloud est utile, mais elle ne remplace pas vos propres archives : vous pouvez exporter vos transactions dans un fichier CSV.</p>`},
+{h:`5. Offres, paiements et remboursements`,
+b:`<p>BudgetX peut être utilisé gratuitement. Il existe deux abonnements facultatifs, mensuels ou annuels :</p>
+<table><tr><th></th><th>Gratuit</th><th>Premium</th><th>Pro</th></tr><tr><td>Bannières publicitaires</td><td>Oui</td><td>Non</td><td>Non</td></tr><tr><td>Export en CSV</td><td>Avec publicités</td><td>Sans publicité</td><td>Sans publicité</td></tr><tr><td>Analyse par IA</td><td>Avec publicités</td><td>Avec moins de publicités</td><td>Sans publicité</td></tr></table>
+<ul><li><strong>Prix :</strong> celui que Google Play vous indique avant l’achat. Google Play encaisse le paiement ; nous ne recevons pas les données de votre carte.</li>
+<li><strong>Renouvellement :</strong> l’abonnement se renouvelle automatiquement à la fin de chaque période jusqu’à ce que vous l’annuliez.</li>
+<li><strong>Annulation :</strong> vous pouvez annuler dans Google Play quand vous le souhaitez. Vous conservez l’offre jusqu’à la fin de la période déjà payée. Désinstaller l’application ou supprimer votre compte BudgetX n’annule pas l’abonnement.</li>
+<li><strong>Essai gratuit :</strong> certaines offres peuvent inclure un essai gratuit. Vous en verrez la durée avant l’achat. À la fin de l’essai, Google Play facture le prix indiqué, sauf si vous annulez avant.</li>
+<li><strong>Changement d’offre :</strong> vous pouvez passer de Premium à Pro dans l’application. Google Play calcule et encaisse le paiement du changement, selon les conditions qu’il vous indique au moment de l’achat.</li>
+<li><strong>En cas d’échec d’un paiement :</strong> l’offre peut être suspendue jusqu’à ce que le paiement soit effectué dans Google Play.</li>
+<li><strong>« Supprimer les publicités » :</strong> cet achat unique n’est plus vendu. Si vous l’avez effectué, vous conservez Premium.</li></ul>
+<p><strong>Remboursements et droit de rétractation.</strong> Les achats sont effectués dans Google Play, et les remboursements s’y demandent, selon ses règles. Si la loi de votre pays vous donne le droit de vous rétracter de l’achat ou d’être remboursé, ces Conditions ne vous en privent pas.</p>
+<p>Les prix peuvent changer. Si vous avez un abonnement, les règles et les avis de Google Play s’appliquent, et vous pouvez l’annuler.</p>`},
+{h:`6. Analyse par IA`,
+b:`<p>Les analyses sont rédigées par Google Gemini, un service d’intelligence artificielle de Google, à partir de chiffres calculés par l’application.</p>
+<ul><li><strong>Elles sont réservées aux personnes âgées de 18 ans ou plus,</strong> et vous avez besoin d’un compte BudgetX.</li>
+<li><strong>Elles peuvent contenir des erreurs.</strong> Elles ne constituent pas un conseil financier, et c’est vous qui décidez quoi en faire.</li>
+<li><strong>Elles ont des limites quotidiennes,</strong> qui peuvent changer. Si le service est en panne ou surchargé, il se peut qu’une analyse ne soit pas produite et que vous deviez réessayer plus tard.</li>
+<li><strong>Elles ne sont pas disponibles dans tous les pays.</strong> Aujourd’hui, elles ne sont pas disponibles dans l’Espace économique européen, en Suisse ni au Royaume-Uni.</li></ul>
+<p>La section 5 de la politique de confidentialité explique ce qui est envoyé à Google et ce que Google peut en faire.</p>`},
+{h:`7. Publicités`,
+b:`<p>Les offres Gratuit et Premium affichent des publicités Google AdMob, comme l’indique le tableau de la section 5. Certaines fonctions vous demandent de regarder une ou plusieurs publicités complètes ; l’application vous en avertit avant.</p>
+<p>Les publicités proviennent de tiers. Nous ne choisissons pas chaque publicité et ne sommes pas responsables des produits qu’elles proposent.</p>`},
+{h:`8. Ce que vous pouvez faire et ne pas faire`,
+b:`<p><strong>Vous pouvez</strong> utiliser BudgetX pour vos finances personnelles, sur les téléphones que vous utilisez, et exporter vos transactions quand vous le souhaitez.</p>
+<p><strong>Vous ne pouvez pas :</strong></p>
+<ul><li>l’utiliser à des fins illégales ou pour tromper d’autres personnes ;</li>
+<li>accéder ou tenter d’accéder au compte ou aux données d’une autre personne ;</li>
+<li>contourner les limites, les publicités, les restrictions d’âge ou les mesures de sécurité ;</li>
+<li>utiliser des programmes automatisés pour faire des requêtes, regarder des publicités ou surcharger le service ;</li>
+<li>copier, modifier, vendre ou distribuer l’application, ni en extraire le code, sauf dans la mesure où la loi vous le permet ;</li>
+<li>utiliser le nom, le logo ou le design de BudgetX comme s’ils vous appartenaient.</li></ul>`},
+{h:`9. Propriété de l’application`,
+b:`<p>L’application, son code, son design, son nom et son logo appartiennent à Antonio Barajas ou aux personnes qui l’ont autorisé à les utiliser. Nous vous accordons une autorisation personnelle, non exclusive et non transférable d’utiliser l’application tant que vous respectez ces Conditions. Cette autorisation ne vous confère aucun droit de propriété sur l’application.</p>
+<p>Si vous nous envoyez des idées ou des commentaires, nous pouvons les utiliser pour améliorer l’application sans vous rémunérer.</p>`},
+{h:`10. Disponibilité et modifications de l’application`,
+b:`<p>Nous nous efforçons de maintenir le bon fonctionnement de BudgetX, mais nous ne pouvons pas promettre que l’application sera toujours disponible ou exempte d’erreurs. Cela dépend aussi de votre téléphone, de votre connexion et de services tiers tels que Google Play et Firebase.</p>
+<p>BudgetX évolue en permanence. Des fonctions, y compris celles des offres payantes, peuvent être ajoutées, modifiées, activées, désactivées ou retirées à tout moment et sans préavis. Une offre payante donne accès aux fonctions disponibles à un moment donné et ne garantit pas le maintien d’une fonction en particulier. Si une modification ne vous convient pas, vous pouvez annuler votre abonnement. Lorsque la loi vous donne le droit de recevoir un préavis, de mettre fin au contrat ou d’obtenir un remboursement, nous respecterons ce droit.</p>`},
+{h:`11. Responsabilité`,
+b:`<p><strong>Rien dans ces Conditions ne limite les droits que la loi vous accorde en tant que consommateur, ni notre responsabilité lorsque la loi n’en permet pas la limitation,</strong> par exemple en cas de faute intentionnelle ou de faute lourde.</p>
+<p>Vous utilisez BudgetX de votre plein gré et à vos propres risques. Dans la mesure permise par la loi, nous ne sommes responsables d’aucun dommage ni d’aucune perte résultant de l’utilisation de l’application ou de l’impossibilité de l’utiliser, par exemple :</p>
+<ul><li>les décisions financières que vous prenez sur la base de l’application ;</li>
+<li>les données mal saisies ;</li>
+<li>les données qui se trouvaient uniquement sur votre téléphone et qui ont été perdues ;</li>
+<li>les alertes ou les rappels arrivés en retard ou non reçus ;</li>
+<li>les défaillances de votre téléphone, de votre connexion ou de services tiers.</li></ul>
+<p>Si notre responsabilité est établie, elle sera limitée, dans la mesure permise par la loi, au montant total que vous avez payé pour BudgetX au cours des douze (12) mois précédant l’événement à l’origine de la réclamation. Nous proposons l’application telle quelle, sans garantir qu’elle répondra à un usage particulier.</p>`},
+{h:`12. Résiliation`,
+b:`<p>Vous pouvez cesser d’utiliser BudgetX quand vous le souhaitez : supprimez votre compte, désinstallez l’application et annulez votre abonnement dans Google Play si vous en avez un.</p>
+<p>Nous pouvons suspendre ou fermer un compte qui enfreint gravement ces Conditions ou qui met en danger le service ou d’autres personnes. Dans la mesure du possible, nous vous en informerons au préalable.</p>
+<p>Si un jour nous cessons de proposer BudgetX, nous l’annoncerons raisonnablement à l’avance afin que vous puissiez exporter vos transactions.</p>`},
+{h:`13. Modifications de ces Conditions`,
+b:`<p>Nous pouvons mettre à jour ces Conditions. La version en vigueur, avec sa date, se trouve toujours sur cette page. Nous annoncerons les modifications importantes dans les notes de version sur Google Play et sur cette page ; lorsque la loi nous oblige à vous informer d’une autre manière ou à demander votre acceptation, nous le ferons.</p>
+<p>Si vous n’acceptez pas une modification, vous pouvez cesser d’utiliser l’application et annuler votre abonnement.</p>`},
+{h:`14. Droit applicable et réclamations`,
+b:`<p>Si vous êtes un consommateur, les règles impératives du pays où vous vivez vous protègent, et vous pouvez présenter une réclamation auprès de ses autorités. Pour tout le reste, les lois de la Colombie s’appliquent, pays où se trouve le responsable de BudgetX.</p>
+<p>Pour toute question ou suggestion, écrivez-nous à <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</p>
+<p>Si une partie de ces Conditions est jugée non valable, le reste demeure en vigueur.</p>
+<p>Ces Conditions et la politique de confidentialité constituent l’intégralité de l’accord entre vous et nous au sujet de l’application. Si, à une occasion, nous n’appliquons pas une règle, cela ne signifie pas que nous y renonçons.</p>`},
+{h:`15. Contact et langues`,
+b:`<p>Antonio Barajas (BudgetX) · Bogotá, Colombie · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>Ces Conditions sont disponibles en plusieurs langues. Si une traduction diffère de la version anglaise, la version anglaise prévaut, sauf si la loi de votre pays en dispose autrement.</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · Conditions d’utilisation v1.0 · décembre 2026 · Développé par Antonio Barajas (dtonybarajas)`
+},
+
+de: {
+dir:'ltr',lang:'de',
+title:`Nutzungsbedingungen von BudgetX`,
+date:`Inkrafttreten: 24. Dezember 2026`,
+badge:`Version 1.0`,
+toc_title:`Inhalt`,
+intro:`<p>Diese Nutzungsbedingungen werden zusammen mit der Datenschutzerklärung veröffentlicht und gelten in allen Ländern, in denen BudgetX angeboten wird.</p>`,
+sections:[
+{h:`1. Wer wir sind und was Sie akzeptieren`,
+b:`<p>BudgetX ist eine Android-App für das persönliche Budget, entwickelt und angeboten von Antonio Barajas, einem unabhängigen Entwickler („BudgetX“, „wir“, „uns“). Indem Sie auf dem Willkommensbildschirm fortfahren oder die App nutzen, akzeptieren Sie diese Nutzungsbedingungen. Wenn Sie nicht einverstanden sind, nutzen Sie die App nicht.</p>
+<p>Die <a href="https://dtonybarajas.github.io/budgetx-privacy/">Datenschutzerklärung</a> erläutert, welche Daten wir verwenden und warum. Für Käufe und Downloads gelten außerdem die Bedingungen von Google Play.</p>`},
+{h:`2. Wer BudgetX nutzen darf`,
+b:`<p>BudgetX ist für Personen ab 18 Jahren bestimmt. Minderjährige dürfen die App nur mit Erlaubnis eines Elternteils oder Vormunds nutzen, der diese Nutzungsbedingungen in ihrem Namen akzeptiert.</p>
+<p>An manchen Orten sind wir gesetzlich verpflichtet, Ihre Altersgruppe bei Google Play abzufragen. Je nach Antwort kann die App die KI-Analyse, Werbung, Käufe und die Nutzung mit einem Konto einschränken. Die Einzelheiten erläutert die Datenschutzerklärung.</p>
+<p>Die KI-Analyse dürfen in allen Ländern nur Personen ab 18 Jahren nutzen (Abschnitt 6).</p>`},
+{h:`3. Was die App tut und was nicht`,
+b:`<p>BudgetX hilft Ihnen, Ausgaben und Einnahmen zu erfassen, mit Budgets Grenzen zu setzen und zu sehen, wohin Ihr Geld fließt. Sie geben die Daten ein: Die App verbindet sich nicht mit Ihrer Bank, bewegt kein Geld und führt keine Zahlungen aus.</p>
+<p><strong>BudgetX bietet keine Finanz-, Buchhaltungs-, Steuer- oder Rechtsberatung.</strong> Summen, Diagramme, Prognosen und Warnungen hängen von Ihren Eingaben ab und dienen als Orientierung. Prüfen Sie sie, bevor Sie eine wichtige Entscheidung treffen.</p>
+<p>Warnungen und Erinnerungen können verspätet oder gar nicht ankommen, zum Beispiel wenn Ihr Telefon Akku spart oder Sie Benachrichtigungen ausgeschaltet haben. Verlassen Sie sich nicht allein darauf, um pünktlich zu zahlen.</p>`},
+{h:`4. Ihr Konto und Ihre Daten`,
+b:`<p>Sie können BudgetX ohne Konto nutzen. In diesem Fall befinden sich Ihre Daten nur auf Ihrem Telefon, und wenn Sie das Telefon verlieren oder die App deinstallieren, verlieren Sie die Daten.</p>
+<p>Wenn Sie ein Konto erstellen:</p>
+<ul><li>Verwenden Sie eine eigene E-Mail-Adresse und achten Sie auf Ihr Passwort und Ihr Telefon.</li>
+<li>Ihre Buchungen, Konten und Kategorien werden auch in der Cloud gespeichert. <strong>Ihre Budgets und wiederkehrenden Buchungen nicht:</strong> Sie existieren nur auf Ihrem Telefon.</li>
+<li>Beim Abmelden werden die Daten auf diesem Telefon gelöscht. Was in der Cloud ist, kommt zurück, wenn Sie sich anmelden; Budgets und wiederkehrende Buchungen können nicht wiederhergestellt werden.</li>
+<li>Sie können Ihr Konto und dessen Daten jederzeit in den Einstellungen der App löschen.</li></ul>
+<p>Sie sind für die Daten verantwortlich, die Sie in die App eingeben: dafür, dass sie richtig sind und dass Sie sie verwenden dürfen, zum Beispiel wenn sie Angaben zu einer anderen Person enthalten.</p>
+<p>Ihre Daten gehören Ihnen. Sie erlauben uns nur, sie zu speichern und zu verarbeiten, damit die App funktioniert, wie in der Datenschutzerklärung beschrieben. Die Kopie in der Cloud hilft, ersetzt aber nicht Ihre eigenen Aufzeichnungen: Sie können Ihre Buchungen in eine CSV-Datei exportieren.</p>`},
+{h:`5. Tarife, Zahlungen und Erstattungen`,
+b:`<p>BudgetX kann kostenlos genutzt werden. Es gibt zwei optionale Abonnements, monatlich oder jährlich:</p>
+<table><tr><th></th><th>Gratis</th><th>Premium</th><th>Pro</th></tr><tr><td>Werbebanner</td><td>Ja</td><td>Nein</td><td>Nein</td></tr><tr><td>CSV-Export</td><td>Mit Werbung</td><td>Ohne Werbung</td><td>Ohne Werbung</td></tr><tr><td>KI-Analyse</td><td>Mit Werbung</td><td>Mit weniger Werbung</td><td>Ohne Werbung</td></tr></table>
+<ul><li><strong>Preis:</strong> der Preis, den Google Play Ihnen vor dem Kauf anzeigt. Google Play wickelt die Zahlung ab; wir erhalten Ihre Kartendaten nicht.</li>
+<li><strong>Verlängerung:</strong> Das Abonnement verlängert sich am Ende jedes Zeitraums automatisch, bis Sie es kündigen.</li>
+<li><strong>Kündigung:</strong> Sie können jederzeit in Google Play kündigen. Sie behalten den Tarif bis zum Ende des bereits bezahlten Zeitraums. Das Deinstallieren der App oder das Löschen Ihres BudgetX-Kontos kündigt das Abonnement nicht.</li>
+<li><strong>Kostenloser Testzeitraum:</strong> Einige Tarife können einen kostenlosen Testzeitraum enthalten. Sie sehen vor dem Kauf, wie lange er dauert. Nach seinem Ende berechnet Google Play den angezeigten Preis, sofern Sie nicht vorher kündigen.</li>
+<li><strong>Tarifwechsel:</strong> Sie können in der App von Premium zu Pro wechseln. Google Play berechnet den Betrag für den Wechsel und zieht ihn ein, zu den Bedingungen, die Ihnen beim Kauf angezeigt werden.</li>
+<li><strong>Wenn eine Zahlung fehlschlägt:</strong> Der Tarif kann ausgesetzt werden, bis die Zahlung in Google Play abgeschlossen ist.</li>
+<li><strong>„Werbung entfernen“:</strong> Dieser einmalige Kauf wird nicht mehr angeboten. Wenn Sie ihn getätigt haben, behalten Sie Premium.</li></ul>
+<p><strong>Erstattungen und Widerrufsrecht.</strong> Käufe erfolgen in Google Play, und Erstattungen werden dort nach dessen Richtlinien beantragt. Wenn das Recht Ihres Landes Ihnen ein Recht auf Widerruf des Kaufs oder auf Erstattung gibt, nehmen Ihnen diese Nutzungsbedingungen dieses Recht nicht.</p>
+<p>Preise können sich ändern. Wenn Sie ein Abonnement haben, gelten die Regeln und Hinweise von Google Play, und Sie können es kündigen.</p>`},
+{h:`6. KI-Analyse`,
+b:`<p>Die Analysen werden von Google Gemini, einem Dienst für künstliche Intelligenz von Google, auf Grundlage von Zahlen verfasst, die die App berechnet.</p>
+<ul><li><strong>Nur Personen ab 18 Jahren dürfen sie nutzen,</strong> und Sie benötigen ein BudgetX-Konto.</li>
+<li><strong>Sie können Fehler enthalten.</strong> Sie sind keine Finanzberatung, und Sie entscheiden, was Sie damit tun.</li>
+<li><strong>Es gelten tägliche Limits,</strong> die sich ändern können. Wenn der Dienst ausfällt oder überlastet ist, kann es sein, dass eine Analyse nicht erstellt wird und Sie es später erneut versuchen müssen.</li>
+<li><strong>Sie sind nicht in jedem Land verfügbar.</strong> Derzeit sind sie im Europäischen Wirtschaftsraum, in der Schweiz und im Vereinigten Königreich nicht verfügbar.</li></ul>
+<p>Abschnitt 5 der Datenschutzerklärung erläutert, was an Google gesendet wird und was Google damit tun darf.</p>`},
+{h:`7. Werbung`,
+b:`<p>Die Tarife Gratis und Premium zeigen Werbung von Google AdMob, wie in der Tabelle in Abschnitt 5 angegeben. Bei manchen Funktionen werden Sie gebeten, eine oder mehrere vollständige Werbeanzeigen anzusehen; die App sagt es Ihnen vorher.</p>
+<p>Die Werbung stammt von Dritten. Wir wählen die einzelnen Anzeigen nicht aus und sind nicht für die darin angebotenen Produkte verantwortlich.</p>`},
+{h:`8. Was Sie dürfen und was nicht`,
+b:`<p><strong>Sie dürfen</strong> BudgetX für Ihre persönlichen Finanzen auf den Telefonen nutzen, die Sie verwenden, und Ihre Buchungen jederzeit exportieren.</p>
+<p><strong>Sie dürfen nicht:</strong></p>
+<ul><li>die App für etwas Illegales oder zur Täuschung anderer Personen nutzen;</li>
+<li>auf das Konto oder die Daten einer anderen Person zugreifen oder dies versuchen;</li>
+<li>die Limits, die Werbung, die Altersbeschränkungen oder die Sicherheitsmaßnahmen umgehen;</li>
+<li>automatisierte Programme verwenden, um Anfragen zu stellen, Werbung anzusehen oder den Dienst zu überlasten;</li>
+<li>die App kopieren, verändern, verkaufen oder verbreiten oder ihren Code extrahieren, außer soweit das Gesetz es Ihnen erlaubt;</li>
+<li>den Namen, das Logo oder das Design von BudgetX verwenden, als wären es Ihre eigenen.</li></ul>`},
+{h:`9. Eigentum an der App`,
+b:`<p>Die App, ihr Code, ihr Design, ihr Name und ihr Logo gehören Antonio Barajas oder denjenigen, die ihm die Nutzung erlaubt haben. Wir geben Ihnen eine persönliche, nicht ausschließliche und nicht übertragbare Erlaubnis, die App zu nutzen, solange Sie diese Nutzungsbedingungen einhalten. Diese Erlaubnis verschafft Ihnen kein Eigentum an der App.</p>
+<p>Wenn Sie uns Ideen oder Kommentare senden, dürfen wir sie zur Verbesserung der App verwenden, ohne Sie dafür zu bezahlen.</p>`},
+{h:`10. Verfügbarkeit und Änderungen der App`,
+b:`<p>Wir arbeiten daran, dass BudgetX gut funktioniert, können aber nicht versprechen, dass die App immer verfügbar oder fehlerfrei ist. Das hängt auch von Ihrem Telefon, Ihrer Verbindung und Diensten Dritter wie Google Play und Firebase ab.</p>
+<p>BudgetX entwickelt sich ständig weiter. Funktionen, auch die der kostenpflichtigen Tarife, können jederzeit und ohne vorherige Ankündigung hinzugefügt, geändert, eingeschaltet, ausgeschaltet oder entfernt werden. Ein kostenpflichtiger Tarif gibt Zugang zu den jeweils verfügbaren Funktionen und garantiert nicht, dass eine bestimmte Funktion erhalten bleibt. Wenn Ihnen eine Änderung nicht zusagt, können Sie Ihr Abonnement kündigen. Wo das Gesetz Ihnen das Recht auf eine vorherige Ankündigung, auf Beendigung des Vertrags oder auf eine Erstattung gibt, werden wir es achten.</p>`},
+{h:`11. Haftung`,
+b:`<p><strong>Nichts in diesen Nutzungsbedingungen beschränkt die Rechte, die Ihnen das Gesetz als Verbraucher gibt, oder unsere Haftung, soweit das Gesetz deren Beschränkung nicht zulässt,</strong> zum Beispiel bei Vorsatz oder grober Fahrlässigkeit.</p>
+<p>Sie nutzen BudgetX aus eigener Entscheidung und auf eigenes Risiko. Soweit das Gesetz es zulässt, haften wir nicht für Schäden oder Verluste, die sich aus der Nutzung der App oder daraus ergeben, dass sie nicht genutzt werden kann, zum Beispiel:</p>
+<ul><li>Geldentscheidungen, die Sie auf Grundlage der App treffen;</li>
+<li>falsch eingegebene Daten;</li>
+<li>Daten, die sich nur auf Ihrem Telefon befanden und verloren gingen;</li>
+<li>Warnungen oder Erinnerungen, die verspätet oder nicht ankamen;</li>
+<li>Ausfälle Ihres Telefons, Ihrer Verbindung oder von Diensten Dritter.</li></ul>
+<p>Wird unsere Haftung festgestellt, ist sie, soweit das Gesetz es zulässt, auf den Gesamtbetrag beschränkt, den Sie in den zwölf (12) Monaten vor dem Ereignis, das den Anspruch begründet hat, für BudgetX bezahlt haben. Wir bieten die App so an, wie sie ist, ohne Garantie, dass sie einem bestimmten Zweck dient.</p>`},
+{h:`12. Beendigung`,
+b:`<p>Sie können die Nutzung von BudgetX jederzeit beenden: Löschen Sie Ihr Konto, deinstallieren Sie die App und kündigen Sie Ihr Abonnement in Google Play, falls Sie eines haben.</p>
+<p>Wir können ein Konto sperren oder schließen, das schwerwiegend gegen diese Nutzungsbedingungen verstößt oder den Dienst oder andere Personen gefährdet. Wenn möglich, benachrichtigen wir Sie vorher.</p>
+<p>Sollten wir BudgetX eines Tages nicht mehr anbieten, kündigen wir dies mit angemessenem Vorlauf an, damit Sie Ihre Buchungen exportieren können.</p>`},
+{h:`13. Änderungen dieser Nutzungsbedingungen`,
+b:`<p>Wir können diese Nutzungsbedingungen aktualisieren. Die aktuelle Fassung mit ihrem Datum finden Sie immer auf dieser Seite. Wichtige Änderungen kündigen wir in den Versionshinweisen bei Google Play und auf dieser Seite an; wo das Gesetz verlangt, dass wir Sie auf andere Weise benachrichtigen oder um Ihre Zustimmung bitten, tun wir das.</p>
+<p>Wenn Sie mit einer Änderung nicht einverstanden sind, können Sie die Nutzung der App beenden und Ihr Abonnement kündigen.</p>`},
+{h:`14. Anwendbares Recht und Ansprüche`,
+b:`<p>Wenn Sie Verbraucher sind, schützen Sie die zwingenden Vorschriften des Landes, in dem Sie leben, und Sie können Ihre Ansprüche bei dessen Behörden geltend machen. Im Übrigen gelten die Gesetze Kolumbiens, wo sich der Verantwortliche für BudgetX befindet.</p>
+<p>Bei Fragen oder Vorschlägen schreiben Sie uns an <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</p>
+<p>Sollte ein Teil dieser Nutzungsbedingungen unwirksam sein, bleibt der Rest in Kraft.</p>
+<p>Diese Nutzungsbedingungen und die Datenschutzerklärung bilden die gesamte Vereinbarung zwischen Ihnen und uns über die App. Wenn wir eine Regel einmal nicht durchsetzen, bedeutet das nicht, dass wir auf sie verzichten.</p>`},
+{h:`15. Kontakt und Sprachen`,
+b:`<p>Antonio Barajas (BudgetX) · Bogotá, Kolumbien · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>Diese Nutzungsbedingungen sind in mehreren Sprachen verfügbar. Weicht eine Übersetzung von der englischen Fassung ab, ist die englische Fassung maßgeblich, sofern das Recht Ihres Landes nichts anderes bestimmt.</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · Nutzungsbedingungen v1.0 · Dezember 2026 · Entwickelt von Antonio Barajas (dtonybarajas)`
+},
+
+pt: {
+dir:'ltr',lang:'pt',
+title:`Termos e Condições do BudgetX`,
+date:`Data de vigência: 24 de dezembro de 2026`,
+badge:`Versão 1.0`,
+toc_title:`Conteúdo`,
+intro:`<p>Estes Termos são publicados junto com a política de privacidade e valem em todos os países onde o BudgetX é oferecido.</p>`,
+sections:[
+{h:`1. Quem somos e o que você aceita`,
+b:`<p>O BudgetX é um app de orçamento pessoal para Android, criado e oferecido por Antonio Barajas, desenvolvedor independente (“BudgetX”, “nós”). Ao continuar na tela de boas-vindas, ou ao usar o app, você aceita estes Termos. Se não concordar, não use o app.</p>
+<p>A <a href="https://dtonybarajas.github.io/budgetx-privacy/">política de privacidade</a> explica quais dados usamos e por quê. As compras e os downloads também são regidos pelos termos do Google Play.</p>`},
+{h:`2. Quem pode usar o BudgetX`,
+b:`<p>O BudgetX é destinado a pessoas com 18 anos ou mais. Um menor de idade só pode usá-lo com a permissão da mãe, do pai ou do responsável legal, que aceita estes Termos em nome do menor.</p>
+<p>Em alguns lugares, a lei nos obriga a verificar sua faixa etária com o Google Play. Dependendo da resposta, o app pode limitar a análise com IA, os anúncios, as compras e o uso com conta. A política de privacidade explica os detalhes.</p>
+<p>A análise com IA é somente para pessoas com 18 anos ou mais em todos os países (seção 6).</p>`},
+{h:`3. O que o app faz e o que não faz`,
+b:`<p>O BudgetX ajuda você a registrar despesas e receitas, definir limites com orçamentos e ver para onde vai o seu dinheiro. É você quem insere os dados: o app não se conecta ao seu banco, não movimenta dinheiro e não faz pagamentos.</p>
+<p><strong>O BudgetX não oferece consultoria financeira, contábil, tributária nem jurídica.</strong> Os totais, gráficos, projeções e alertas dependem do que você insere e são um guia. Confira-os antes de tomar uma decisão importante.</p>
+<p>Os alertas e lembretes podem chegar atrasados ou não chegar, por exemplo se o celular estiver economizando bateria ou se você tiver desativado as notificações. Não dependa só deles para pagar em dia.</p>`},
+{h:`4. Sua conta e seus dados`,
+b:`<p>Você pode usar o BudgetX sem conta. Nesse caso, seus dados ficam só no seu celular e, se você perder o celular ou desinstalar o app, perderá os dados.</p>
+<p>Se você criar uma conta:</p>
+<ul><li>Use um endereço de e-mail seu e cuide da sua senha e do seu celular.</li>
+<li>Suas movimentações, contas e categorias também são salvas na nuvem. <strong>Seus orçamentos e movimentações recorrentes não:</strong> eles existem só no seu celular.</li>
+<li>Sair da conta apaga os dados daquele celular. O que está na nuvem volta quando você entra; os orçamentos e as movimentações recorrentes não podem ser recuperados.</li>
+<li>Você pode excluir sua conta e os dados dela quando quiser, nas configurações do app.</li></ul>
+<p>Você é responsável pelos dados que insere no app: por estarem corretos e por ter o direito de usá-los, por exemplo se incluírem informações de outra pessoa.</p>
+<p>Seus dados são seus. Você só nos permite armazená-los e processá-los para que o app funcione, como descreve a política de privacidade. A cópia na nuvem ajuda, mas não substitui seus próprios registros: você pode exportar suas movimentações para um arquivo CSV.</p>`},
+{h:`5. Planos, pagamentos e reembolsos`,
+b:`<p>O BudgetX pode ser usado de graça. Há duas assinaturas opcionais, mensais ou anuais:</p>
+<table><tr><th></th><th>Grátis</th><th>Premium</th><th>Pro</th></tr><tr><td>Banners de publicidade</td><td>Sim</td><td>Não</td><td>Não</td></tr><tr><td>Exportação para CSV</td><td>Com anúncios</td><td>Sem anúncios</td><td>Sem anúncios</td></tr><tr><td>Análise com IA</td><td>Com anúncios</td><td>Com menos anúncios</td><td>Sem anúncios</td></tr></table>
+<ul><li><strong>Preço:</strong> o que o Google Play mostra antes da compra. O Google Play faz a cobrança; nós não recebemos os dados do seu cartão.</li>
+<li><strong>Renovação:</strong> a assinatura é renovada automaticamente no fim de cada período até que você a cancele.</li>
+<li><strong>Cancelamento:</strong> você pode cancelar no Google Play quando quiser. Você mantém o plano até o fim do período que já pagou. Desinstalar o app ou excluir sua conta do BudgetX não cancela a assinatura.</li>
+<li><strong>Teste grátis:</strong> alguns planos podem incluir um teste grátis. Você verá a duração antes de comprar. Quando ele termina, o Google Play cobra o preço mostrado, a menos que você cancele antes.</li>
+<li><strong>Mudança de plano:</strong> você pode passar do Premium para o Pro no app. O Google Play calcula e faz a cobrança da mudança, nas condições que mostra no momento da compra.</li>
+<li><strong>Se um pagamento falhar:</strong> o plano pode ser suspenso até que o pagamento seja concluído no Google Play.</li>
+<li><strong>“Remover anúncios”:</strong> esta compra única não é mais vendida. Se você a fez, mantém o Premium.</li></ul>
+<p><strong>Reembolsos e direito de arrependimento.</strong> As compras são feitas no Google Play, e os reembolsos são solicitados lá, de acordo com as políticas dele. Se a lei do seu país lhe der o direito de se arrepender da compra ou de receber um reembolso, estes Termos não tiram esse direito.</p>
+<p>Os preços podem mudar. Se você tiver uma assinatura, valem as regras e os avisos do Google Play, e você pode cancelá-la.</p>`},
+{h:`6. Análise com IA`,
+b:`<p>As análises são escritas pelo Google Gemini, um serviço de inteligência artificial do Google, com base em números que o app calcula.</p>
+<ul><li><strong>São somente para pessoas com 18 anos ou mais,</strong> e você precisa de uma conta do BudgetX.</li>
+<li><strong>Podem conter erros.</strong> Não são consultoria financeira, e é você quem decide o que fazer com elas.</li>
+<li><strong>Têm limites diários,</strong> que podem mudar. Se o serviço falhar ou estiver sobrecarregado, uma análise pode não ser gerada e talvez você precise tentar de novo mais tarde.</li>
+<li><strong>Não estão disponíveis em todos os países.</strong> Hoje não estão disponíveis no Espaço Econômico Europeu, na Suíça nem no Reino Unido.</li></ul>
+<p>A seção 5 da política de privacidade explica o que é enviado ao Google e o que o Google pode fazer com isso.</p>`},
+{h:`7. Anúncios`,
+b:`<p>Os planos Grátis e Premium mostram anúncios do Google AdMob, conforme a tabela da seção 5. Alguns recursos pedem que você assista a um ou mais anúncios completos; o app avisa antes.</p>
+<p>Os anúncios são de terceiros. Não escolhemos cada anúncio nem somos responsáveis pelos produtos que eles oferecem.</p>`},
+{h:`8. O que você pode e não pode fazer`,
+b:`<p><strong>Você pode</strong> usar o BudgetX para suas finanças pessoais, nos celulares que usa, e exportar suas movimentações quando quiser.</p>
+<p><strong>Você não pode:</strong></p>
+<ul><li>usá-lo para algo ilegal ou para enganar outras pessoas;</li>
+<li>acessar ou tentar acessar a conta ou os dados de outra pessoa;</li>
+<li>burlar os limites, os anúncios, as restrições de idade ou as medidas de segurança;</li>
+<li>usar programas automatizados para fazer solicitações, assistir a anúncios ou sobrecarregar o serviço;</li>
+<li>copiar, modificar, vender ou distribuir o app, nem extrair seu código, exceto quando a lei permitir;</li>
+<li>usar o nome, o logotipo ou o design do BudgetX como se fossem seus.</li></ul>`},
+{h:`9. Propriedade do app`,
+b:`<p>O app, seu código, seu design, seu nome e seu logotipo pertencem a Antonio Barajas ou a quem lhe deu permissão para usá-los. Damos a você uma permissão pessoal, não exclusiva e intransferível para usar o app enquanto cumprir estes Termos. Essa permissão não dá a você nenhuma propriedade sobre ele.</p>
+<p>Se você nos enviar ideias ou comentários, poderemos usá-los para melhorar o app sem pagar por eles.</p>`},
+{h:`10. Disponibilidade e mudanças no app`,
+b:`<p>Trabalhamos para que o BudgetX funcione bem, mas não podemos prometer que ele estará sempre disponível ou livre de erros. Isso também depende do seu celular, da sua conexão e de serviços de terceiros, como o Google Play e o Firebase.</p>
+<p>O BudgetX está em constante evolução. Recursos, incluindo os dos planos pagos, podem ser adicionados, modificados, ativados, desativados ou retirados a qualquer momento e sem aviso prévio. Um plano pago dá acesso aos recursos disponíveis em cada momento e não garante que um recurso específico seja mantido. Se uma mudança não lhe convier, você pode cancelar sua assinatura. Quando a lei lhe der direito a aviso prévio, a encerrar o contrato ou a um reembolso, nós o respeitaremos.</p>`},
+{h:`11. Responsabilidade`,
+b:`<p><strong>Nada nestes Termos limita os direitos que a lei lhe dá como consumidor, nem a nossa responsabilidade quando a lei não permite limitá-la,</strong> por exemplo em caso de dolo ou culpa grave.</p>
+<p>Você usa o BudgetX por escolha própria e por sua conta e risco. Na medida permitida pela lei, não respondemos por nenhum dano ou perda resultante de usar o app ou de não poder usá-lo, por exemplo:</p>
+<ul><li>decisões financeiras que você tomar com base no app;</li>
+<li>dados inseridos incorretamente;</li>
+<li>dados que estavam só no seu celular e foram perdidos;</li>
+<li>alertas ou lembretes que chegaram atrasados ou não chegaram;</li>
+<li>falhas do seu celular, da sua conexão ou de serviços de terceiros.</li></ul>
+<p>Se for determinada a nossa responsabilidade, ela será limitada, na medida permitida pela lei, ao valor total que você pagou pelo BudgetX durante os doze (12) meses anteriores ao fato que deu origem à reclamação. Oferecemos o app no estado em que se encontra, sem garantia de que atenderá a uma finalidade específica.</p>`},
+{h:`12. Encerramento`,
+b:`<p>Você pode deixar de usar o BudgetX quando quiser: exclua sua conta, desinstale o app e cancele sua assinatura no Google Play, se tiver uma.</p>
+<p>Podemos suspender ou encerrar uma conta que viole gravemente estes Termos ou que coloque em risco o serviço ou outras pessoas. Quando possível, avisaremos você antes.</p>
+<p>Se algum dia deixarmos de oferecer o BudgetX, avisaremos com antecedência razoável para que você possa exportar suas movimentações.</p>`},
+{h:`13. Alterações destes Termos`,
+b:`<p>Podemos atualizar estes Termos. A versão vigente, com a data, está sempre nesta página. Anunciaremos as alterações importantes nas notas da versão no Google Play e nesta página; quando a lei exigir que avisemos você de outra forma ou que peçamos sua aceitação, faremos isso.</p>
+<p>Se não concordar com uma alteração, você pode deixar de usar o app e cancelar sua assinatura.</p>`},
+{h:`14. Lei aplicável e reclamações`,
+b:`<p>Se você for consumidor, as normas obrigatórias do país onde vive protegem você, e você pode apresentar uma reclamação às autoridades desse país. Em tudo o mais, aplicam-se as leis da Colômbia, onde está o responsável pelo BudgetX.</p>
+<p>Em caso de dúvida ou sugestão, escreva para <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</p>
+<p>Se alguma parte destes Termos for considerada inválida, o restante continua em vigor.</p>
+<p>Estes Termos e a política de privacidade são o acordo completo entre você e nós sobre o app. Se em alguma ocasião não exigirmos o cumprimento de uma regra, isso não significa que renunciamos a ela.</p>`},
+{h:`15. Contato e idiomas`,
+b:`<p>Antonio Barajas (BudgetX) · Bogotá, Colômbia · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>Estes Termos estão disponíveis em vários idiomas. Se uma tradução for diferente da versão em inglês, prevalece a versão em inglês, salvo se a lei do seu país dispuser de outra forma.</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · Termos e Condições v1.0 · dezembro de 2026 · Desenvolvido por Antonio Barajas (dtonybarajas)`
+},
+
+hi: {
+dir:'ltr',lang:'hi',
+title:`BudgetX के नियम और शर्तें`,
+date:`प्रभावी तिथि: 24 दिसंबर 2026`,
+badge:`संस्करण 1.0`,
+toc_title:`विषय-सूची`,
+intro:`<p>ये शर्तें निजता नीति के साथ प्रकाशित की गई हैं और हर उस देश में लागू होती हैं जहां BudgetX उपलब्ध है।</p>`,
+sections:[
+{h:`1. हम कौन हैं और आप क्या स्वीकार करते हैं`,
+b:`<p>BudgetX, Android के लिए निजी बजट का ऐप है, जिसे स्वतंत्र डेवलपर Antonio Barajas ने बनाया है और वही इसे उपलब्ध कराते हैं (“BudgetX”, “हम”, “हमें”)। स्वागत स्क्रीन पर आगे बढ़कर, या ऐप का इस्तेमाल करके, आप इन शर्तों को स्वीकार करते हैं। अगर आप सहमत नहीं हैं, तो इसका इस्तेमाल न करें।</p>
+<p><a href="https://dtonybarajas.github.io/budgetx-privacy/">निजता नीति</a> बताती है कि हम कौन-सा डेटा इस्तेमाल करते हैं और क्यों। खरीदारी और डाउनलोड पर Google Play की शर्तें भी लागू होती हैं।</p>`},
+{h:`2. BudgetX का इस्तेमाल कौन कर सकता है`,
+b:`<p>BudgetX, 18 साल या उससे ज़्यादा उम्र के लोगों के लिए है। नाबालिग इसका इस्तेमाल सिर्फ़ माता-पिता या अभिभावक की अनुमति से कर सकता है, जो नाबालिग की ओर से इन शर्तों को स्वीकार करते हैं।</p>
+<p>कुछ जगहों पर कानून के अनुसार हमें Google Play से आपका आयु वर्ग जांचना होता है। उसके जवाब के आधार पर, ऐप एआई विश्लेषण, विज्ञापनों, खरीदारी और खाते के साथ इस्तेमाल को सीमित कर सकता है। इसकी पूरी जानकारी निजता नीति में दी गई है।</p>
+<p>एआई विश्लेषण हर देश में सिर्फ़ 18 साल या उससे ज़्यादा उम्र के लोगों के लिए है (सेक्शन 6)।</p>`},
+{h:`3. ऐप क्या करता है और क्या नहीं`,
+b:`<p>BudgetX आपको खर्च और आय दर्ज करने, बजट से सीमा तय करने और यह देखने में मदद करता है कि आपका पैसा कहां जाता है। डेटा आप डालते हैं: ऐप आपके बैंक से नहीं जुड़ता, पैसे ट्रांसफ़र नहीं करता और भुगतान नहीं करता।</p>
+<p><strong>BudgetX वित्तीय, लेखा, कर या कानूनी सलाह नहीं देता।</strong> कुल योग, चार्ट, अनुमान और अलर्ट आपके डाले गए डेटा पर निर्भर करते हैं और सिर्फ़ मार्गदर्शन के लिए हैं। कोई अहम फ़ैसला लेने से पहले इन्हें जांच लें।</p>
+<p>अलर्ट और रिमाइंडर देर से आ सकते हैं या बिल्कुल नहीं भी आ सकते हैं, जैसे कि अगर आपका फ़ोन बैटरी बचा रहा हो या आपने सूचनाएं बंद कर दी हों। समय पर भुगतान करने के लिए सिर्फ़ इन पर निर्भर न रहें।</p>`},
+{h:`4. आपका खाता और आपका डेटा`,
+b:`<p>आप BudgetX का इस्तेमाल बिना खाते के कर सकते हैं। ऐसे में आपका डेटा सिर्फ़ आपके फ़ोन पर होता है, और अगर फ़ोन खो जाए या आप ऐप अनइंस्टॉल कर दें, तो आप डेटा खो देते हैं।</p>
+<p>अगर आप खाता बनाते हैं:</p>
+<ul><li>अपना खुद का ईमेल पता इस्तेमाल करें, और अपने पासवर्ड और फ़ोन को संभालकर रखें।</li>
+<li>आपके लेन-देन, खाते और कैटगरी क्लाउड में भी सेव होते हैं। <strong>आपके बजट और बार-बार होने वाले लेन-देन नहीं:</strong> वे सिर्फ़ आपके फ़ोन पर होते हैं।</li>
+<li>साइन आउट करने पर उस फ़ोन का डेटा मिट जाता है। जो क्लाउड में है, वह साइन इन करने पर वापस आ जाता है; बजट और बार-बार होने वाले लेन-देन वापस नहीं लाए जा सकते।</li>
+<li>आप ऐप की सेटिंग से जब चाहें अपना खाता और उसका डेटा मिटा सकते हैं।</li></ul>
+<p>ऐप में डाले गए डेटा के लिए आप ज़िम्मेदार हैं: कि वह सही हो और आपको उसे इस्तेमाल करने का अधिकार हो, जैसे कि अगर उसमें किसी दूसरे व्यक्ति की जानकारी शामिल हो।</p>
+<p>आपका डेटा आपका है। आप हमें इसे सिर्फ़ इसलिए सेव और प्रोसेस करने की अनुमति देते हैं कि ऐप काम कर सके, जैसा कि निजता नीति में बताया गया है। क्लाउड कॉपी मदद करती है, लेकिन यह आपके अपने रिकॉर्ड की जगह नहीं लेती: आप अपने लेन-देन CSV फ़ाइल में एक्सपोर्ट कर सकते हैं।</p>`},
+{h:`5. प्लान, भुगतान और रिफ़ंड`,
+b:`<p>BudgetX का इस्तेमाल मुफ़्त में किया जा सकता है। दो वैकल्पिक सब्सक्रिप्शन हैं, मासिक या सालाना:</p>
+<table><tr><th></th><th>मुफ़्त</th><th>प्रीमियम</th><th>प्रो</th></tr><tr><td>बैनर विज्ञापन</td><td>हां</td><td>नहीं</td><td>नहीं</td></tr><tr><td>CSV एक्सपोर्ट</td><td>विज्ञापनों के साथ</td><td>बिना विज्ञापन</td><td>बिना विज्ञापन</td></tr><tr><td>एआई विश्लेषण</td><td>विज्ञापनों के साथ</td><td>कम विज्ञापनों के साथ</td><td>बिना विज्ञापन</td></tr></table>
+<ul><li><strong>कीमत:</strong> वह जो Google Play आपको खरीदने से पहले दिखाता है। भुगतान Google Play लेता है; हमें आपके कार्ड की जानकारी नहीं मिलती।</li>
+<li><strong>रिन्यूअल:</strong> सब्सक्रिप्शन हर अवधि के अंत में अपने-आप रिन्यू होता है, जब तक आप उसे रद्द नहीं करते।</li>
+<li><strong>रद्द करना:</strong> आप जब चाहें Google Play में रद्द कर सकते हैं। जिस अवधि का भुगतान आप कर चुके हैं, उसके अंत तक प्लान आपके पास रहता है। ऐप अनइंस्टॉल करने या अपना BudgetX खाता मिटाने से सब्सक्रिप्शन रद्द नहीं होता।</li>
+<li><strong>मुफ़्त ट्रायल:</strong> कुछ प्लान में मुफ़्त ट्रायल शामिल हो सकता है। वह कितने समय का है, यह आपको खरीदने से पहले दिखेगा। उसके खत्म होने पर Google Play दिखाई गई कीमत लेता है, जब तक कि आप उससे पहले रद्द न कर दें।</li>
+<li><strong>प्लान बदलना:</strong> आप ऐप में प्रीमियम से प्रो पर जा सकते हैं। बदलाव के भुगतान का हिसाब Google Play लगाता है और वही भुगतान लेता है, उन शर्तों के तहत जो वह खरीदते समय आपको दिखाता है।</li>
+<li><strong>अगर कोई भुगतान नहीं हो पाता:</strong> Google Play में भुगतान पूरा होने तक प्लान निलंबित किया जा सकता है।</li>
+<li><strong>“विज्ञापन हटाएं”:</strong> एक बार की यह खरीदारी अब नहीं बेची जाती। अगर आपने इसे खरीदा था, तो प्रीमियम आपके पास बना रहता है।</li></ul>
+<p><strong>रिफ़ंड और खरीद वापस लेने का अधिकार।</strong> खरीदारी Google Play में होती है, और रिफ़ंड का अनुरोध भी वहीं, उसकी नीतियों के अनुसार किया जाता है। अगर आपके देश का कानून आपको खरीद वापस लेने या रिफ़ंड पाने का अधिकार देता है, तो ये शर्तें उसे नहीं छीनतीं।</p>
+<p>कीमतें बदल सकती हैं। अगर आपके पास सब्सक्रिप्शन है, तो Google Play के नियम और सूचनाएं लागू होती हैं, और आप उसे रद्द कर सकते हैं।</p>`},
+{h:`6. एआई विश्लेषण`,
+b:`<p>विश्लेषण Google Gemini लिखता है, जो Google की एक आर्टिफ़िशियल इंटेलिजेंस सेवा है, और यह ऐप के निकाले गए आंकड़ों पर आधारित होता है।</p>
+<ul><li><strong>ये सिर्फ़ 18 साल या उससे ज़्यादा उम्र के लोगों के लिए हैं,</strong> और आपके पास BudgetX खाता होना चाहिए।</li>
+<li><strong>इनमें गलतियां हो सकती हैं।</strong> ये वित्तीय सलाह नहीं हैं, और इनका क्या करना है, यह आप तय करते हैं।</li>
+<li><strong>इनकी रोज़ाना की सीमाएं हैं,</strong> जो बदल सकती हैं। अगर सेवा काम न करे या उस पर बहुत ज़्यादा लोड हो, तो हो सकता है कि कोई विश्लेषण न बने और आपको बाद में फिर से कोशिश करनी पड़े।</li>
+<li><strong>ये हर देश में उपलब्ध नहीं हैं।</strong> फ़िलहाल ये यूरोपीय आर्थिक क्षेत्र, स्विट्ज़रलैंड और यूनाइटेड किंगडम में उपलब्ध नहीं हैं।</li></ul>
+<p>निजता नीति का सेक्शन 5 बताता है कि Google को क्या भेजा जाता है और Google उसका क्या कर सकता है।</p>`},
+{h:`7. विज्ञापन`,
+b:`<p>मुफ़्त और प्रीमियम प्लान में Google AdMob के विज्ञापन दिखते हैं, जैसा कि सेक्शन 5 की टेबल में बताया गया है। कुछ सुविधाएं आपसे एक या ज़्यादा पूरे विज्ञापन देखने को कहती हैं; ऐप आपको पहले से बता देता है।</p>
+<p>विज्ञापन तीसरे पक्षों के होते हैं। हम हर विज्ञापन नहीं चुनते और उनमें पेश किए गए उत्पादों के लिए ज़िम्मेदार नहीं हैं।</p>`},
+{h:`8. आप क्या कर सकते हैं और क्या नहीं`,
+b:`<p><strong>आप</strong> अपने निजी वित्त के लिए, अपने इस्तेमाल के फ़ोन पर BudgetX का इस्तेमाल कर सकते हैं, और जब चाहें अपने लेन-देन एक्सपोर्ट कर सकते हैं।</p>
+<p><strong>आप ये नहीं कर सकते:</strong></p>
+<ul><li>किसी गैर-कानूनी काम के लिए या दूसरों को धोखा देने के लिए इसका इस्तेमाल करना;</li>
+<li>किसी दूसरे व्यक्ति के खाते या डेटा को ऐक्सेस करना या ऐसा करने की कोशिश करना;</li>
+<li>सीमाओं, विज्ञापनों, उम्र की पाबंदियों या सुरक्षा उपायों से बचकर निकलना;</li>
+<li>अनुरोध भेजने, विज्ञापन देखने या सेवा पर ज़्यादा लोड डालने के लिए ऑटोमेटेड प्रोग्राम इस्तेमाल करना;</li>
+<li>ऐप को कॉपी करना, बदलना, बेचना या बांटना, या उसका कोड निकालना, सिवाय उसके जिसकी कानून आपको अनुमति देता है;</li>
+<li>BudgetX के नाम, लोगो या डिज़ाइन का इस्तेमाल ऐसे करना जैसे वे आपके हों।</li></ul>`},
+{h:`9. ऐप का स्वामित्व`,
+b:`<p>ऐप, उसका कोड, उसका डिज़ाइन, उसका नाम और उसका लोगो Antonio Barajas के हैं या उन लोगों के हैं जिन्होंने उन्हें इनका इस्तेमाल करने की अनुमति दी है। जब तक आप इन शर्तों का पालन करते हैं, हम आपको ऐप इस्तेमाल करने की निजी, गैर-अनन्य और हस्तांतरित न की जा सकने वाली अनुमति देते हैं। यह अनुमति आपको ऐप का कोई स्वामित्व नहीं देती।</p>
+<p>अगर आप हमें सुझाव या टिप्पणियां भेजते हैं, तो हम ऐप को बेहतर बनाने के लिए उनका इस्तेमाल आपको भुगतान किए बिना कर सकते हैं।</p>`},
+{h:`10. उपलब्धता और ऐप में बदलाव`,
+b:`<p>हम BudgetX को अच्छी तरह चलाते रहने के लिए काम करते हैं, लेकिन यह वादा नहीं कर सकते कि यह हमेशा उपलब्ध रहेगा या इसमें कोई गड़बड़ी नहीं होगी। यह आपके फ़ोन, आपके कनेक्शन और Google Play और Firebase जैसी तीसरे पक्ष की सेवाओं पर भी निर्भर करता है।</p>
+<p>BudgetX लगातार विकसित हो रहा है। सुविधाएं, जिनमें पैसे देकर लिए गए प्लान की सुविधाएं भी शामिल हैं, किसी भी समय और बिना पूर्व सूचना के जोड़ी, बदली, चालू की, बंद की या हटाई जा सकती हैं। पैसे देकर लिया गया प्लान उन सुविधाओं का ऐक्सेस देता है जो किसी भी दिए गए समय पर उपलब्ध हों, और यह गारंटी नहीं देता कि कोई खास सुविधा बनी रहेगी। अगर कोई बदलाव आपके लिए ठीक नहीं है, तो आप अपना सब्सक्रिप्शन रद्द कर सकते हैं। जहां कानून आपको पूर्व सूचना पाने, अनुबंध खत्म करने या रिफ़ंड पाने का अधिकार देता है, वहां हम उसका सम्मान करेंगे।</p>`},
+{h:`11. दायित्व`,
+b:`<p><strong>इन शर्तों में कुछ भी उन अधिकारों को सीमित नहीं करता जो कानून आपको उपभोक्ता के रूप में देता है, और न ही हमारे दायित्व को, जहां कानून उसे सीमित करने की अनुमति नहीं देता,</strong> जैसे कि जानबूझकर किए गए गलत काम या घोर लापरवाही के मामले में।</p>
+<p>आप BudgetX का इस्तेमाल अपनी मर्ज़ी से और अपने जोखिम पर करते हैं। कानून जहां तक अनुमति देता है, ऐप का इस्तेमाल करने या न कर पाने से हुए किसी भी नुकसान या हानि के लिए हम उत्तरदायी नहीं हैं, जैसे कि:</p>
+<ul><li>ऐप के आधार पर लिए गए पैसों से जुड़े आपके फ़ैसले;</li>
+<li>गलत डाला गया डेटा;</li>
+<li>वह डेटा जो सिर्फ़ आपके फ़ोन पर था और खो गया;</li>
+<li>अलर्ट या रिमाइंडर जो देर से आए या नहीं आए;</li>
+<li>आपके फ़ोन, आपके कनेक्शन या तीसरे पक्ष की सेवाओं की खराबियां।</li></ul>
+<p>अगर हमें उत्तरदायी पाया जाता है, तो हमारा दायित्व, कानून जहां तक अनुमति देता है, उस कुल रकम तक सीमित होगा जो आपने दावे का कारण बनी घटना से पहले के बारह (12) महीनों के दौरान BudgetX के लिए चुकाई थी। हम ऐप जैसा है वैसा ही उपलब्ध कराते हैं, इस गारंटी के बिना कि वह किसी खास उद्देश्य को पूरा करेगा।</p>`},
+{h:`12. समाप्ति`,
+b:`<p>आप जब चाहें BudgetX का इस्तेमाल बंद कर सकते हैं: अपना खाता मिटाएं, ऐप अनइंस्टॉल करें और अगर आपके पास सब्सक्रिप्शन है तो उसे Google Play में रद्द करें।</p>
+<p>हम ऐसे खाते को निलंबित या बंद कर सकते हैं जो इन शर्तों का गंभीर उल्लंघन करता है या जो सेवा या दूसरे लोगों को जोखिम में डालता है। जहां संभव होगा, हम आपको पहले सूचित करेंगे।</p>
+<p>अगर कभी हम BudgetX उपलब्ध कराना बंद करते हैं, तो हम उचित समय पहले इसकी घोषणा करेंगे ताकि आप अपने लेन-देन एक्सपोर्ट कर सकें।</p>`},
+{h:`13. इन शर्तों में बदलाव`,
+b:`<p>हम इन शर्तों को अपडेट कर सकते हैं। मौजूदा संस्करण, अपनी तारीख के साथ, हमेशा इस पेज पर होता है। अहम बदलावों की घोषणा हम Google Play पर रिलीज़ नोट्स में और इस पेज पर करेंगे; जहां कानून के अनुसार हमें आपको किसी और तरीके से सूचित करना हो या आपकी स्वीकृति मांगनी हो, वहां हम ऐसा करेंगे।</p>
+<p>अगर आप किसी बदलाव से सहमत नहीं हैं, तो आप ऐप का इस्तेमाल बंद कर सकते हैं और अपना सब्सक्रिप्शन रद्द कर सकते हैं।</p>`},
+{h:`14. लागू कानून और दावे`,
+b:`<p>अगर आप उपभोक्ता हैं, तो जिस देश में आप रहते हैं उसके अनिवार्य नियम आपकी रक्षा करते हैं, और आप वहां के प्राधिकरणों के सामने दावा कर सकते हैं। बाकी सभी मामलों में कोलंबिया के कानून लागू होते हैं, जहां BudgetX के लिए ज़िम्मेदार व्यक्ति मौजूद हैं।</p>
+<p>अगर आपका कोई सवाल या सुझाव है, तो हमें <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a> पर लिखें।</p>
+<p>अगर इन शर्तों का कोई हिस्सा अमान्य पाया जाता है, तो बाकी हिस्सा लागू रहता है।</p>
+<p>ये शर्तें और निजता नीति, ऐप के बारे में आपके और हमारे बीच का पूरा समझौता हैं। अगर हम किसी मौके पर कोई नियम लागू नहीं करते, तो इसका मतलब यह नहीं है कि हम उसे छोड़ रहे हैं।</p>`},
+{h:`15. संपर्क और भाषाएं`,
+b:`<p>Antonio Barajas (BudgetX) · बोगोटा, कोलंबिया · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>ये शर्तें कई भाषाओं में उपलब्ध हैं। अगर कोई अनुवाद अंग्रेज़ी संस्करण से अलग हो, तो अंग्रेज़ी संस्करण को ही प्राथमिकता दी जाएगी, जब तक कि आपके देश का कानून कुछ और न कहे।</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · नियम और शर्तें v1.0 · दिसंबर 2026 · Antonio Barajas (dtonybarajas) द्वारा विकसित`
+},
+
+ja: {
+dir:'ltr',lang:'ja',
+title:`BudgetX 利用規約`,
+date:`発効日：2026年12月24日`,
+badge:`バージョン 1.0`,
+toc_title:`目次`,
+intro:`<p>本規約はプライバシーポリシーとあわせて公開され、BudgetX が提供されるすべての国で適用されます。</p>`,
+sections:[
+{h:`1. 運営者と同意いただく内容`,
+b:`<p>BudgetX は、個人開発者である Antonio Barajas（以下「BudgetX」「当方」）が制作し提供する、Android 向けの個人用家計管理アプリです。ようこそ画面で続行するか、アプリを利用することにより、本規約に同意したことになります。同意されない場合は、アプリを利用しないでください。</p>
+<p><a href="https://dtonybarajas.github.io/budgetx-privacy/">プライバシーポリシー</a>では、どのデータをなぜ利用するかを説明しています。購入とダウンロードには、Google Play の規約も適用されます。</p>`},
+{h:`2. BudgetX を利用できる方`,
+b:`<p>BudgetX は 18 歳以上の方を対象としています。未成年の方は、本人に代わって本規約に同意する親または保護者の許可がある場合に限り、利用できます。</p>
+<p>一部の地域では、法律により、Google Play で年齢層を確認することが当方に義務付けられています。その回答に応じて、アプリは AI 分析、広告、購入、アカウントでの利用を制限することがあります。詳細はプライバシーポリシーで説明しています。</p>
+<p>AI 分析は、すべての国で 18 歳以上の方のみが対象です（セクション 6）。</p>`},
+{h:`3. アプリができること、できないこと`,
+b:`<p>BudgetX は、支出と収入を記録し、予算で上限を決め、お金の使い道を確認するためのアプリです。データを入力するのはお客様です。アプリが銀行に接続したり、お金を動かしたり、支払いを行ったりすることはありません。</p>
+<p><strong>BudgetX は、金融、会計、税務、法律に関する助言を行いません。</strong>合計、グラフ、予測、アラートは、入力された内容に基づく目安です。重要な決定をする前に、内容をご確認ください。</p>
+<p>アラートやリマインダーは、遅れて届いたり、まったく届かなかったりすることがあります。たとえば、スマートフォンがバッテリーを節約しているときや、通知をオフにしているときです。期日どおりに支払うために、これらだけに頼らないでください。</p>`},
+{h:`4. アカウントとデータ`,
+b:`<p>BudgetX はアカウントなしで利用できます。その場合、データはお使いのスマートフォンにのみ保存され、スマートフォンを紛失したりアプリをアンインストールしたりすると、データは失われます。</p>
+<p>アカウントを作成する場合：</p>
+<ul><li>ご自身のメールアドレスを使用し、パスワードとスマートフォンを適切に管理してください。</li>
+<li>取引、口座、カテゴリはクラウドにも保存されます。<strong>予算と定期的な取引は保存されません。</strong>これらはお使いのスマートフォンにのみ存在します。</li>
+<li>ログアウトすると、そのスマートフォンのデータは消去されます。クラウドにあるデータはログインすると戻りますが、予算と定期的な取引は復元できません。</li>
+<li>アカウントとそのデータは、アプリの設定からいつでも削除できます。</li></ul>
+<p>アプリに入力するデータについては、お客様が責任を負います。データが正確であること、また、他の人の情報が含まれる場合などに、それを使用する権利があることが必要です。</p>
+<p>データはお客様のものです。お客様は、プライバシーポリシーに記載のとおり、アプリが機能するためにデータを保存し処理することのみを当方に許可します。クラウドのコピーは役に立ちますが、ご自身の記録に代わるものではありません。取引は CSV ファイルにエクスポートできます。</p>`},
+{h:`5. プラン、支払い、返金`,
+b:`<p>BudgetX は無料で利用できます。任意の定期購入が 2 種類あり、それぞれ月額または年額です。</p>
+<table><tr><th></th><th>無料</th><th>プレミアム</th><th>プロ</th></tr><tr><td>バナー広告</td><td>あり</td><td>なし</td><td>なし</td></tr><tr><td>CSV エクスポート</td><td>広告あり</td><td>広告なし</td><td>広告なし</td></tr><tr><td>AI 分析</td><td>広告あり</td><td>広告が少なめ</td><td>広告なし</td></tr></table>
+<ul><li><strong>価格：</strong>購入前に Google Play に表示される価格です。支払いは Google Play が処理し、当方がカード情報を受け取ることはありません。</li>
+<li><strong>更新：</strong>定期購入は、解約するまで、各期間の終了時に自動的に更新されます。</li>
+<li><strong>解約：</strong> Google Play でいつでも解約できます。支払い済みの期間が終わるまで、プランは引き続き利用できます。アプリをアンインストールしたり、BudgetX のアカウントを削除したりしても、定期購入は解約されません。</li>
+<li><strong>無料トライアル：</strong>一部のプランには無料トライアルが含まれることがあります。期間は購入前に表示されます。トライアルが終了すると、その前に解約しない限り、表示された価格が Google Play により請求されます。</li>
+<li><strong>プランの変更：</strong>アプリ内でプレミアムからプロに変更できます。変更に伴う支払いは、購入時に表示される条件に従って、Google Play が計算し請求します。</li>
+<li><strong>支払いに失敗した場合：</strong> Google Play で支払いが完了するまで、プランが一時停止されることがあります。</li>
+<li><strong>「広告を削除」：</strong>この買い切りの商品は現在販売していません。購入済みの方は、引き続きプレミアムを利用できます。</li></ul>
+<p><strong>返金と申込みの撤回。</strong>購入は Google Play で行われ、返金は Google Play のポリシーに従って、そちらで申請します。お住まいの国の法律により、購入の撤回や返金を受ける権利が認められている場合、本規約がその権利を奪うことはありません。</p>
+<p>価格は変更されることがあります。定期購入をご利用の場合は、Google Play のルールと通知が適用され、解約することもできます。</p>`},
+{h:`6. AI 分析`,
+b:`<p>分析は、アプリが計算した数値に基づいて、Google の人工知能サービスである Google Gemini が作成します。</p>
+<ul><li><strong>18 歳以上の方のみが対象です。</strong>また、BudgetX のアカウントが必要です。</li>
+<li><strong>誤りが含まれることがあります。</strong>金融に関する助言ではなく、どう活用するかはお客様が判断します。</li>
+<li><strong>1 日あたりの上限があり、</strong>変更されることがあります。サービスに障害が発生したり混雑したりしている場合、分析が作成されず、後でもう一度試していただくことがあります。</li>
+<li><strong>すべての国で利用できるわけではありません。</strong>現在、欧州経済領域、スイス、英国では利用できません。</li></ul>
+<p>Google に何が送信されるか、また Google がそれをどのように扱うことがあるかは、プライバシーポリシーのセクション 5で説明しています。</p>`},
+{h:`7. 広告`,
+b:`<p>無料プランとプレミアムプランでは、セクション 5の表のとおり、Google AdMob の広告が表示されます。一部の機能では、1 本以上の広告を最後まで視聴するよう求められますが、アプリが事前にお知らせします。</p>
+<p>広告は第三者が提供するものです。当方は個々の広告を選んでおらず、広告で提供される商品について責任を負いません。</p>`},
+{h:`8. できること、できないこと`,
+b:`<p><strong>お客様は、</strong>個人の家計管理のために、ご自身が使用するスマートフォンで BudgetX を利用し、いつでも取引をエクスポートできます。</p>
+<p><strong>次のことはできません：</strong></p>
+<ul><li>違法な目的や、他の人を欺くために利用すること。</li>
+<li>他の人のアカウントやデータにアクセスすること、またはアクセスしようとすること。</li>
+<li>上限、広告、年齢制限、セキュリティ対策を回避すること。</li>
+<li>自動化されたプログラムを使って、リクエストを送信したり、広告を視聴したり、サービスに過度の負荷をかけたりすること。</li>
+<li>法律で認められている場合を除き、アプリを複製、改変、販売、配布すること、またはそのコードを抽出すること。</li>
+<li>BudgetX の名称、ロゴ、デザインを自分のもののように使用すること。</li></ul>`},
+{h:`9. アプリの権利`,
+b:`<p>アプリ、そのコード、デザイン、名称、ロゴは、Antonio Barajas、またはその使用を同人に許可した者に帰属します。当方は、お客様が本規約を守る限り、アプリを利用するための個人的、非独占的かつ譲渡不可の許可を与えます。この許可によって、アプリの所有権がお客様に与えられることはありません。</p>
+<p>アイデアやコメントをお送りいただいた場合、当方は対価を支払うことなく、アプリの改善のために利用できるものとします。</p>`},
+{h:`10. 提供状況とアプリの変更`,
+b:`<p>当方は BudgetX が適切に動作するよう努めていますが、常に利用できることや、不具合がないことを約束することはできません。これらは、お使いのスマートフォン、通信環境、Google Play や Firebase などの第三者のサービスにも左右されます。</p>
+<p>BudgetX は絶えず進化しています。有料プランの機能を含む各機能は、いつでも、予告なく、追加、変更、有効化、無効化、または廃止されることがあります。有料プランは、その時点で利用できる機能を利用するためのものであり、特定の機能が維持されることを保証するものではありません。変更がご希望に合わない場合は、定期購入を解約できます。法律により、事前の通知、契約の終了、または返金を受ける権利が認められている場合、当方はそれを尊重します。</p>`},
+{h:`11. 責任`,
+b:`<p><strong>本規約のいかなる内容も、消費者としてのお客様に法律が与える権利を制限するものではなく、法律が責任の制限を認めていない場合に当方の責任を制限するものでもありません。</strong>たとえば、故意または重過失の場合です。</p>
+<p>お客様は、ご自身の判断と責任において BudgetX を利用します。法律で認められる範囲で、当方は、アプリを利用したこと、または利用できなかったことから生じるいかなる損害や損失についても責任を負いません。たとえば、次のものです。</p>
+<ul><li>アプリに基づいて行ったお金に関する決定</li>
+<li>誤って入力されたデータ</li>
+<li>スマートフォンにのみ保存されていて失われたデータ</li>
+<li>遅れて届いた、または届かなかったアラートやリマインダー</li>
+<li>お使いのスマートフォン、通信環境、または第三者のサービスの障害</li></ul>
+<p>当方に責任があると認められた場合、その責任は、法律で認められる範囲で、請求の原因となった出来事の前の十二（12）か月間に、お客様が BudgetX に対して支払った総額を上限とします。当方はアプリを現状のまま提供し、特定の目的に適うことを保証しません。</p>`},
+{h:`12. 利用の終了`,
+b:`<p>お客様はいつでも BudgetX の利用をやめることができます。アカウントを削除し、アプリをアンインストールし、定期購入がある場合は Google Play で解約してください。</p>
+<p>当方は、本規約に重大に違反するアカウント、またはサービスや他の人を危険にさらすアカウントを、停止または閉鎖できるものとします。可能な場合は、事前にお知らせします。</p>
+<p>将来 BudgetX の提供を終了する場合は、取引をエクスポートできるよう、合理的な期間をおいて事前にお知らせします。</p>`},
+{h:`13. 本規約の変更`,
+b:`<p>当方は本規約を更新することがあります。最新版は、その日付とともに、常にこのページに掲載されます。重要な変更は、Google Play のリリースノートとこのページでお知らせします。法律により、別の方法での通知や同意の取得が求められる場合は、そのようにします。</p>
+<p>変更に同意されない場合は、アプリの利用をやめ、定期購入を解約できます。</p>`},
+{h:`14. 準拠法と申立て`,
+b:`<p>お客様が消費者である場合、お住まいの国の強行規定によって保護され、その国の当局に申立てを行うことができます。それ以外の点については、BudgetX の責任者が所在するコロンビアの法律が適用されます。</p>
+<p>ご質問やご提案は、<a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a> までお寄せください。</p>
+<p>本規約の一部が無効と判断された場合も、残りの部分は引き続き有効です。</p>
+<p>本規約とプライバシーポリシーは、アプリに関するお客様と当方との間の完全な合意です。当方がある場面で規定を適用しなかったとしても、その規定を放棄したことにはなりません。</p>`},
+{h:`15. お問い合わせと言語`,
+b:`<p>Antonio Barajas（BudgetX）· コロンビア、ボゴタ · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>本規約は複数の言語で提供されています。翻訳版と英語版の内容が異なる場合は、お住まいの国の法律に別段の定めがない限り、英語版が優先されます。</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · 利用規約 v1.0 · 2026年12月 · Antonio Barajas (dtonybarajas) 開発`
+},
+
+ko: {
+dir:'ltr',lang:'ko',
+title:`BudgetX 이용약관`,
+date:`시행일: 2026년 12월 24일`,
+badge:`버전 1.0`,
+toc_title:`목차`,
+intro:`<p>본 약관은 개인정보처리방침과 함께 게시되며, BudgetX가 제공되는 모든 국가에 적용됩니다.</p>`,
+sections:[
+{h:`1. 운영자와 동의 내용`,
+b:`<p>BudgetX는 독립 개발자인 Antonio Barajas(이하 “BudgetX”, “당사”)가 만들어 제공하는 Android용 개인 예산 관리 앱입니다. 시작 화면에서 계속 진행하거나 앱을 사용하면 본 약관에 동의하게 됩니다. 동의하지 않는 경우 앱을 사용하지 마세요.</p>
+<p><a href="https://dtonybarajas.github.io/budgetx-privacy/">개인정보처리방침</a>에서는 어떤 데이터를 왜 사용하는지 설명합니다. 구매와 다운로드에는 Google Play의 약관도 적용됩니다.</p>`},
+{h:`2. BudgetX를 사용할 수 있는 사람`,
+b:`<p>BudgetX는 만 18세 이상을 대상으로 합니다. 미성년자는 미성년자를 대신하여 본 약관에 동의하는 부모 또는 보호자의 허락이 있는 경우에만 사용할 수 있습니다.</p>
+<p>일부 지역에서는 법률에 따라 당사가 Google Play를 통해 사용자의 연령대를 확인해야 합니다. 그 답변에 따라 앱은 AI 분석, 광고, 구매, 계정을 이용한 사용을 제한할 수 있습니다. 자세한 내용은 개인정보처리방침에서 설명합니다.</p>
+<p>AI 분석은 모든 국가에서 만 18세 이상만 이용할 수 있습니다(섹션 6).</p>`},
+{h:`3. 앱이 하는 일과 하지 않는 일`,
+b:`<p>BudgetX는 지출과 수입을 기록하고, 예산으로 한도를 정하고, 돈을 어디에 쓰는지 확인하도록 도와줍니다. 데이터는 사용자가 직접 입력합니다. 앱은 은행에 연결하거나, 돈을 옮기거나, 결제를 하지 않습니다.</p>
+<p><strong>BudgetX는 재무, 회계, 세무 또는 법률 조언을 제공하지 않습니다.</strong> 합계, 차트, 예측, 알림은 사용자가 입력한 내용에 따라 달라지며 참고용입니다. 중요한 결정을 내리기 전에 확인하세요.</p>
+<p>알림과 리마인더는 늦게 오거나 아예 오지 않을 수 있습니다. 예를 들어 휴대전화가 배터리를 절약 중이거나 알림을 꺼 둔 경우입니다. 제때 납부하기 위해 이것에만 의존하지 마세요.</p>`},
+{h:`4. 계정과 데이터`,
+b:`<p>BudgetX는 계정 없이 사용할 수 있습니다. 이 경우 데이터는 휴대전화에만 있으며, 휴대전화를 잃어버리거나 앱을 제거하면 데이터를 잃게 됩니다.</p>
+<p>계정을 만드는 경우:</p>
+<ul><li>본인의 이메일 주소를 사용하고, 비밀번호와 휴대전화를 잘 관리하세요.</li>
+<li>거래, 계좌, 카테고리는 클라우드에도 저장됩니다. <strong>예산과 반복 거래는 저장되지 않습니다.</strong> 휴대전화에만 있습니다.</li>
+<li>로그아웃하면 해당 휴대전화의 데이터가 삭제됩니다. 클라우드에 있는 데이터는 로그인하면 다시 돌아오지만, 예산과 반복 거래는 복구할 수 없습니다.</li>
+<li>앱 설정에서 언제든지 계정과 해당 데이터를 삭제할 수 있습니다.</li></ul>
+<p>앱에 입력하는 데이터에 대한 책임은 사용자에게 있습니다. 데이터가 정확해야 하고, 예를 들어 다른 사람의 정보가 포함된 경우 이를 사용할 권리가 있어야 합니다.</p>
+<p>데이터는 사용자의 것입니다. 사용자는 개인정보처리방침에 설명된 대로 앱이 작동하도록 데이터를 저장하고 처리하는 것만 당사에 허용합니다. 클라우드 사본은 도움이 되지만 사용자 본인의 기록을 대신하지는 않습니다. 거래를 CSV 파일로 내보낼 수 있습니다.</p>`},
+{h:`5. 요금제, 결제 및 환불`,
+b:`<p>BudgetX는 무료로 사용할 수 있습니다. 월간 또는 연간으로 이용하는 두 가지 선택 구독이 있습니다.</p>
+<table><tr><th></th><th>무료</th><th>프리미엄</th><th>프로</th></tr><tr><td>배너 광고</td><td>있음</td><td>없음</td><td>없음</td></tr><tr><td>CSV 내보내기</td><td>광고 있음</td><td>광고 없음</td><td>광고 없음</td></tr><tr><td>AI 분석</td><td>광고 있음</td><td>광고 감소</td><td>광고 없음</td></tr></table>
+<ul><li><strong>가격:</strong> 구매 전에 Google Play에 표시되는 가격입니다. 결제는 Google Play가 처리하며, 당사는 카드 정보를 받지 않습니다.</li>
+<li><strong>갱신:</strong> 구독은 해지할 때까지 각 기간이 끝날 때 자동으로 갱신됩니다.</li>
+<li><strong>해지:</strong> Google Play에서 언제든지 해지할 수 있습니다. 이미 결제한 기간이 끝날 때까지 요금제가 유지됩니다. 앱을 제거하거나 BudgetX 계정을 삭제해도 구독은 해지되지 않습니다.</li>
+<li><strong>무료 체험:</strong> 일부 요금제에는 무료 체험이 포함될 수 있습니다. 체험 기간은 구매 전에 표시됩니다. 체험이 끝나면 그 전에 해지하지 않는 한 Google Play가 표시된 가격을 청구합니다.</li>
+<li><strong>요금제 변경:</strong> 앱에서 프리미엄에서 프로로 변경할 수 있습니다. 변경에 따른 결제는 구매할 때 표시되는 조건에 따라 Google Play가 계산하고 청구합니다.</li>
+<li><strong>결제에 실패한 경우:</strong> Google Play에서 결제가 완료될 때까지 요금제가 일시중지될 수 있습니다.</li>
+<li><strong>“광고 제거”:</strong> 이 일회성 구매 상품은 더 이상 판매되지 않습니다. 이미 구매했다면 프리미엄이 유지됩니다.</li></ul>
+<p><strong>환불 및 청약 철회권.</strong> 구매는 Google Play에서 이루어지며, 환불도 Google Play의 정책에 따라 그곳에서 요청합니다. 거주 국가의 법률이 구매를 철회하거나 환불받을 권리를 부여하는 경우, 본 약관은 그 권리를 박탈하지 않습니다.</p>
+<p>가격은 변경될 수 있습니다. 구독 중인 경우 Google Play의 규칙과 고지가 적용되며, 구독을 해지할 수 있습니다.</p>`},
+{h:`6. AI 분석`,
+b:`<p>분석은 앱이 계산한 수치를 바탕으로 Google의 인공지능 서비스인 Google Gemini가 작성합니다.</p>
+<ul><li><strong>만 18세 이상만 이용할 수 있으며,</strong> BudgetX 계정이 필요합니다.</li>
+<li><strong>오류가 있을 수 있습니다.</strong> 재무 조언이 아니며, 이를 어떻게 활용할지는 사용자가 결정합니다.</li>
+<li><strong>일일 한도가 있으며,</strong> 한도는 변경될 수 있습니다. 서비스에 장애가 있거나 과부하가 걸리면 분석이 생성되지 않아 나중에 다시 시도해야 할 수 있습니다.</li>
+<li><strong>모든 국가에서 이용할 수 있는 것은 아닙니다.</strong> 현재 유럽경제지역, 스위스, 영국에서는 이용할 수 없습니다.</li></ul>
+<p>개인정보처리방침 섹션 5에서는 Google에 무엇이 전송되는지, 그리고 Google이 이를 어떻게 이용할 수 있는지 설명합니다.</p>`},
+{h:`7. 광고`,
+b:`<p>무료 및 프리미엄 요금제에는 섹션 5의 표에 나온 대로 Google AdMob 광고가 표시됩니다. 일부 기능은 하나 이상의 광고를 끝까지 시청하도록 요청하며, 앱이 미리 알려 드립니다.</p>
+<p>광고는 제3자가 제공합니다. 당사는 개별 광고를 선택하지 않으며, 광고에서 제공하는 상품에 대해 책임지지 않습니다.</p>`},
+{h:`8. 할 수 있는 일과 할 수 없는 일`,
+b:`<p><strong>사용자는</strong> 본인이 사용하는 휴대전화에서 개인 재무 관리를 위해 BudgetX를 사용하고, 원할 때 언제든지 거래를 내보낼 수 있습니다.</p>
+<p><strong>다음 행위는 할 수 없습니다.</strong></p>
+<ul><li>불법적인 일이나 다른 사람을 속이는 데 앱을 사용하는 행위</li>
+<li>다른 사람의 계정이나 데이터에 접근하거나 접근을 시도하는 행위</li>
+<li>한도, 광고, 연령 제한 또는 보안 조치를 우회하는 행위</li>
+<li>자동화된 프로그램을 사용하여 요청을 보내거나, 광고를 시청하거나, 서비스에 과부하를 일으키는 행위</li>
+<li>법률이 허용하는 경우를 제외하고 앱을 복사, 수정, 판매 또는 배포하거나 코드를 추출하는 행위</li>
+<li>BudgetX의 이름, 로고 또는 디자인을 자신의 것처럼 사용하는 행위</li></ul>`},
+{h:`9. 앱의 소유권`,
+b:`<p>앱과 앱의 코드, 디자인, 이름, 로고에 대한 권리는 Antonio Barajas 또는 Antonio Barajas에게 그 사용을 허락한 사람에게 있습니다. 당사는 사용자가 본 약관을 준수하는 동안 앱을 사용할 수 있는 개인적이고 비독점적이며 양도할 수 없는 허가를 부여합니다. 이 허가는 앱에 대한 어떠한 소유권도 부여하지 않습니다.</p>
+<p>사용자가 아이디어나 의견을 보내면, 당사는 대가를 지급하지 않고 앱을 개선하는 데 이를 사용할 수 있습니다.</p>`},
+{h:`10. 이용 가능성 및 앱의 변경`,
+b:`<p>당사는 BudgetX가 잘 작동하도록 노력하지만, 항상 이용할 수 있거나 오류가 없다고 약속할 수는 없습니다. 이는 사용자의 휴대전화와 연결 상태, 그리고 Google Play 및 Firebase와 같은 제3자 서비스에도 달려 있습니다.</p>
+<p>BudgetX는 끊임없이 발전하고 있습니다. 유료 요금제의 기능을 포함한 모든 기능은 언제든지 사전 통지 없이 추가, 수정, 활성화, 비활성화되거나 제공이 중단될 수 있습니다. 유료 요금제는 해당 시점에 제공되는 기능을 이용할 수 있게 하며, 특정 기능이 유지된다고 보장하지 않습니다. 변경 사항이 맞지 않으면 구독을 해지할 수 있습니다. 법률이 사전 통지를 받거나, 계약을 종료하거나, 환불받을 권리를 부여하는 경우 당사는 이를 존중합니다.</p>`},
+{h:`11. 책임`,
+b:`<p><strong>본 약관의 어떤 내용도 법률이 소비자인 사용자에게 부여하는 권리를 제한하지 않으며, 법률이 책임의 제한을 허용하지 않는 경우 당사의 책임을 제한하지도 않습니다.</strong> 예를 들어 고의 또는 중대한 과실의 경우입니다.</p>
+<p>사용자는 스스로의 선택과 책임으로 BudgetX를 사용합니다. 법률이 허용하는 범위에서, 당사는 앱을 사용하거나 사용할 수 없어서 발생한 어떠한 손해나 손실에 대해서도 책임지지 않습니다. 예를 들면 다음과 같습니다.</p>
+<ul><li>앱을 바탕으로 내린 금전적 결정</li>
+<li>잘못 입력된 데이터</li>
+<li>휴대전화에만 있다가 손실된 데이터</li>
+<li>늦게 오거나 오지 않은 알림 또는 리마인더</li>
+<li>사용자의 휴대전화, 연결 또는 제3자 서비스의 장애</li></ul>
+<p>당사의 책임이 인정되는 경우, 그 책임은 법률이 허용하는 범위에서 청구의 원인이 된 사건 이전 십이(12)개월 동안 사용자가 BudgetX에 지불한 총금액으로 제한됩니다. 당사는 앱을 있는 그대로 제공하며, 특정 목적에 부합한다고 보장하지 않습니다.</p>`},
+{h:`12. 종료`,
+b:`<p>사용자는 언제든지 BudgetX 사용을 중단할 수 있습니다. 계정을 삭제하고, 앱을 제거하고, 구독이 있다면 Google Play에서 해지하세요.</p>
+<p>당사는 본 약관을 중대하게 위반하거나 서비스 또는 다른 사람을 위험에 빠뜨리는 계정을 정지하거나 폐쇄할 수 있습니다. 가능한 경우 사전에 알려 드립니다.</p>
+<p>언젠가 BudgetX 제공을 중단하게 되면, 거래를 내보낼 수 있도록 합리적인 기간을 두고 미리 알려 드립니다.</p>`},
+{h:`13. 본 약관의 변경`,
+b:`<p>당사는 본 약관을 업데이트할 수 있습니다. 현재 버전은 날짜와 함께 항상 이 페이지에 있습니다. 중요한 변경 사항은 Google Play의 출시 노트와 이 페이지에서 알려 드리며, 법률에 따라 다른 방식으로 알리거나 동의를 요청해야 하는 경우 그렇게 합니다.</p>
+<p>변경 사항에 동의하지 않는 경우 앱 사용을 중단하고 구독을 해지할 수 있습니다.</p>`},
+{h:`14. 준거법 및 청구`,
+b:`<p>사용자가 소비자인 경우 거주 국가의 강행 규정에 따라 보호되며, 해당 국가의 관할 기관에 청구를 제기할 수 있습니다. 그 밖의 모든 사항에는 BudgetX의 책임자가 있는 콜롬비아의 법률이 적용됩니다.</p>
+<p>질문이나 제안이 있으면 <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>으로 보내 주세요.</p>
+<p>본 약관의 일부가 무효로 판단되더라도 나머지는 계속 효력을 유지합니다.</p>
+<p>본 약관과 개인정보처리방침은 앱에 관한 사용자와 당사 간의 완전한 합의입니다. 당사가 어떤 경우에 규칙을 집행하지 않더라도 그 규칙을 포기한다는 의미는 아닙니다.</p>`},
+{h:`15. 연락처 및 언어`,
+b:`<p>Antonio Barajas (BudgetX) · 콜롬비아 보고타 · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>본 약관은 여러 언어로 제공됩니다. 번역본이 영어 버전과 다른 경우, 거주 국가의 법률이 달리 정하지 않는 한 영어 버전이 우선합니다.</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · 이용약관 v1.0 · 2026년 12월 · Antonio Barajas (dtonybarajas) 개발`
+},
+
+ar: {
+dir:'rtl',lang:'ar',
+title:`الشروط والأحكام الخاصة بتطبيق BudgetX`,
+date:`تاريخ السريان: 24 ديسمبر 2026`,
+badge:`الإصدار 1.0`,
+toc_title:`المحتويات`,
+intro:`<p>تُنشر هذه الشروط مع سياسة الخصوصية، وتسري في كل بلد يُتاح فيه BudgetX.</p>`,
+sections:[
+{h:`1. من نحن وعلامَ توافق`,
+b:`<p>BudgetX تطبيق للميزانية الشخصية على Android، أنشأه ويقدّمه Antonio Barajas، وهو مطوّر مستقل («BudgetX» أو «نحن»). بالمتابعة من شاشة الترحيب، أو باستخدام التطبيق، فإنك توافق على هذه الشروط. إذا كنت لا توافق عليها، فلا تستخدم التطبيق.</p>
+<p>توضّح <a href="https://dtonybarajas.github.io/budgetx-privacy/">سياسة الخصوصية</a> البيانات التي نستخدمها وسبب استخدامها. وتخضع عمليات الشراء والتنزيل أيضًا لشروط Google Play.</p>`},
+{h:`2. من يمكنه استخدام BudgetX`,
+b:`<p>BudgetX مخصّص لمن تبلغ أعمارهم 18 عامًا أو أكثر. ولا يجوز للقاصر استخدامه إلا بإذن أحد الوالدين أو الوصي، الذي يوافق على هذه الشروط نيابةً عنه.</p>
+<p>في بعض الأماكن، يُلزمنا القانون بالتحقق من فئتك العمرية عبر Google Play. وبحسب ردّه، قد يحدّ التطبيق من التحليل بالذكاء الاصطناعي والإعلانات والمشتريات والاستخدام بحساب. وتوضّح سياسة الخصوصية التفاصيل.</p>
+<p>التحليل بالذكاء الاصطناعي مخصّص فقط لمن تبلغ أعمارهم 18 عامًا أو أكثر في جميع البلدان (القسم 6).</p>`},
+{h:`3. ما يفعله التطبيق وما لا يفعله`,
+b:`<p>يساعدك BudgetX على تسجيل المصروفات والدخل، ووضع حدود بالميزانيات، ومعرفة أين تذهب أموالك. أنت من يُدخل البيانات: فالتطبيق لا يتصل ببنكك، ولا ينقل الأموال، ولا يجري مدفوعات.</p>
+<p><strong>لا يقدّم BudgetX مشورة مالية أو محاسبية أو ضريبية أو قانونية.</strong> تعتمد المجاميع والرسوم البيانية والتوقعات والتنبيهات على ما تُدخله، وهي للاسترشاد فقط. تحقّق منها قبل اتخاذ أي قرار مهم.</p>
+<p>قد تصل التنبيهات والتذكيرات متأخرة أو لا تصل أبدًا، مثلًا إذا كان هاتفك يوفّر طاقة البطارية أو إذا أوقفت الإشعارات. لا تعتمد عليها وحدها للدفع في الموعد.</p>`},
+{h:`4. حسابك وبياناتك`,
+b:`<p>يمكنك استخدام BudgetX بدون حساب. وفي هذه الحالة تكون بياناتك على هاتفك فقط، وإذا فقدت الهاتف أو أزلت تثبيت التطبيق، فستفقد البيانات.</p>
+<p>إذا أنشأت حسابًا:</p>
+<ul><li>استخدم عنوان بريد إلكتروني يخصّك، وحافظ على كلمة مرورك وهاتفك.</li>
+<li>تُحفظ معاملاتك وحساباتك وفئاتك في السحابة أيضًا. <strong>أما ميزانياتك ومعاملاتك المتكررة فلا تُحفظ فيها:</strong> فهي موجودة على هاتفك فقط.</li>
+<li>يؤدي تسجيل الخروج إلى حذف البيانات من ذلك الهاتف. وما هو محفوظ في السحابة يعود عند تسجيل الدخول؛ أما الميزانيات والمعاملات المتكررة فلا يمكن استردادها.</li>
+<li>يمكنك حذف حسابك وبياناته متى شئت من إعدادات التطبيق.</li></ul>
+<p>أنت مسؤول عن البيانات التي تُدخلها في التطبيق: عن صحتها وعن امتلاكك الحق في استخدامها، مثلًا إذا كانت تتضمن معلومات عن شخص آخر.</p>
+<p>بياناتك ملك لك. وأنت تسمح لنا فقط بتخزينها ومعالجتها لكي يعمل التطبيق، كما توضّح سياسة الخصوصية. النسخة السحابية مفيدة، لكنها لا تحل محل سجلاتك الخاصة: يمكنك تصدير معاملاتك إلى ملف CSV.</p>`},
+{h:`5. الخطط والمدفوعات واسترداد الأموال`,
+b:`<p>يمكن استخدام BudgetX مجانًا. وهناك اشتراكان اختياريان، شهريًا أو سنويًا:</p>
+<table><tr><th></th><th>مجاني</th><th>بريميوم</th><th>برو</th></tr><tr><td>إعلانات البانر</td><td>نعم</td><td>لا</td><td>لا</td></tr><tr><td>تصدير CSV</td><td>بإعلانات</td><td>بلا إعلانات</td><td>بلا إعلانات</td></tr><tr><td>التحليل بالذكاء الاصطناعي</td><td>بإعلانات</td><td>بإعلانات أقل</td><td>بلا إعلانات</td></tr></table>
+<ul><li><strong>السعر:</strong> هو السعر الذي يعرضه لك Google Play قبل الشراء. يتولى Google Play تحصيل الدفعة؛ ولا نتلقى بيانات بطاقتك.</li>
+<li><strong>التجديد:</strong> يتجدد الاشتراك تلقائيًا في نهاية كل فترة إلى أن تلغيه.</li>
+<li><strong>الإلغاء:</strong> يمكنك الإلغاء في Google Play متى شئت. وتحتفظ بالخطة حتى نهاية الفترة التي دفعت ثمنها بالفعل. إزالة تثبيت التطبيق أو حذف حسابك في BudgetX لا يلغي الاشتراك.</li>
+<li><strong>الفترة التجريبية المجانية:</strong> قد تتضمن بعض الخطط فترة تجريبية مجانية. وسترى مدتها قبل الشراء. وعند انتهائها، يحصّل Google Play السعر المعروض، ما لم تُلغِ قبل ذلك.</li>
+<li><strong>تغيير الخطة:</strong> يمكنك الانتقال من بريميوم إلى برو في التطبيق. ويحسب Google Play دفعة التغيير ويحصّلها، وفق الشروط التي يعرضها لك عند الشراء.</li>
+<li><strong>إذا فشلت إحدى الدفعات:</strong> قد تُعلَّق الخطة إلى أن تكتمل الدفعة في Google Play.</li>
+<li><strong>«إزالة الإعلانات»:</strong> لم تعد عملية الشراء هذه التي تتم لمرة واحدة متاحة للبيع. وإذا كنت قد اشتريتها، فستحتفظ ببريميوم.</li></ul>
+<p><strong>استرداد الأموال وحق العدول عن الشراء.</strong> تتم عمليات الشراء في Google Play، وتُطلب المبالغ المستردة هناك وفق سياساته. وإذا كان قانون بلدك يمنحك الحق في العدول عن الشراء أو في استرداد الأموال، فإن هذه الشروط لا تسلبك إياه.</p>
+<p>قد تتغير الأسعار. وإذا كان لديك اشتراك، فتسري قواعد Google Play وإشعاراته، ويمكنك إلغاؤه.</p>`},
+{h:`6. التحليل بالذكاء الاصطناعي`,
+b:`<p>يكتب التحليلات Google Gemini، وهو خدمة ذكاء اصطناعي من Google، بناءً على أرقام يحسبها التطبيق.</p>
+<ul><li><strong>هي مخصّصة فقط لمن تبلغ أعمارهم 18 عامًا أو أكثر،</strong> وتحتاج إلى حساب في BudgetX.</li>
+<li><strong>قد تحتوي على أخطاء.</strong> وهي ليست مشورة مالية، وأنت من يقرر ما يفعله بها.</li>
+<li><strong>لها حدود يومية،</strong> وقد تتغير. وإذا تعطلت الخدمة أو كانت مثقلة بالطلبات، فقد لا يُنتَج التحليل وقد تضطر إلى المحاولة مرة أخرى لاحقًا.</li>
+<li><strong>ليست متاحة في كل البلدان.</strong> وهي اليوم غير متاحة في المنطقة الاقتصادية الأوروبية وسويسرا والمملكة المتحدة.</li></ul>
+<p>يوضّح القسم 5 من سياسة الخصوصية ما يُرسَل إلى Google وما يمكن أن تفعله Google به.</p>`},
+{h:`7. الإعلانات`,
+b:`<p>تعرض خطتا مجاني وبريميوم إعلانات Google AdMob، كما هو مبيّن في الجدول الوارد في القسم 5. وتطلب منك بعض الميزات مشاهدة إعلان كامل واحد أو أكثر؛ ويخبرك التطبيق بذلك مسبقًا.</p>
+<p>تأتي الإعلانات من جهات خارجية. ونحن لا نختار كل إعلان، ولسنا مسؤولين عن المنتجات التي تعرضها.</p>`},
+{h:`8. ما يمكنك فعله وما لا يمكنك فعله`,
+b:`<p><strong>يمكنك</strong> استخدام BudgetX لشؤونك المالية الشخصية، على الهواتف التي تستخدمها، وتصدير معاملاتك متى شئت.</p>
+<p><strong>لا يمكنك:</strong></p>
+<ul><li>استخدامه في أي شيء غير قانوني أو لخداع أشخاص آخرين؛</li>
+<li>الوصول إلى حساب شخص آخر أو بياناته أو محاولة ذلك؛</li>
+<li>التحايل على الحدود أو الإعلانات أو القيود العمرية أو التدابير الأمنية؛</li>
+<li>استخدام برامج آلية لإرسال الطلبات أو مشاهدة الإعلانات أو إثقال الخدمة؛</li>
+<li>نسخ التطبيق أو تعديله أو بيعه أو توزيعه، أو استخراج شفرته، إلا حيث يسمح لك القانون بذلك؛</li>
+<li>استخدام اسم BudgetX أو شعاره أو تصميمه كما لو كان ملكًا لك.</li></ul>`},
+{h:`9. ملكية التطبيق`,
+b:`<p>التطبيق وشفرته وتصميمه واسمه وشعاره ملك لـ Antonio Barajas أو لمن منحوه الإذن باستخدامها. ونحن نمنحك إذنًا شخصيًا وغير حصري وغير قابل للتحويل لاستخدام التطبيق ما دمت ملتزمًا بهذه الشروط. ولا يمنحك هذا الإذن أي ملكية له.</p>
+<p>إذا أرسلت إلينا أفكارًا أو تعليقات، فيجوز لنا استخدامها لتحسين التطبيق دون أن ندفع لك مقابلها.</p>`},
+{h:`10. توفّر التطبيق وتغييراته`,
+b:`<p>نعمل على أن يظل BudgetX يعمل جيدًا، لكن لا يمكننا أن نعد بأنه سيكون متاحًا دائمًا أو خاليًا من الأخطاء. ويعتمد ذلك أيضًا على هاتفك واتصالك وخدمات الجهات الخارجية مثل Google Play وFirebase.</p>
+<p>يتطور BudgetX باستمرار. وقد تُضاف الميزات، بما فيها ميزات الخطط المدفوعة، أو تُعدَّل أو تُفعَّل أو تُوقَف أو تُسحب في أي وقت ودون إشعار مسبق. وتتيح لك الخطة المدفوعة الوصول إلى الميزات المتاحة في أي وقت معيّن، ولا تضمن الإبقاء على أي ميزة بعينها. وإذا لم يناسبك أحد التغييرات، فيمكنك إلغاء اشتراكك. وحيث يمنحك القانون الحق في إشعار مسبق أو في إنهاء العقد أو في استرداد الأموال، فسنحترم ذلك.</p>`},
+{h:`11. المسؤولية`,
+b:`<p><strong>لا شيء في هذه الشروط يحدّ من الحقوق التي يمنحك إياها القانون بصفتك مستهلكًا، ولا من مسؤوليتنا حيث لا يسمح القانون بالحد منها،</strong> مثلًا في حالة سوء السلوك المتعمد أو الإهمال الجسيم.</p>
+<p>أنت تستخدم BudgetX باختيارك وعلى مسؤوليتك الخاصة. وفي الحدود التي يسمح بها القانون، لا نتحمل المسؤولية عن أي ضرر أو خسارة ناتجة عن استخدام التطبيق أو عن عدم القدرة على استخدامه، مثل:</p>
+<ul><li>القرارات المالية التي تتخذها بناءً على التطبيق؛</li>
+<li>البيانات التي أُدخلت بشكل غير صحيح؛</li>
+<li>البيانات التي كانت على هاتفك فقط وفُقدت؛</li>
+<li>التنبيهات أو التذكيرات التي وصلت متأخرة أو لم تصل؛</li>
+<li>أعطال هاتفك أو اتصالك أو خدمات الجهات الخارجية.</li></ul>
+<p>إذا ثبتت مسؤوليتنا، فستقتصر، في الحدود التي يسمح بها القانون، على إجمالي المبلغ الذي دفعته مقابل BudgetX خلال الاثني عشر (12) شهرًا السابقة للحدث الذي نشأت عنه المطالبة. ونحن نقدّم التطبيق كما هو، دون ضمان أنه سيفي بغرض معيّن.</p>`},
+{h:`12. الإنهاء`,
+b:`<p>يمكنك التوقف عن استخدام BudgetX متى شئت: احذف حسابك، وأزل تثبيت التطبيق، وألغِ اشتراكك في Google Play إن كان لديك اشتراك.</p>
+<p>يجوز لنا تعليق أو إغلاق أي حساب يخالف هذه الشروط مخالفة جسيمة أو يعرّض الخدمة أو أشخاصًا آخرين للخطر. وحيثما أمكن، سنُخطرك قبل ذلك.</p>
+<p>إذا توقفنا يومًا عن تقديم BudgetX، فسنعلن ذلك قبل التوقف بوقت معقول حتى تتمكن من تصدير معاملاتك.</p>`},
+{h:`13. التغييرات على هذه الشروط`,
+b:`<p>يجوز لنا تحديث هذه الشروط. وتوجد النسخة السارية، مع تاريخها، دائمًا في هذه الصفحة. وسنعلن التغييرات المهمة في ملاحظات الإصدار على Google Play وفي هذه الصفحة؛ وحيث يُلزمنا القانون بإخطارك بطريقة أخرى أو بطلب موافقتك، فسنفعل ذلك.</p>
+<p>إذا كنت لا توافق على أحد التغييرات، فيمكنك التوقف عن استخدام التطبيق وإلغاء اشتراكك.</p>`},
+{h:`14. القانون الواجب التطبيق والمطالبات`,
+b:`<p>إذا كنت مستهلكًا، فإن القواعد الإلزامية في البلد الذي تعيش فيه تحميك، ويمكنك تقديم مطالبة إلى سلطاته. وفيما عدا ذلك، تسري قوانين كولومبيا، حيث يوجد المسؤول عن BudgetX.</p>
+<p>إذا كان لديك أي سؤال أو اقتراح، فاكتب إلينا على <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</p>
+<p>إذا تبيّن أن أي جزء من هذه الشروط غير صالح، يظل الباقي ساريًا.</p>
+<p>تشكّل هذه الشروط وسياسة الخصوصية الاتفاق الكامل بينك وبيننا بشأن التطبيق. وإذا لم نطبّق قاعدة ما في إحدى المناسبات، فهذا لا يعني أننا نتنازل عنها.</p>`},
+{h:`15. التواصل واللغات`,
+b:`<p>Antonio Barajas (BudgetX) · بوغوتا، كولومبيا · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>تتوفر هذه الشروط بعدة لغات. وإذا اختلفت أي ترجمة عن النسخة الإنجليزية، تسود النسخة الإنجليزية، ما لم ينص قانون بلدك على خلاف ذلك.</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · الشروط والأحكام v1.0 · ديسمبر 2026 · تطوير Antonio Barajas (dtonybarajas)`
+},
+
+zhs: {
+dir:'ltr',lang:'zh-Hans',
+title:`BudgetX 服务条款`,
+date:`生效日期：2026年12月24日`,
+badge:`版本 1.0`,
+toc_title:`目录`,
+intro:`<p>本条款与隐私政策一同发布，适用于提供 BudgetX 的所有国家。</p>`,
+sections:[
+{h:`1. 我们是谁以及您接受的内容`,
+b:`<p>BudgetX 是一款适用于 Android 的个人预算应用，由独立开发者 Antonio Barajas（“BudgetX”、“我们”）创建并提供。在欢迎屏幕上继续操作或使用本应用，即表示您接受本条款。如果您不同意，请勿使用本应用。</p>
+<p><a href="https://dtonybarajas.github.io/budgetx-privacy/">隐私政策</a>说明了我们使用哪些数据以及原因。购买和下载还受 Google Play 条款的约束。</p>`},
+{h:`2. 谁可以使用 BudgetX`,
+b:`<p>BudgetX 面向年满 18 岁的人士。未成年人只有在父母或监护人许可的情况下才能使用，并由父母或监护人代表其接受本条款。</p>
+<p>在某些地方，法律要求我们通过 Google Play 核实您的年龄段。根据其答复，本应用可能会限制 AI 分析、广告、购买以及使用账号的功能。隐私政策对此有详细说明。</p>
+<p>在所有国家，AI 分析仅面向年满 18 岁的人士（第 6 节）。</p>`},
+{h:`3. 本应用能做什么、不能做什么`,
+b:`<p>BudgetX 帮助您记录支出和收入，用预算设定限额，并了解您的钱花在了哪里。数据由您输入：本应用不会连接您的银行，不会转移资金，也不会进行付款。</p>
+<p><strong>BudgetX 不提供财务、会计、税务或法律建议。</strong>总额、图表、预测和提醒取决于您输入的内容，仅供参考。在做出重要决定之前，请先核对。</p>
+<p>各类提醒可能会延迟到达，甚至完全不到达，例如当您的手机处于省电状态或您关闭了通知时。请不要仅依靠它们来按时付款。</p>`},
+{h:`4. 您的账号和您的数据`,
+b:`<p>您可以在没有账号的情况下使用 BudgetX。在这种情况下，您的数据只保存在您的手机上；如果您丢失手机或卸载本应用，数据也会丢失。</p>
+<p>如果您创建账号：</p>
+<ul><li>请使用您自己的电子邮箱地址，并妥善保管您的密码和手机。</li>
+<li>您的交易、账户和类别也会保存在云端。<strong>您的预算和周期性交易则不会：</strong>它们只存在于您的手机上。</li>
+<li>退出登录会删除该手机上的数据。云端的内容会在您登录后恢复；预算和周期性交易无法恢复。</li>
+<li>您可以随时在本应用的设置中删除您的账号及其数据。</li></ul>
+<p>您对自己在本应用中输入的数据负责：确保数据正确，并确保您有权使用这些数据，例如其中包含他人信息时。</p>
+<p>您的数据属于您。您仅允许我们为使本应用正常运行而存储和处理这些数据，如隐私政策所述。云端副本会有所帮助，但不能代替您自己的记录：您可以将交易导出为 CSV 文件。</p>`},
+{h:`5. 方案、付款和退款`,
+b:`<p>BudgetX 可以免费使用。另有两种可选订阅，可按月或按年订阅：</p>
+<table><tr><th></th><th>免费版</th><th>高级版</th><th>专业版</th></tr><tr><td>横幅广告</td><td>有</td><td>无</td><td>无</td></tr><tr><td>CSV 导出</td><td>有广告</td><td>无广告</td><td>无广告</td></tr><tr><td>AI 分析</td><td>有广告</td><td>广告更少</td><td>无广告</td></tr></table>
+<ul><li><strong>价格：</strong>以您购买前 Google Play 向您显示的价格为准。款项由 Google Play 收取；我们不会收到您的银行卡信息。</li>
+<li><strong>续订：</strong>订阅会在每个周期结束时自动续订，直到您取消为止。</li>
+<li><strong>取消：</strong>您可以随时在 Google Play 中取消。在您已付款的周期结束之前，您仍可使用该方案。卸载本应用或删除您的 BudgetX 账号不会取消订阅。</li>
+<li><strong>免费试用：</strong>部分方案可能包含免费试用。您会在购买前看到试用时长。试用结束后，除非您提前取消，否则 Google Play 会收取所显示的价格。</li>
+<li><strong>更换方案：</strong>您可以在本应用中从高级版换到专业版。更换所需的款项由 Google Play 按照购买时向您显示的条件计算并收取。</li>
+<li><strong>如果付款失败：</strong>该方案可能会被暂停，直到在 Google Play 中完成付款。</li>
+<li><strong>“移除广告”：</strong>此一次性购买项目已不再出售。如果您购买过，您将保留高级版。</li></ul>
+<p><strong>退款和撤回购买的权利。</strong>购买在 Google Play 中进行，退款也需按照其政策在那里申请。如果您所在国家的法律赋予您撤回购买或获得退款的权利，本条款不会剥夺该权利。</p>
+<p>价格可能会变动。如果您有订阅，则适用 Google Play 的规则和通知，您也可以取消订阅。</p>`},
+{h:`6. AI 分析`,
+b:`<p>分析由 Google 的人工智能服务 Google Gemini 根据本应用计算出的数字撰写。</p>
+<ul><li><strong>仅面向年满 18 岁的人士，</strong>并且您需要拥有 BudgetX 账号。</li>
+<li><strong>可能包含错误。</strong>它们不是财务建议，如何使用由您决定。</li>
+<li><strong>有每日限额，</strong>且限额可能会变动。如果服务出现故障或过载，可能无法生成分析，您可能需要稍后再试。</li>
+<li><strong>并非在所有国家都可用。</strong>目前在欧洲经济区、瑞士和英国不可用。</li></ul>
+<p>隐私政策第 5 节说明了哪些内容会发送给 Google，以及 Google 可能如何处理这些内容。</p>`},
+{h:`7. 广告`,
+b:`<p>免费版和高级版会显示 Google AdMob 广告，具体见第 5 节中的表格。某些功能会要求您观看一个或多个完整广告；本应用会事先告知您。</p>
+<p>广告来自第三方。我们不会挑选每一条广告，也不对广告所提供的产品负责。</p>`},
+{h:`8. 您可以做什么、不可以做什么`,
+b:`<p><strong>您可以</strong>在您使用的手机上将 BudgetX 用于个人财务，并随时导出您的交易。</p>
+<p><strong>您不可以：</strong></p>
+<ul><li>将其用于任何违法活动或欺骗他人；</li>
+<li>访问或试图访问他人的账号或数据；</li>
+<li>规避限额、广告、年龄限制或安全措施；</li>
+<li>使用自动化程序发出请求、观看广告或使服务过载；</li>
+<li>复制、修改、出售或分发本应用，或提取其代码，法律允许的情况除外；</li>
+<li>将 BudgetX 的名称、徽标或设计当作您自己的来使用。</li></ul>`},
+{h:`9. 本应用的所有权`,
+b:`<p>本应用及其代码、设计、名称和徽标归 Antonio Barajas 或授权其使用这些内容的人所有。只要您遵守本条款，我们就授予您个人的、非排他性的、不可转让的许可来使用本应用。该许可不会赋予您对本应用的任何所有权。</p>
+<p>如果您向我们发送想法或意见，我们可以将其用于改进本应用，而无需向您付费。</p>`},
+{h:`10. 可用性和本应用的变更`,
+b:`<p>我们努力使 BudgetX 保持良好运行，但无法承诺它始终可用或没有错误。这也取决于您的手机、您的网络连接以及 Google Play 和 Firebase 等第三方服务。</p>
+<p>BudgetX 在不断发展。各项功能（包括付费方案的功能）可能随时在不事先通知的情况下增加、修改、开启、关闭或移除。付费方案让您可以使用当时可用的功能，并不保证会保留任何特定功能。如果某项变更不适合您，您可以取消订阅。如果法律赋予您获得事先通知、终止合同或获得退款的权利，我们会予以尊重。</p>`},
+{h:`11. 责任`,
+b:`<p><strong>本条款中的任何内容均不限制法律赋予您作为消费者的权利，也不在法律不允许限制的情况下限制我们的责任，</strong>例如故意不当行为或重大过失。</p>
+<p>您使用 BudgetX 是出于自己的选择，并自行承担风险。在法律允许的范围内，对于因使用本应用或无法使用本应用而造成的任何损害或损失，我们不承担责任，例如：</p>
+<ul><li>您根据本应用做出的金钱决定；</li>
+<li>输入有误的数据；</li>
+<li>只保存在您手机上并已丢失的数据；</li>
+<li>延迟到达或未到达的各类提醒；</li>
+<li>您的手机、网络连接或第三方服务的故障。</li></ul>
+<p>如果我们被认定负有责任，则在法律允许的范围内，我们的责任以引起索赔的事件发生前十二（12）个月内您为 BudgetX 支付的总金额为限。我们按现状提供本应用，不保证其适合特定用途。</p>`},
+{h:`12. 终止`,
+b:`<p>您可以随时停止使用 BudgetX：删除您的账号，卸载本应用，如果您有订阅，请在 Google Play 中取消。</p>
+<p>对于严重违反本条款，或使服务或他人面临风险的账号，我们可以暂停或关闭。在可能的情况下，我们会事先通知您。</p>
+<p>如果有一天我们停止提供 BudgetX，我们会提前合理的时间公布，以便您导出交易。</p>`},
+{h:`13. 本条款的变更`,
+b:`<p>我们可能会更新本条款。当前版本及其日期始终在本页面上。我们会在 Google Play 的版本说明和本页面上公布重要变更；如果法律要求我们以其他方式通知您或征求您的同意，我们会照做。</p>
+<p>如果您不同意某项变更，您可以停止使用本应用并取消订阅。</p>`},
+{h:`14. 适用法律和权利主张`,
+b:`<p>如果您是消费者，您居住国家的强制性规定会保护您，您可以向该国有关机关主张您的权利。在所有其他方面，适用 BudgetX 负责人所在地哥伦比亚的法律。</p>
+<p>如果您有任何问题或建议，请发送邮件至 <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>。</p>
+<p>如果本条款的任何部分被认定无效，其余部分仍然有效。</p>
+<p>本条款和隐私政策构成您与我们之间关于本应用的完整协议。如果我们在某种情况下没有执行某项规则，并不意味着我们放弃该规则。</p>`},
+{h:`15. 联系方式和语言`,
+b:`<p>Antonio Barajas (BudgetX) · 哥伦比亚波哥大 · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>本条款提供多种语言版本。如果译文与英文版本有差异，以英文版本为准，除非您所在国家的法律另有规定。</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · 服务条款 v1.0 · 2026年12月 · 由 Antonio Barajas (dtonybarajas) 开发`
+},
+
+zht: {
+dir:'ltr',lang:'zh-Hant',
+title:`BudgetX 服務條款`,
+date:`生效日期：2026年12月24日`,
+badge:`版本 1.0`,
+toc_title:`目錄`,
+intro:`<p>本條款與隱私權政策一同發布，適用於提供 BudgetX 的所有國家。</p>`,
+sections:[
+{h:`1. 我們是誰以及您接受的內容`,
+b:`<p>BudgetX 是一款適用於 Android 的個人預算應用程式，由獨立開發者 Antonio Barajas（「BudgetX」、「我們」）建立並提供。在歡迎畫面上繼續操作或使用本應用程式，即表示您接受本條款。如果您不同意，請勿使用本應用程式。</p>
+<p><a href="https://dtonybarajas.github.io/budgetx-privacy/">隱私權政策</a>說明我們使用哪些資料以及原因。購買和下載也受 Google Play 條款的約束。</p>`},
+{h:`2. 誰可以使用 BudgetX`,
+b:`<p>BudgetX 以年滿 18 歲的人士為對象。未成年人只有在父母或監護人許可的情況下才能使用，並由父母或監護人代表其接受本條款。</p>
+<p>在某些地方，法律要求我們透過 Google Play 查核您的年齡範圍。根據其回覆，本應用程式可能會限制 AI 分析、廣告、購買以及使用帳號的功能。隱私權政策對此有詳細說明。</p>
+<p>在所有國家，AI 分析僅供年滿 18 歲的人士使用（第 6 節）。</p>`},
+{h:`3. 本應用程式能做什麼、不能做什麼`,
+b:`<p>BudgetX 協助您記錄支出和收入，用預算設定上限，並了解您的錢花在哪裡。資料由您輸入：本應用程式不會連結您的銀行，不會移動資金，也不會進行付款。</p>
+<p><strong>BudgetX 不提供財務、會計、稅務或法律建議。</strong>總額、圖表、預測和提醒取決於您輸入的內容，僅供參考。在做出重要決定之前，請先核對。</p>
+<p>各類提醒可能會延遲送達，甚至完全沒有送達，例如當您的手機處於省電狀態或您關閉了通知時。請不要只依靠它們來準時付款。</p>`},
+{h:`4. 您的帳號和您的資料`,
+b:`<p>您可以在沒有帳號的情況下使用 BudgetX。在這種情況下，您的資料只存在您的手機上；如果您遺失手機或解除安裝本應用程式，資料也會遺失。</p>
+<p>如果您建立帳號：</p>
+<ul><li>請使用您自己的電子郵件地址，並妥善保管您的密碼和手機。</li>
+<li>您的交易、帳戶和類別也會儲存在雲端。<strong>您的預算和週期性交易則不會：</strong>它們只存在您的手機上。</li>
+<li>登出會刪除該手機上的資料。雲端的內容會在您登入後恢復；預算和週期性交易無法復原。</li>
+<li>您可以隨時在本應用程式的設定中刪除您的帳號及其資料。</li></ul>
+<p>您對自己在本應用程式中輸入的資料負責：確保資料正確，並確保您有權使用這些資料，例如其中包含他人資訊時。</p>
+<p>您的資料屬於您。您僅允許我們為使本應用程式正常運作而儲存和處理這些資料，如隱私權政策所述。雲端副本會有幫助，但不能取代您自己的紀錄：您可以將交易匯出為 CSV 檔案。</p>`},
+{h:`5. 方案、付款和退款`,
+b:`<p>BudgetX 可以免費使用。另有兩種選用訂閱，可按月或按年訂閱：</p>
+<table><tr><th></th><th>免費版</th><th>進階版</th><th>專業版</th></tr><tr><td>橫幅廣告</td><td>有</td><td>無</td><td>無</td></tr><tr><td>CSV 匯出</td><td>有廣告</td><td>無廣告</td><td>無廣告</td></tr><tr><td>AI 分析</td><td>有廣告</td><td>廣告更少</td><td>無廣告</td></tr></table>
+<ul><li><strong>價格：</strong>以您購買前 Google Play 向您顯示的價格為準。款項由 Google Play 收取；我們不會收到您的卡片資料。</li>
+<li><strong>續訂：</strong>訂閱會在每個週期結束時自動續訂，直到您取消為止。</li>
+<li><strong>取消：</strong>您可以隨時在 Google Play 中取消。在您已付款的週期結束之前，您仍可使用該方案。解除安裝本應用程式或刪除您的 BudgetX 帳號不會取消訂閱。</li>
+<li><strong>免費試用：</strong>部分方案可能包含免費試用。您會在購買前看到試用時間長度。試用結束後，除非您提前取消，否則 Google Play 會收取所顯示的價格。</li>
+<li><strong>變更方案：</strong>您可以在本應用程式中從進階版換到專業版。變更所需的款項由 Google Play 依照購買時向您顯示的條件計算並收取。</li>
+<li><strong>如果付款失敗：</strong>該方案可能會被暫停，直到在 Google Play 中完成付款。</li>
+<li><strong>「移除廣告」：</strong>此一次性購買項目已不再販售。如果您購買過，您將保留進階版。</li></ul>
+<p><strong>退款和解除契約的權利。</strong>購買在 Google Play 中進行，退款也需依照其政策在那裡申請。如果您所在國家的法律賦予您解除購買契約或獲得退款的權利，本條款不會剝奪該權利。</p>
+<p>價格可能會變動。如果您有訂閱，則適用 Google Play 的規則和通知，您也可以取消訂閱。</p>`},
+{h:`6. AI 分析`,
+b:`<p>分析由 Google 的人工智慧服務 Google Gemini 根據本應用程式計算出的數字撰寫。</p>
+<ul><li><strong>僅供年滿 18 歲的人士使用，</strong>而且您需要擁有 BudgetX 帳號。</li>
+<li><strong>可能包含錯誤。</strong>它們不是財務建議，如何使用由您決定。</li>
+<li><strong>有每日上限，</strong>且上限可能會變動。如果服務發生故障或過載，可能無法產生分析，您可能需要稍後再試。</li>
+<li><strong>並非在所有國家都可使用。</strong>目前在歐洲經濟區、瑞士和英國無法使用。</li></ul>
+<p>隱私權政策第 5 節說明哪些內容會傳送給 Google，以及 Google 可能如何處理這些內容。</p>`},
+{h:`7. 廣告`,
+b:`<p>免費版和進階版會顯示 Google AdMob 廣告，詳見第 5 節中的表格。某些功能會要求您觀看一則或多則完整廣告；本應用程式會事先告知您。</p>
+<p>廣告來自第三方。我們不會挑選每一則廣告，也不對廣告所提供的產品負責。</p>`},
+{h:`8. 您可以做什麼、不可以做什麼`,
+b:`<p><strong>您可以</strong>在您使用的手機上將 BudgetX 用於個人財務，並隨時匯出您的交易。</p>
+<p><strong>您不可以：</strong></p>
+<ul><li>將其用於任何違法活動或欺騙他人；</li>
+<li>存取或試圖存取他人的帳號或資料；</li>
+<li>規避上限、廣告、年齡限制或安全措施；</li>
+<li>使用自動化程式發出請求、觀看廣告或使服務過載；</li>
+<li>複製、修改、販售或散布本應用程式，或擷取其程式碼，法律允許的情況除外；</li>
+<li>將 BudgetX 的名稱、標誌或設計當作您自己的來使用。</li></ul>`},
+{h:`9. 本應用程式的所有權`,
+b:`<p>本應用程式及其程式碼、設計、名稱和標誌屬於 Antonio Barajas 或授權其使用這些內容的人。只要您遵守本條款，我們就授予您個人的、非專屬的、不可轉讓的許可來使用本應用程式。該許可不會賦予您對本應用程式的任何所有權。</p>
+<p>如果您向我們傳送想法或意見，我們可以將其用於改善本應用程式，而無需向您付費。</p>`},
+{h:`10. 可用性和本應用程式的變更`,
+b:`<p>我們努力讓 BudgetX 保持良好運作，但無法承諾它始終可用或沒有錯誤。這也取決於您的手機、您的網路連線以及 Google Play 和 Firebase 等第三方服務。</p>
+<p>BudgetX 不斷發展。各項功能（包括付費方案的功能）可能隨時在不事先通知的情況下新增、修改、開啟、關閉或移除。付費方案讓您可以使用當時可用的功能，並不保證會保留任何特定功能。如果某項變更不適合您，您可以取消訂閱。如果法律賦予您獲得事先通知、終止合約或獲得退款的權利，我們會予以尊重。</p>`},
+{h:`11. 責任`,
+b:`<p><strong>本條款中的任何內容均不限制法律賦予您作為消費者的權利，也不在法律不允許限制的情況下限制我們的責任，</strong>例如故意不當行為或重大過失。</p>
+<p>您使用 BudgetX 是出於自己的選擇，並自行承擔風險。在法律允許的範圍內，對於因使用本應用程式或無法使用本應用程式而造成的任何損害或損失，我們不承擔責任，例如：</p>
+<ul><li>您根據本應用程式做出的金錢決定；</li>
+<li>輸入有誤的資料；</li>
+<li>只存在您手機上並已遺失的資料；</li>
+<li>延遲送達或未送達的各類提醒；</li>
+<li>您的手機、網路連線或第三方服務的故障。</li></ul>
+<p>如果我們被認定負有責任，則在法律允許的範圍內，我們的責任以引起索賠的事件發生前十二（12）個月內您為 BudgetX 支付的總金額為限。我們按現狀提供本應用程式，不保證其適合特定用途。</p>`},
+{h:`12. 終止`,
+b:`<p>您可以隨時停止使用 BudgetX：刪除您的帳號，解除安裝本應用程式，如果您有訂閱，請在 Google Play 中取消。</p>
+<p>對於嚴重違反本條款，或使服務或他人面臨風險的帳號，我們可以暫停或關閉。在可能的情況下，我們會事先通知您。</p>
+<p>如果有一天我們停止提供 BudgetX，我們會提前合理的時間公布，以便您匯出交易。</p>`},
+{h:`13. 本條款的變更`,
+b:`<p>我們可能會更新本條款。目前版本及其日期始終在本頁面上。我們會在 Google Play 的版本資訊和本頁面上公布重要變更；如果法律要求我們以其他方式通知您或徵求您的同意，我們會照做。</p>
+<p>如果您不同意某項變更，您可以停止使用本應用程式並取消訂閱。</p>`},
+{h:`14. 適用法律和權利主張`,
+b:`<p>如果您是消費者，您居住國家的強制性規定會保護您，您可以向該國有關機關主張您的權利。在所有其他方面，適用 BudgetX 負責人所在地哥倫比亞的法律。</p>
+<p>如果您有任何問題或建議，請寄送電子郵件至 <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>。</p>
+<p>如果本條款的任何部分被認定無效，其餘部分仍然有效。</p>
+<p>本條款和隱私權政策構成您與我們之間關於本應用程式的完整協議。如果我們在某種情況下沒有執行某項規則，並不表示我們放棄該規則。</p>`},
+{h:`15. 聯絡方式和語言`,
+b:`<p>Antonio Barajas (BudgetX) · 哥倫比亞波哥大 · <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a></p>
+<p>本條款提供多種語言版本。如果譯文與英文版本有差異，以英文版本為準，除非您所在國家的法律另有規定。</p>`}
+],
+footer:`BudgetX · com.dtonybarajas.budgetx · 服務條款 v1.0 · 2026年12月 · 由 Antonio Barajas (dtonybarajas) 開發`
+}
+};
+
+function render(lang){
+  const t=T[lang];
+  document.documentElement.lang=t.lang;
+  document.documentElement.dir=t.dir;
+  const LBL={es:'Idioma',en:'Language',fr:'Langue',de:'Sprache',pt:'Idioma',hi:'भाषा',ja:'言語',ko:'언어',ar:'اللغة',zhs:'语言',zht:'語言'};
+  const lb=document.getElementById('lang-label'); if(lb&&LBL[lang]) lb.textContent='🌐 '+LBL[lang];
+  const sel=document.getElementById('lang-select');
+  if(sel) sel.value=lang;
+  const tocItems=t.sections.map((s,i)=>`<li><a href="#s${i+1}">${s.h.replace(/^\d+\.\s*/,'')}</a></li>`).join('');
+
+  const html=`
+<h1>${t.title}</h1>
+<p class="date">${t.date}</p>
+<span class="badge">${t.badge}</span>
+${t.intro}
+<div class="toc"><h3>${t.toc_title}</h3><ol>${tocItems}</ol></div>
+
+${t.sections.map((s,i)=>`<h2 id="s${i+1}">${s.h}</h2>${s.b}`).join('\n')}
+<footer>${t.footer}</footer>
+`;
+  document.getElementById('content').innerHTML=html;
+  document.title='BudgetX — '+t.title;
+  const h=(typeof location!=='undefined')?location.hash.slice(1):'';
+  const el=h?document.getElementById(h):null;
+  if(el&&el.scrollIntoView) el.scrollIntoView(); else window.scrollTo(0,0);
+}
+
+function setLang(lang){ render(lang); }
+
+function pickLang(){
+  const full=(navigator.language||'en').toLowerCase();
+  const base=full.slice(0,2);
+  if(base==='zh') return /hant|-tw|-hk|-mo/.test(full)?'zht':'zhs';
+  const supported=['es','en','fr','de','pt','hi','ja','ko','ar'];
+  return supported.includes(base)?base:'en';
+}
+render(pickLang());
+</script>
+</body>
+</html>
