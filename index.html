@@ -103,7 +103,7 @@
 <li>Send the reminders and budget alerts you turn on (section 8).</li>
 <li>Comply with legal obligations.</li></ul>
 <p><strong>We do not use your financial data for advertising, commercial profiling, or to train our own AI models.</strong></p>
-<h2 id="s3">3. Data storage</h2><ul><li><strong>On your device:</strong> the app works fully offline and without an account. Your age information (section 1c) is kept only on your device, and we do not receive it. Your notification and app-lock settings, and the counts of AI requests and failed attempts, are also kept on your device; we only receive usage events about them, through Firebase Analytics (section 1b).</li>
+<h2 id="s3">3. Data storage</h2><ul><li><strong>On your device:</strong> you can use the app offline and without an account, except for the features that need them. Your age information (section 1c) is kept only on your device, and we do not receive it. Your notification and app-lock settings, and the counts of AI requests and failed attempts, are also kept on your device; we only receive usage events about them, through Firebase Analytics (section 1b).</li>
 <li><strong>In the cloud</strong> (Google Cloud Firestore): only if you create an account and sign in, in a private space linked to your account. When you delete a transaction or a category you created, we keep a deletion marker in your cloud space for approximately 180 days, or until the app next syncs if that is later — only its identifier, whether it was a transaction or a category, and the date it was deleted, nothing of its content — so your other devices delete it too.</li></ul>
 <p>Only you can read and change your cloud data. Security rules block everyone else, and Google's security checks block fake or modified versions of the app.</p>
 <h2 id="s4">4. Sharing data with third parties</h2><p><strong>We do not sell your financial data or share it with third parties for marketing purposes.</strong></p><table><tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr><tr><td>Firebase Authentication</td><td>Secure sign-in</td><td>Email, name, account ID</td></tr><tr><td>Cloud Firestore</td><td>Sync and backup</td><td>Financial data (if you have an account)</td></tr><tr><td>Firebase Analytics</td><td>Usage stats</td><td>Usage events, no titles/amounts</td></tr><tr><td>Firebase Crashlytics</td><td>Error reporting</td><td>Crash diagnostics</td></tr><tr><td>Firebase AI Logic / Google Gemini</td><td>AI analysis</td><td>Aggregated figures + currency + language (no names of categories you create); your signed-in session reaches Firebase with each request. How Google uses it: see section 5</td></tr><tr><td>Firebase Remote Config</td><td>Turn features on or off and set limits (ads, AI)</td><td>Firebase installation ID, app version, country</td></tr><tr><td>Firebase App Check</td><td>Block fake or modified copies of the app</td><td>Device integrity signal from Google Play</td></tr><tr><td>Google AdMob</td><td>Advertising (Free and Premium plans)</td><td>Advertising ID, device data, app interactions, approximate location (from IP address)</td></tr><tr><td>Google Play Billing</td><td>Subscriptions (Premium, Pro)</td><td>Managed by Google Play; BudgetX receives no payment details</td></tr><tr><td>Google Play Age Signals</td><td>Age-appropriate experience where the law requires it</td><td>Age range, kept on your device (section 1c)</td></tr></table><p>We never share your age information with anyone, including Google’s advertising and analytics services.</p>
@@ -143,7 +143,7 @@
 <ul><li><strong>Categories of PI collected (CCPA):</strong> Identifiers (email, account ID); sensitive financial information (transactions, accounts); usage data (Analytics, no amounts); diagnostics (Crashlytics); advertising data (AdMob, plans with ads).</li>
 <li><strong>Rights:</strong> Know · Delete · Correct · Opt-out of sale/sharing · Limit use of sensitive PI · Non-discrimination.</li>
 <li>Contact: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. We respond within 45 days (extendable by 45 more).</li>
-<li><strong>Other states (Virginia, Colorado, Texas, Utah, Oregon…):</strong> We honour equivalent rights under all comprehensive state privacy laws in force in 2026.</li>
+<li><strong>Other states (Virginia, Colorado, Texas, Utah, Oregon…):</strong> We honour equivalent rights under all comprehensive state privacy laws in force.</li>
 <li><strong>Minors.</strong> From January 2027 (Digital Age Assurance Act, AB 1043), Google Play tells apps the age range of users in California. Under the App Store Accountability Act (SB 2420), it verifies the age of eligible users in Texas and tells apps their age range and whether a parent has approved significant changes. We use this only as described in section 10 and never share it. Users that Google Play identifies as minors see no ads, so we do not sell or share their personal information.</li></ul>
 
 <h3><span class="rtag">Brazil</span> LGPD</h3>
@@ -296,7 +296,7 @@ s2:`<ul><li>Mostrar y sincronizar tus datos financieros.</li>
 <li>Cumplir obligaciones legales.</li></ul>
 <p><strong>No usamos tus datos financieros para publicidad, perfilamiento ni para entrenar modelos de IA propios.</strong></p>`,
 s3_title:'3. Almacenamiento de datos',
-s3:`<ul><li><strong>En tu dispositivo:</strong> la app funciona completamente sin conexión y sin cuenta. Tu información de edad (sección 1c) se guarda solo en tu dispositivo y nosotros no la recibimos. Tus ajustes de notificaciones y de bloqueo, y los conteos de peticiones e intentos fallidos de la IA, también se guardan en tu dispositivo; de ellos solo recibimos eventos de uso, a través de Firebase Analytics (sección 1b).</li>
+s3:`<ul><li><strong>En tu dispositivo:</strong> puedes usar la app sin conexión y sin cuenta, excepto en las funciones que las necesitan. Tu información de edad (sección 1c) se guarda solo en tu dispositivo y nosotros no la recibimos. Tus ajustes de notificaciones y de bloqueo, y los conteos de peticiones e intentos fallidos de la IA, también se guardan en tu dispositivo; de ellos solo recibimos eventos de uso, a través de Firebase Analytics (sección 1b).</li>
 <li><strong>En la nube</strong> (Google Cloud Firestore): solo si creas una cuenta e inicias sesión, en un espacio privado vinculado a tu cuenta. Cuando eliminas una transacción o una categoría que creaste, guardamos una marca de borrado en tu espacio en la nube durante unos 180 días, o hasta que la app vuelva a sincronizar si eso ocurre después (solo su identificador, si era una transacción o una categoría, y la fecha en que se eliminó, nada de su contenido) para que tus otros dispositivos también la eliminen.</li></ul>
 <p>Solo tú puedes leer y modificar tus datos en la nube. Las reglas de seguridad bloquean a cualquier otra persona, y los controles de seguridad de Google bloquean versiones falsas o modificadas de la app.</p>`,
 s4_title:'4. Compartición de datos con terceros',
@@ -358,7 +358,7 @@ s9:`
 <ul><li><strong>Categorías de datos (CCPA):</strong> Identificadores (correo electrónico, ID de cuenta); información financiera sensible (transacciones, cuentas); datos de uso (Analytics, sin montos); diagnósticos (Crashlytics); datos de publicidad (AdMob, planes con anuncios).</li>
 <li><strong>Derechos:</strong> Saber · Eliminar · Corregir · Oponerse a la venta o al intercambio · Limitar uso de información sensible · No discriminación.</li>
 <li>Para ejercerlos: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. Respondemos en 45 días (con posible prórroga de 45 días más).</li>
-<li><strong>Otros estados (Virginia, Colorado, Texas, Utah, Oregón…):</strong> Respetamos los derechos equivalentes de todas las leyes estatales vigentes en 2026.</li>
+<li><strong>Otros estados (Virginia, Colorado, Texas, Utah, Oregón…):</strong> Respetamos los derechos equivalentes de todas las leyes estatales vigentes.</li>
 <li><strong>Menores de edad.</strong> Desde enero de 2027 (Digital Age Assurance Act, AB 1043), Google Play informa a las apps el rango de edad de los usuarios en California. Según la App Store Accountability Act (SB 2420), verifica la edad de los usuarios elegibles en Texas e informa a las apps su rango de edad y si su madre, padre o tutor aprobó los cambios importantes. Solo lo usamos como dice la sección 10 y nunca lo compartimos. Las personas que Google Play identifica como menores no ven anuncios, así que no vendemos ni compartimos su información personal.</li></ul>
 
 <h3><span class="rtag">Brasil</span> LGPD</h3>
@@ -407,7 +407,7 @@ s11:`<ul><li><strong>Datos locales:</strong> Se eliminan al desinstalar la app.<
 <li><strong>Información de edad:</strong> solo en tu dispositivo; se borra al cerrar sesión, al eliminar tu cuenta o al desinstalar la app.</li>
 <li><strong>Marcas de borrado:</strong> unos 180 días, o hasta que la app vuelva a sincronizar si eso ocurre después (sección 3).</li>
 <li><strong>Peticiones a la IA:</strong> lo enviado a Gemini lo conserva Google según sus términos (sección 5).</li></ul>
-<div class="box-amber"><strong>Importante:</strong> Si desinstalar la app sin eliminar tu cuenta, tus datos financieros permanecen en la nube. Solicita su eliminación a <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>`,
+<div class="box-amber"><strong>Importante:</strong> Si desinstalas la app sin eliminar tu cuenta, tus datos financieros permanecen en la nube. Solicita su eliminación a <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>.</div>`,
 s12_title:'12. Transferencias internacionales de datos',
 s12:`<ul><li><span class="rtag">UE/EEE</span> Transferencias a Google (EE.UU.) bajo Cláusulas Contractuales Tipo (SCCs, Art. 46 RGPD).</li>
 <li><span class="rtag">Reino Unido</span> Adenda del Reino Unido a las SCC.</li>
@@ -499,7 +499,7 @@ s2:`<ul><li>Display and sync your financial data.</li>
 <li>Comply with legal obligations.</li></ul>
 <p><strong>We do not use your financial data for advertising, commercial profiling, or to train our own AI models.</strong></p>`,
 s3_title:'3. Data storage',
-s3:`<ul><li><strong>On your device:</strong> the app works fully offline and without an account. Your age information (section 1c) is kept only on your device, and we do not receive it. Your notification and app-lock settings, and the counts of AI requests and failed attempts, are also kept on your device; we only receive usage events about them, through Firebase Analytics (section 1b).</li>
+s3:`<ul><li><strong>On your device:</strong> you can use the app offline and without an account, except for the features that need them. Your age information (section 1c) is kept only on your device, and we do not receive it. Your notification and app-lock settings, and the counts of AI requests and failed attempts, are also kept on your device; we only receive usage events about them, through Firebase Analytics (section 1b).</li>
 <li><strong>In the cloud</strong> (Google Cloud Firestore): only if you create an account and sign in, in a private space linked to your account. When you delete a transaction or a category you created, we keep a deletion marker in your cloud space for approximately 180 days, or until the app next syncs if that is later — only its identifier, whether it was a transaction or a category, and the date it was deleted, nothing of its content — so your other devices delete it too.</li></ul>
 <p>Only you can read and change your cloud data. Security rules block everyone else, and Google's security checks block fake or modified versions of the app.</p>`,
 s4_title:'4. Sharing data with third parties',
@@ -561,7 +561,7 @@ s9:`
 <ul><li><strong>Categories of PI collected (CCPA):</strong> Identifiers (email, account ID); sensitive financial information (transactions, accounts); usage data (Analytics, no amounts); diagnostics (Crashlytics); advertising data (AdMob, plans with ads).</li>
 <li><strong>Rights:</strong> Know · Delete · Correct · Opt-out of sale/sharing · Limit use of sensitive PI · Non-discrimination.</li>
 <li>Contact: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. We respond within 45 days (extendable by 45 more).</li>
-<li><strong>Other states (Virginia, Colorado, Texas, Utah, Oregon…):</strong> We honour equivalent rights under all comprehensive state privacy laws in force in 2026.</li>
+<li><strong>Other states (Virginia, Colorado, Texas, Utah, Oregon…):</strong> We honour equivalent rights under all comprehensive state privacy laws in force.</li>
 <li><strong>Minors.</strong> From January 2027 (Digital Age Assurance Act, AB 1043), Google Play tells apps the age range of users in California. Under the App Store Accountability Act (SB 2420), it verifies the age of eligible users in Texas and tells apps their age range and whether a parent has approved significant changes. We use this only as described in section 10 and never share it. Users that Google Play identifies as minors see no ads, so we do not sell or share their personal information.</li></ul>
 
 <h3><span class="rtag">Brazil</span> LGPD</h3>
@@ -684,7 +684,7 @@ s2:`<ul><li>Afficher et synchroniser vos données financières.</li>
 <li>Respecter nos obligations légales.</li></ul>
 <p><strong>Nous n'utilisons pas vos données financières à des fins publicitaires ou de profilage commercial, ni pour entraîner nos propres modèles d'IA.</strong></p>`,
 s3_title:'3. Stockage des données',
-s3:`<ul><li><strong>Sur votre appareil :</strong> l'application fonctionne entièrement hors ligne et sans compte. Vos informations d’âge (section 1c) sont conservées uniquement sur votre appareil, et nous ne les recevons pas. Vos réglages de notifications et de verrouillage de l’application, ainsi que le nombre de requêtes et de tentatives échouées de l’IA, sont aussi conservés sur votre appareil ; à leur sujet, nous recevons uniquement des événements d’utilisation, via Firebase Analytics (section 1b).</li>
+s3:`<ul><li><strong>Sur votre appareil :</strong> vous pouvez utiliser l'application hors ligne et sans compte, sauf pour les fonctionnalités qui nécessitent une connexion ou un compte. Vos informations d’âge (section 1c) sont conservées uniquement sur votre appareil, et nous ne les recevons pas. Vos réglages de notifications et de verrouillage de l’application, ainsi que le nombre de requêtes et de tentatives échouées de l’IA, sont aussi conservés sur votre appareil ; à leur sujet, nous recevons uniquement des événements d’utilisation, via Firebase Analytics (section 1b).</li>
 <li><strong>Dans le cloud</strong> (Google Cloud Firestore) : uniquement si vous créez un compte et vous connectez, dans un espace privé lié à votre compte. Lorsque vous supprimez une transaction ou une catégorie que vous avez créée, nous conservons un marqueur de suppression dans votre espace dans le cloud pendant environ 180 jours, ou jusqu’à la prochaine synchronisation de l’application si elle a lieu plus tard (uniquement son identifiant, s’il s’agissait d’une transaction ou d’une catégorie, et la date de suppression, rien de son contenu), afin que vos autres appareils la suppriment aussi.</li></ul>
 <p>Vous seul pouvez lire et modifier vos données dans le cloud. Des règles de sécurité bloquent toute autre personne, et les contrôles de sécurité de Google bloquent les versions falsifiées ou modifiées de l'application.</p>`,
 s4_title:'4. Partage avec des tiers',
@@ -746,7 +746,7 @@ s9:`
 <ul><li><strong>Catégories d'informations personnelles collectées (CCPA) :</strong> identifiants (e-mail, identifiant de compte) ; informations financières sensibles (transactions, comptes) ; données d'utilisation (Analytics, sans montants) ; diagnostics (Crashlytics) ; données publicitaires (AdMob, offres avec publicités).</li>
 <li><strong>Droits :</strong> savoir · supprimer · rectifier · refuser la vente/le partage · limiter l'utilisation des informations sensibles · non-discrimination.</li>
 <li>Contact : <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. Nous répondons sous 45 jours (prolongeables de 45 jours).</li>
-<li><strong>Autres États (Virginie, Colorado, Texas, Utah, Oregon…) :</strong> nous respectons les droits équivalents prévus par toutes les lois étatiques sur la vie privée en vigueur en 2026.</li>
+<li><strong>Autres États (Virginie, Colorado, Texas, Utah, Oregon…) :</strong> nous respectons les droits équivalents prévus par toutes les lois étatiques sur la vie privée en vigueur.</li>
 <li><strong>Mineurs.</strong> À partir de janvier 2027 (Digital Age Assurance Act, AB 1043), Google Play communique aux applications la tranche d’âge des utilisateurs en Californie. En vertu de l’App Store Accountability Act (SB 2420), il vérifie l’âge des utilisateurs concernés au Texas et indique aux applications leur tranche d’âge et si un parent a approuvé les changements importants. Nous utilisons ces informations uniquement comme décrit à la section 10 et ne les partageons jamais. Les utilisateurs que Google Play identifie comme mineurs ne voient aucune publicité ; nous ne vendons ni ne partageons donc leurs informations personnelles.</li></ul>
 
 <h3><span class="rtag">Brésil</span> LGPD</h3>
@@ -869,7 +869,7 @@ s2:`<ul><li>Ihre Finanzdaten anzeigen und synchronisieren.</li>
 <li>Gesetzliche Pflichten erfüllen.</li></ul>
 <p><strong>Wir verwenden Ihre Finanzdaten nicht für Werbung, kommerzielles Profiling oder das Training eigener KI-Modelle.</strong></p>`,
 s3_title:'3. Datenspeicherung',
-s3:`<ul><li><strong>Auf Ihrem Gerät:</strong> Die App funktioniert vollständig offline und ohne Konto. Ihre Altersinformationen (Abschnitt 1c) werden nur auf Ihrem Gerät gespeichert, und wir erhalten sie nicht. Ihre Einstellungen für Benachrichtigungen und App-Sperre sowie die Anzahl der KI-Anfragen und Fehlversuche werden ebenfalls auf Ihrem Gerät gespeichert; wir erhalten dazu nur Nutzungsereignisse über Firebase Analytics (Abschnitt 1b).</li>
+s3:`<ul><li><strong>Auf Ihrem Gerät:</strong> Sie können die App offline und ohne Konto nutzen, außer bei Funktionen, die eine Verbindung oder ein Konto erfordern. Ihre Altersinformationen (Abschnitt 1c) werden nur auf Ihrem Gerät gespeichert, und wir erhalten sie nicht. Ihre Einstellungen für Benachrichtigungen und App-Sperre sowie die Anzahl der KI-Anfragen und Fehlversuche werden ebenfalls auf Ihrem Gerät gespeichert; wir erhalten dazu nur Nutzungsereignisse über Firebase Analytics (Abschnitt 1b).</li>
 <li><strong>In der Cloud</strong> (Google Cloud Firestore): nur wenn Sie ein Konto erstellen und sich anmelden, in einem privaten Bereich, der mit Ihrem Konto verknüpft ist. Wenn Sie eine Transaktion oder eine von Ihnen erstellte Kategorie löschen, bewahren wir in Ihrem Cloud-Bereich etwa 180 Tage lang eine Löschmarkierung auf, oder bis zur nächsten Synchronisierung der App, falls diese später erfolgt (nur die Kennung, ob es eine Transaktion oder eine Kategorie war, und das Löschdatum, nichts vom Inhalt), damit auch Ihre anderen Geräte sie löschen.</li></ul>
 <p>Nur Sie können Ihre Cloud-Daten lesen und ändern. Sicherheitsregeln sperren alle anderen aus, und die Sicherheitsprüfungen von Google blockieren gefälschte oder veränderte Versionen der App.</p>`,
 s4_title:'4. Weitergabe an Dritte',
@@ -931,7 +931,7 @@ s9:`
 <ul><li><strong>Kategorien erhobener personenbezogener Daten (CCPA):</strong> Kennungen (E-Mail, Konto-ID); sensible Finanzinformationen (Transaktionen, Konten); Nutzungsdaten (Analytics, ohne Beträge); Diagnosedaten (Crashlytics); Werbedaten (AdMob, Tarife mit Werbung).</li>
 <li><strong>Rechte:</strong> Auskunft · Löschung · Berichtigung · Widerspruch gegen Verkauf/Weitergabe · Einschränkung der Nutzung sensibler Daten · Nichtdiskriminierung.</li>
 <li>Kontakt: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. Wir antworten innerhalb von 45 Tagen (verlängerbar um weitere 45).</li>
-<li><strong>Andere Bundesstaaten (Virginia, Colorado, Texas, Utah, Oregon …):</strong> Wir gewähren gleichwertige Rechte nach allen 2026 geltenden umfassenden Datenschutzgesetzen der Bundesstaaten.</li>
+<li><strong>Andere Bundesstaaten (Virginia, Colorado, Texas, Utah, Oregon …):</strong> Wir gewähren gleichwertige Rechte nach allen geltenden umfassenden Datenschutzgesetzen der Bundesstaaten.</li>
 <li><strong>Minderjährige.</strong> Ab Januar 2027 (Digital Age Assurance Act, AB 1043) teilt Google Play Apps die Altersgruppe der Nutzer in Kalifornien mit. Nach dem App Store Accountability Act (SB 2420) überprüft es das Alter der betroffenen Nutzer in Texas und teilt Apps deren Altersgruppe mit und ob ein Elternteil wesentliche Änderungen genehmigt hat. Wir verwenden dies nur wie in Abschnitt 10 beschrieben und geben es niemals weiter. Nutzer, die Google Play als minderjährig einstuft, sehen keine Werbung; wir verkaufen oder teilen ihre personenbezogenen Daten daher nicht.</li></ul>
 
 <h3><span class="rtag">Brasilien</span> LGPD</h3>
@@ -1054,7 +1054,7 @@ s2:`<ul><li>Exibir e sincronizar seus dados financeiros.</li>
 <li>Cumprir obrigações legais.</li></ul>
 <p><strong>Não usamos seus dados financeiros para publicidade, perfilamento comercial nem para treinar nossos próprios modelos de IA.</strong></p>`,
 s3_title:'3. Armazenamento de dados',
-s3:`<ul><li><strong>No seu dispositivo:</strong> o app funciona totalmente offline e sem conta. Suas informações de idade (seção 1c) ficam somente no seu dispositivo, e nós não as recebemos. Suas configurações de notificações e de bloqueio do app, e as contagens de solicitações e tentativas malsucedidas de IA, também ficam no seu dispositivo; sobre elas, só recebemos eventos de uso, por meio do Firebase Analytics (seção 1b).</li>
+s3:`<ul><li><strong>No seu dispositivo:</strong> você pode usar o app offline e sem conta, exceto nos recursos que precisam de conexão ou de conta. Suas informações de idade (seção 1c) ficam somente no seu dispositivo, e nós não as recebemos. Suas configurações de notificações e de bloqueio do app, e as contagens de solicitações e tentativas malsucedidas de IA, também ficam no seu dispositivo; sobre elas, só recebemos eventos de uso, por meio do Firebase Analytics (seção 1b).</li>
 <li><strong>Na nuvem</strong> (Google Cloud Firestore): somente se você criar uma conta e fizer login, em um espaço privado vinculado à sua conta. Quando você exclui uma transação ou uma categoria que criou, mantemos uma marca de exclusão no seu espaço na nuvem por aproximadamente 180 dias, ou até a próxima sincronização do app, se ela ocorrer depois (apenas o identificador, se era uma transação ou uma categoria e a data da exclusão, nada do conteúdo), para que seus outros dispositivos também a excluam.</li></ul>
 <p>Somente você pode ler e alterar seus dados na nuvem. Regras de segurança bloqueiam qualquer outra pessoa, e as verificações de segurança do Google bloqueiam versões falsas ou modificadas do app.</p>`,
 s4_title:'4. Compartilhamento com terceiros',
@@ -1116,7 +1116,7 @@ s9:`
 <ul><li><strong>Categorias de informações pessoais coletadas (CCPA):</strong> identificadores (e-mail, ID da conta); informações financeiras sensíveis (transações, contas); dados de uso (Analytics, sem valores); diagnósticos (Crashlytics); dados de publicidade (AdMob, planos com anúncios).</li>
 <li><strong>Direitos:</strong> saber · excluir · corrigir · recusar venda/compartilhamento · limitar o uso de informações sensíveis · não discriminação.</li>
 <li>Contato: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. Respondemos em até 45 dias (prorrogáveis por mais 45).</li>
-<li><strong>Outros estados (Virgínia, Colorado, Texas, Utah, Oregon…):</strong> respeitamos os direitos equivalentes previstos em todas as leis estaduais abrangentes de privacidade em vigor em 2026.</li>
+<li><strong>Outros estados (Virgínia, Colorado, Texas, Utah, Oregon…):</strong> respeitamos os direitos equivalentes previstos em todas as leis estaduais abrangentes de privacidade em vigor.</li>
 <li><strong>Menores de idade.</strong> A partir de janeiro de 2027 (Digital Age Assurance Act, AB 1043), o Google Play informa aos apps a faixa etária dos usuários na Califórnia. Nos termos da App Store Accountability Act (SB 2420), ele verifica a idade dos usuários elegíveis no Texas e informa aos apps a faixa etária e se a mãe, o pai ou o responsável aprovou mudanças significativas. Usamos isso somente como descrito na seção 10 e nunca o compartilhamos. Os usuários que o Google Play identifica como menores de idade não veem anúncios, portanto não vendemos nem compartilhamos suas informações pessoais.</li></ul>
 
 <h3><span class="rtag">Brasil</span> LGPD</h3>
@@ -1239,7 +1239,7 @@ s2:`<ul><li>आपका वित्तीय डेटा दिखाना �
 <li>कानूनी दायित्वों का पालन करना।</li></ul>
 <p><strong>हम आपके वित्तीय डेटा का उपयोग विज्ञापन, व्यावसायिक प्रोफाइलिंग या अपने AI मॉडल को प्रशिक्षित करने के लिए नहीं करते।</strong></p>`,
 s3_title:'3. डेटा संग्रहण',
-s3:`<ul><li><strong>आपके डिवाइस पर:</strong> ऐप पूरी तरह ऑफ़लाइन और बिना खाते के काम करता है। आपकी उम्र की जानकारी (सेक्शन 1ग) सिर्फ़ आपके डिवाइस पर रखी जाती है, और वह हमें नहीं मिलती। आपकी सूचनाओं और ऐप लॉक की सेटिंग, और एआई के अनुरोधों और असफल कोशिशों की गिनती भी आपके डिवाइस पर रखी जाती है; इनके बारे में हमें Firebase Analytics के ज़रिए सिर्फ़ उपयोग इवेंट मिलते हैं (सेक्शन 1ख)।</li>
+s3:`<ul><li><strong>आपके डिवाइस पर:</strong> आप ऐप को ऑफ़लाइन और बिना खाते के इस्तेमाल कर सकते हैं, सिवाय उन सुविधाओं के जिनके लिए इंटरनेट या खाता ज़रूरी है। आपकी उम्र की जानकारी (सेक्शन 1ग) सिर्फ़ आपके डिवाइस पर रखी जाती है, और वह हमें नहीं मिलती। आपकी सूचनाओं और ऐप लॉक की सेटिंग, और एआई के अनुरोधों और असफल कोशिशों की गिनती भी आपके डिवाइस पर रखी जाती है; इनके बारे में हमें Firebase Analytics के ज़रिए सिर्फ़ उपयोग इवेंट मिलते हैं (सेक्शन 1ख)।</li>
 <li><strong>क्लाउड में</strong> (Google Cloud Firestore): केवल तभी जब आप खाता बनाकर साइन इन करते हैं, आपके खाते से जुड़े एक निजी स्पेस में। जब आप कोई लेन-देन या अपनी बनाई हुई कोई श्रेणी हटाते हैं, तो हम आपके क्लाउड स्पेस में लगभग 180 दिनों तक, या अगर ऐप उसके बाद सिंक होता है तो अगले सिंक तक, हटाने का एक मार्कर रखते हैं (सिर्फ़ उसका पहचानकर्ता, वह लेन-देन था या श्रेणी, और हटाने की तारीख; उसकी सामग्री में से कुछ नहीं), ताकि आपके दूसरे डिवाइस भी उसे हटा दें।</li></ul>
 <p>केवल आप ही अपना क्लाउड डेटा पढ़ और बदल सकते हैं। सुरक्षा नियम बाकी सभी को रोकते हैं, और Google की सुरक्षा जांच ऐप के नकली या बदले हुए संस्करणों को रोकती है।</p>`,
 s4_title:'4. तृतीय पक्षों के साथ साझाकरण',
@@ -1301,7 +1301,7 @@ s9:`
 <ul><li><strong>एकत्र की गई व्यक्तिगत जानकारी की श्रेणियां (CCPA):</strong> पहचानकर्ता (ईमेल, खाता ID); संवेदनशील वित्तीय जानकारी (लेन-देन, खाते); उपयोग डेटा (Analytics, बिना राशियों के); डायग्नोस्टिक्स (Crashlytics); विज्ञापन डेटा (AdMob, विज्ञापन वाले प्लान)।</li>
 <li><strong>अधिकार:</strong> जानना · हटाना · सुधारना · बिक्री/साझाकरण से इनकार · संवेदनशील जानकारी के उपयोग को सीमित करना · भेदभाव न होना।</li>
 <li>संपर्क: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>। हम 45 दिनों में जवाब देते हैं (45 दिन और बढ़ाए जा सकते हैं)।</li>
-<li><strong>अन्य राज्य (वर्जीनिया, कोलोराडो, टेक्सास, यूटा, ओरेगन…):</strong> हम 2026 में लागू सभी व्यापक राज्य गोपनीयता कानूनों के तहत समान अधिकारों का सम्मान करते हैं।</li>
+<li><strong>अन्य राज्य (वर्जीनिया, कोलोराडो, टेक्सास, यूटा, ओरेगन…):</strong> हम सभी लागू व्यापक राज्य गोपनीयता कानूनों के तहत समान अधिकारों का सम्मान करते हैं।</li>
 <li><strong>नाबालिग।</strong> जनवरी 2027 से (Digital Age Assurance Act, AB 1043) Google Play कैलिफ़ोर्निया के उपयोगकर्ताओं का आयु वर्ग ऐप्स को बताता है। App Store Accountability Act (SB 2420) के तहत, वह टेक्सास में पात्र उपयोगकर्ताओं की उम्र की पुष्टि करता है और ऐप्स को उनका आयु वर्ग और यह बताता है कि माता-पिता ने महत्वपूर्ण बदलावों को मंज़ूरी दी है या नहीं। हम इसका उपयोग सिर्फ़ सेक्शन 10 में बताए गए तरीके से करते हैं और इसे कभी साझा नहीं करते। जिन उपयोगकर्ताओं को Google Play नाबालिग बताता है, उन्हें कोई विज्ञापन नहीं दिखता, इसलिए हम उनकी व्यक्तिगत जानकारी न बेचते हैं और न साझा करते हैं।</li></ul>
 
 <h3><span class="rtag">ब्राज़ील</span> LGPD</h3>
@@ -1424,7 +1424,7 @@ s2:`<ul><li>財務データの表示と同期。</li>
 <li>法的義務の遵守。</li></ul>
 <p><strong>財務データを広告や商業目的のプロファイリング、当社独自のAIモデルの学習に使用することはありません。</strong></p>`,
 s3_title:'3. データの保存',
-s3:`<ul><li><strong>端末内：</strong>アプリはオフラインでもアカウントなしでも、すべての機能を利用できます。年齢情報（セクション1c）は端末内にのみ保存され、当社が受け取ることはありません。通知とアプリのロックの設定、およびAIのリクエスト数と失敗した試行の回数も端末内に保存されます。これらについて当社が受け取るのは、Firebase Analyticsを通じた利用イベントのみです（セクション1b）。</li>
+s3:`<ul><li><strong>端末内：</strong>アプリはオフラインでもアカウントなしでも利用できます。ただし、インターネット接続やアカウントが必要な機能を除きます。年齢情報（セクション1c）は端末内にのみ保存され、当社が受け取ることはありません。通知とアプリのロックの設定、およびAIのリクエスト数と失敗した試行の回数も端末内に保存されます。これらについて当社が受け取るのは、Firebase Analyticsを通じた利用イベントのみです（セクション1b）。</li>
 <li><strong>クラウド</strong>（Google Cloud Firestore）：アカウントを作成してサインインした場合のみ、アカウントに紐づくお客様専用のスペースに保存されます。取引またはお客様が作成したカテゴリを削除すると、他の端末でも削除されるように、クラウド上のお客様のスペースに削除マーカーを約180日間、またはその後にアプリが次に同期するまで保存します（識別子、取引とカテゴリのどちらであったか、削除日のみで、内容は一切含みません）。</li></ul>
 <p>クラウド上のデータを閲覧・変更できるのはお客様だけです。セキュリティルールが他者のアクセスを防ぎ、Googleのセキュリティチェックが偽造・改変されたアプリをブロックします。</p>`,
 s4_title:'4. 第三者へのデータ共有',
@@ -1486,7 +1486,7 @@ s9:`
 <ul><li><strong>収集する個人情報のカテゴリ（CCPA）：</strong>識別子（メールアドレス、アカウントID）、機微な財務情報（取引、口座）、利用データ（Analytics、金額は含まない）、診断データ（Crashlytics）、広告データ（AdMob、広告を含むプラン）。</li>
 <li><strong>権利：</strong>知る権利・削除・訂正・販売/共有のオプトアウト・機微な情報の利用制限・差別の禁止。</li>
 <li>連絡先：<a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>。45日以内に回答します（さらに45日延長される場合があります）。</li>
-<li><strong>その他の州（バージニア、コロラド、テキサス、ユタ、オレゴンなど）：</strong>2026年に施行されているすべての包括的な州プライバシー法に基づく同等の権利を尊重します。</li>
+<li><strong>その他の州（バージニア、コロラド、テキサス、ユタ、オレゴンなど）：</strong>施行されているすべての包括的な州プライバシー法に基づく同等の権利を尊重します。</li>
 <li><strong>未成年者。</strong>2027年1月から（Digital Age Assurance Act、AB 1043）、Google Playはカリフォルニア州の利用者の年齢層をアプリに伝えます。App Store Accountability Act（SB 2420）に基づき、Google Playはテキサス州の対象となる利用者の年齢を確認し、その年齢層と、重要な変更を保護者が承認したかどうかをアプリに伝えます。当社はこの情報をセクション10に記載のとおりにのみ使用し、共有することは決してありません。Google Playが未成年と判定した利用者には広告が表示されないため、当社がその個人情報を販売または共有することはありません。</li></ul>
 
 <h3><span class="rtag">ブラジル</span> LGPD</h3>
@@ -1609,7 +1609,7 @@ s2:`<ul><li>재무 데이터 표시 및 동기화.</li>
 <li>법적 의무 준수.</li></ul>
 <p><strong>재무 데이터를 광고, 상업적 프로파일링 또는 당사 자체 AI 모델 학습에 사용하지 않습니다.</strong></p>`,
 s3_title:'3. 데이터 저장',
-s3:`<ul><li><strong>기기 내:</strong> 앱은 오프라인에서도, 계정 없이도 모든 기능을 사용할 수 있습니다. 귀하의 연령 정보(섹션 1다)는 기기에만 보관되며 당사는 이를 받지 않습니다. 알림 및 앱 잠금 설정과 AI 요청 및 실패한 시도의 횟수도 기기에 보관됩니다. 이에 관해 당사는 Firebase Analytics를 통해 사용 이벤트만 받습니다(섹션 1나).</li>
+s3:`<ul><li><strong>기기 내:</strong> 인터넷 연결이나 계정이 필요한 기능을 제외하고, 앱은 오프라인에서도, 계정 없이도 사용할 수 있습니다. 귀하의 연령 정보(섹션 1다)는 기기에만 보관되며 당사는 이를 받지 않습니다. 알림 및 앱 잠금 설정과 AI 요청 및 실패한 시도의 횟수도 기기에 보관됩니다. 이에 관해 당사는 Firebase Analytics를 통해 사용 이벤트만 받습니다(섹션 1나).</li>
 <li><strong>클라우드</strong>(Google Cloud Firestore): 계정을 만들고 로그인한 경우에만, 계정에 연결된 개인 공간에 저장됩니다. 거래 또는 귀하가 만든 카테고리를 삭제하면, 다른 기기에서도 삭제되도록 클라우드의 개인 공간에 삭제 표시를 약 180일 동안, 또는 그 이후에 앱이 다음으로 동기화될 때까지 보관합니다(식별자, 거래인지 카테고리인지 여부, 삭제 날짜만 보관하며 내용은 전혀 보관하지 않음).</li></ul>
 <p>클라우드 데이터를 읽고 변경할 수 있는 사람은 본인뿐입니다. 보안 규칙이 다른 사람의 접근을 차단하고, Google 보안 검사가 위조되거나 변조된 앱을 차단합니다.</p>`,
 s4_title:'4. 제3자와의 데이터 공유',
@@ -1671,7 +1671,7 @@ s9:`
 <ul><li><strong>수집하는 개인정보 범주(CCPA):</strong> 식별자(이메일, 계정 ID), 민감한 재무 정보(거래, 계정), 사용 데이터(Analytics, 금액 미포함), 진단 데이터(Crashlytics), 광고 데이터(AdMob, 광고가 있는 요금제).</li>
 <li><strong>권리:</strong> 알 권리 · 삭제 · 정정 · 판매/공유 거부 · 민감한 정보의 사용 제한 · 차별 금지.</li>
 <li>연락처: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. 45일 이내에 답변드립니다(45일 추가 연장 가능).</li>
-<li><strong>기타 주(버지니아, 콜로라도, 텍사스, 유타, 오리건 등):</strong> 2026년 시행 중인 모든 포괄적 주 개인정보 보호법에 따른 동등한 권리를 보장합니다.</li>
+<li><strong>기타 주(버지니아, 콜로라도, 텍사스, 유타, 오리건 등):</strong> 시행 중인 모든 포괄적 주 개인정보 보호법에 따른 동등한 권리를 보장합니다.</li>
 <li><strong>미성년자.</strong> 2027년 1월부터(Digital Age Assurance Act, AB 1043) Google Play는 캘리포니아 사용자의 연령대를 앱에 알려 줍니다. App Store Accountability Act(SB 2420)에 따라 Google Play는 텍사스의 해당 사용자의 연령을 확인하고, 연령대와 중요한 변경 사항을 부모가 승인했는지 여부를 앱에 알려 줍니다. 당사는 이를 섹션 10에 설명된 대로만 사용하며 절대 공유하지 않습니다. Google Play가 미성년자로 식별한 사용자에게는 광고가 표시되지 않으므로, 당사는 해당 사용자의 개인정보를 판매하거나 공유하지 않습니다.</li></ul>
 
 <h3><span class="rtag">브라질</span> LGPD</h3>
@@ -1794,7 +1794,7 @@ s2:`<ul><li>عرض بياناتك المالية ومزامنتها.</li>
 <li>الامتثال للالتزامات القانونية.</li></ul>
 <p><strong>لا نستخدم بياناتك المالية للإعلانات أو التنميط التجاري أو لتدريب نماذج الذكاء الاصطناعي الخاصة بنا.</strong></p>`,
 s3_title:'3. تخزين البيانات',
-s3:`<ul><li><strong>على جهازك:</strong> يعمل التطبيق بالكامل دون اتصال بالإنترنت ودون حساب. تُحفظ معلومات عمرك (القسم 1ج) على جهازك فقط، ولا نتلقاها. وتُحفظ أيضاً على جهازك إعدادات الإشعارات وقفل التطبيق، وأعداد طلبات الذكاء الاصطناعي ومحاولاته الفاشلة؛ ولا نتلقى بشأنها سوى أحداث الاستخدام، عبر Firebase Analytics (القسم 1ب).</li>
+s3:`<ul><li><strong>على جهازك:</strong> يمكنك استخدام التطبيق دون اتصال بالإنترنت ودون حساب، باستثناء الميزات التي تحتاج إلى اتصال أو حساب. تُحفظ معلومات عمرك (القسم 1ج) على جهازك فقط، ولا نتلقاها. وتُحفظ أيضاً على جهازك إعدادات الإشعارات وقفل التطبيق، وأعداد طلبات الذكاء الاصطناعي ومحاولاته الفاشلة؛ ولا نتلقى بشأنها سوى أحداث الاستخدام، عبر Firebase Analytics (القسم 1ب).</li>
 <li><strong>في السحابة</strong> (Google Cloud Firestore): فقط إذا أنشأت حساباً وسجّلت الدخول، في مساحة خاصة مرتبطة بحسابك. عندما تحذف معاملة أو فئة أنشأتها، نحتفظ بعلامة حذف في مساحتك على السحابة لمدة 180 يوماً تقريباً، أو إلى أن يُزامن التطبيق في المرة التالية إذا حدث ذلك بعدها (معرّفها فقط، وما إذا كانت معاملة أو فئة، وتاريخ حذفها، ولا شيء من محتواها)، لكي تحذفها أجهزتك الأخرى أيضاً.</li></ul>
 <p>أنت وحدك من يمكنه قراءة بياناتك السحابية وتعديلها. تمنع قواعد الأمان أي شخص آخر، وتمنع فحوصات الأمان من Google النسخ المزيفة أو المعدّلة من التطبيق.</p>`,
 s4_title:'4. مشاركة البيانات مع أطراف ثالثة',
@@ -1856,7 +1856,7 @@ s9:`
 <ul><li><strong>فئات المعلومات الشخصية التي نجمعها (CCPA):</strong> المعرّفات (البريد الإلكتروني، معرّف الحساب)؛ المعلومات المالية الحساسة (المعاملات، الحسابات)؛ بيانات الاستخدام (Analytics، دون مبالغ)؛ بيانات التشخيص (Crashlytics)؛ بيانات الإعلانات (AdMob، الخطط التي تتضمن إعلانات).</li>
 <li><strong>الحقوق:</strong> المعرفة · الحذف · التصحيح · رفض البيع/المشاركة · تقييد استخدام المعلومات الحساسة · عدم التمييز.</li>
 <li>التواصل: <a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>. نرد خلال 45 يوماً (قابلة للتمديد 45 يوماً أخرى).</li>
-<li><strong>ولايات أخرى (فرجينيا، كولورادو، تكساس، يوتا، أوريغون…):</strong> نحترم الحقوق المماثلة بموجب جميع قوانين الخصوصية الشاملة للولايات السارية في 2026.</li>
+<li><strong>ولايات أخرى (فرجينيا، كولورادو، تكساس، يوتا، أوريغون…):</strong> نحترم الحقوق المماثلة بموجب جميع قوانين الخصوصية الشاملة للولايات السارية.</li>
 <li><strong>القاصرون.</strong> اعتباراً من يناير 2027 (Digital Age Assurance Act، AB 1043)، يخبر Google Play التطبيقات بالفئة العمرية للمستخدمين في كاليفورنيا. وبموجب App Store Accountability Act (SB 2420)، يتحقق من عمر المستخدمين المشمولين في تكساس، ويخبر التطبيقات بفئتهم العمرية وبما إذا كان أحد الوالدين قد وافق على التغييرات الجوهرية. ولا نستخدم ذلك إلا كما هو موضح في القسم 10، ولا نشاركه أبداً. ولا يرى المستخدمون الذين يحدد Google Play أنهم قاصرون أي إعلانات، ولذلك لا نبيع معلوماتهم الشخصية ولا نشاركها.</li></ul>
 
 <h3><span class="rtag">البرازيل</span> LGPD</h3>
@@ -1997,7 +1997,7 @@ s2:`<ul><li>显示和同步您的财务数据。</li>
 <li>履行法律义务。</li></ul>
 <p><strong>我们不会将您的财务数据用于广告或商业画像，也不会用来训练我们自己的 AI 模型。</strong></p>`,
 s3_title:'3. 数据存储',
-s3:`<ul><li><strong>在您的设备上：</strong>无需联网、无需账号即可使用全部功能。您的年龄信息（第 1c 节）仅保存在您的设备上，我们不会收到。您的通知和应用锁设置，以及 AI 请求次数和失败尝试次数，也保存在您的设备上；对此，我们只会通过 Firebase Analytics 收到使用事件（第 1b 节）。</li>
+s3:`<ul><li><strong>在您的设备上：</strong>您可以在不联网、没有账号的情况下使用本应用，但需要联网或账号的功能除外。您的年龄信息（第 1c 节）仅保存在您的设备上，我们不会收到。您的通知和应用锁设置，以及 AI 请求次数和失败尝试次数，也保存在您的设备上；对此，我们只会通过 Firebase Analytics 收到使用事件（第 1b 节）。</li>
 <li><strong>云端</strong>（Google Cloud Firestore）：仅在您创建并登录账号时，保存在与您账号关联的私人空间中。当您删除一笔交易或您创建的类别时，我们会在您的云端空间中保留一个删除标记约 180 天，或保留到本应用下次同步时（如果同步时间更晚）（仅包含其标识符、它是交易还是类别，以及删除日期，不包含任何内容），以便您的其他设备也将其删除。</li></ul>
 <p>只有您本人可以读取和修改您的云端数据。安全规则会阻止其他任何人访问，Google 的安全检查会阻止伪造或被篡改的应用版本。</p>`,
 s4_title:'4. 与第三方共享数据',
@@ -2059,7 +2059,7 @@ s9:`
 <ul><li><strong>收集的个人信息类别（CCPA）：</strong>标识符（电子邮箱、账号 ID）；敏感财务信息（交易、账户）；使用数据（Analytics，不含金额）；诊断数据（Crashlytics）；广告数据（AdMob，含广告的方案）。</li>
 <li><strong>权利：</strong>知情 · 删除 · 更正 · 拒绝出售/共享 · 限制使用敏感个人信息 · 不受歧视。</li>
 <li>联系方式：<a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>。我们会在 45 天内答复（可再延长 45 天）。</li>
-<li><strong>其他州（弗吉尼亚、科罗拉多、得克萨斯、犹他、俄勒冈等）：</strong>我们依据 2026 年有效的所有综合性州隐私法保障同等权利。</li>
+<li><strong>其他州（弗吉尼亚、科罗拉多、得克萨斯、犹他、俄勒冈等）：</strong>我们依据现行有效的所有综合性州隐私法保障同等权利。</li>
 <li><strong>未成年人。</strong>自 2027 年 1 月起（Digital Age Assurance Act，AB 1043），Google Play 会向应用告知加州用户的年龄段。根据 App Store Accountability Act（SB 2420），它会核实得克萨斯州符合条件的用户的年龄，并向应用告知其年龄段以及家长是否已批准重大变更。我们仅按第 10 节所述使用这些信息，绝不共享。被 Google Play 识别为未成年人的用户不会看到广告，因此我们不会出售或共享其个人信息。</li></ul>
 
 <h3><span class="rtag">巴西</span> LGPD</h3>
@@ -2200,7 +2200,7 @@ s2:`<ul><li>顯示及同步您的財務資料。</li>
 <li>履行法律義務。</li></ul>
 <p><strong>我們不會將您的財務資料用於廣告或商業剖析，也不會用來訓練我們自己的 AI 模型。</strong></p>`,
 s3_title:'3. 資料儲存',
-s3:`<ul><li><strong>在您的裝置上：</strong>無需連網、無需帳號即可使用所有功能。您的年齡資訊（第 1c 節）僅保存在您的裝置上，我們不會收到。您的通知和應用程式鎖定設定，以及 AI 請求次數和失敗嘗試次數，也保存在您的裝置上；對此，我們只會透過 Firebase Analytics 收到使用事件（第 1b 節）。</li>
+s3:`<ul><li><strong>在您的裝置上：</strong>您可以在不連網、沒有帳號的情況下使用本應用程式，但需要連網或帳號的功能除外。您的年齡資訊（第 1c 節）僅保存在您的裝置上，我們不會收到。您的通知和應用程式鎖定設定，以及 AI 請求次數和失敗嘗試次數，也保存在您的裝置上；對此，我們只會透過 Firebase Analytics 收到使用事件（第 1b 節）。</li>
 <li><strong>雲端</strong>（Google Cloud Firestore）：僅於您建立並登入帳號時，儲存在與您帳號連結的私人空間中。當您刪除一筆交易或您建立的類別時，我們會在您的雲端空間中保留一個刪除標記約 180 天，或保留到本應用程式下次同步時（如果同步時間更晚）（僅包含其識別碼、它是交易還是類別，以及刪除日期，不包含任何內容），以便您的其他裝置也將其刪除。</li></ul>
 <p>只有您本人可以讀取及修改您的雲端資料。安全規則會阻擋其他任何人存取，Google 的安全檢查會阻擋偽造或遭竄改的應用程式版本。</p>`,
 s4_title:'4. 與第三方分享資料',
@@ -2262,7 +2262,7 @@ s9:`
 <ul><li><strong>蒐集的個人資訊類別（CCPA）：</strong>識別碼（電子郵件、帳號 ID）；敏感財務資訊（交易、帳戶）；使用資料（Analytics，不含金額）；診斷資料（Crashlytics）；廣告資料（AdMob，含廣告的方案）。</li>
 <li><strong>權利：</strong>知情 · 刪除 · 更正 · 拒絕出售／分享 · 限制使用敏感個人資訊 · 不受差別待遇。</li>
 <li>聯絡方式：<a href="mailto:mybudgetx@gmail.com">mybudgetx@gmail.com</a>。我們會在 45 天內回覆（可再延長 45 天）。</li>
-<li><strong>其他州（維吉尼亞、科羅拉多、德州、猶他、奧勒岡等）：</strong>我們依據 2026 年有效的所有綜合性州隱私法保障同等權利。</li>
+<li><strong>其他州（維吉尼亞、科羅拉多、德州、猶他、奧勒岡等）：</strong>我們依據現行有效的所有綜合性州隱私法保障同等權利。</li>
 <li><strong>未成年人。</strong>自 2027 年 1 月起（Digital Age Assurance Act，AB 1043），Google Play 會向應用程式告知加州使用者的年齡範圍。根據 App Store Accountability Act（SB 2420），它會查核德州符合條件的使用者的年齡，並向應用程式告知其年齡範圍以及家長是否已核准重大變更。我們僅依第 10 節所述使用這些資訊，絕不分享。經 Google Play 識別為未成年人的使用者不會看到廣告，因此我們不會出售或分享其個人資訊。</li></ul>
 
 <h3><span class="rtag">巴西</span> LGPD</h3>
